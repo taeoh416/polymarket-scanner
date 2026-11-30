@@ -3,18 +3,18 @@
   "title": "Polymarket 세상물정 스캐너",
   "home_page_url": "https://taeoh416.github.io/polymarket-scanner/",
   "feed_url": "https://taeoh416.github.io/polymarket-scanner/feed.json",
-  "updated_at_utc": "2026-11-30T00:04:50.729191+00:00",
-  "updated_at_kst": "2026-11-30T09:04:50.729191+09:00",
+  "updated_at_utc": "2026-11-30T08:06:26.439390+00:00",
+  "updated_at_kst": "2026-11-30T17:06:26.439390+09:00",
   "stats": {
-    "input_events": 793,
-    "excluded_noise": 568,
-    "excluded_low_liquidity_or_volume": 55,
+    "input_events": 798,
+    "excluded_noise": 544,
+    "excluded_low_liquidity_or_volume": 90,
     "excluded_no_open_markets": 0,
-    "excluded_high_spread": 4,
-    "excluded_settled_stagnant": 30,
-    "tracked_snapshots": 225,
-    "candidate_signals": 42,
-    "urgent_candidates": 2,
+    "excluded_high_spread": 2,
+    "excluded_settled_stagnant": 32,
+    "tracked_snapshots": 254,
+    "candidate_signals": 38,
+    "urgent_candidates": 1,
     "excluded_series_duplicate": 10,
     "newly_emitted_this_run": 15,
     "history_total": 200,
@@ -166,96 +166,25 @@
   ],
   "live_top_signals": [
     {
-      "guid": "live:1138701",
-      "event_id": "1138701",
-      "slug": "spain-general-election-winner",
-      "title": "Spain General Election Winner",
-      "headline": "[급등 +26%p | 74%→100% · 긴급] Spain General Election Winner [PP] ($2.0M/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-winner",
+      "guid": "live:995363",
+      "event_id": "995363",
+      "slug": "which-math-problems-will-ai-solve-in-2026",
+      "title": "Which math problems will AI solve in 2026?",
+      "headline": "[급등 +18%p | 43%→61% · 판세반전 · 긴급] Which math problems will AI solve in 2026? [Riemann Hypothesis] ($288K/24h)",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 222.0,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 140.0,
       "tracks": [
         "movers",
-        "surge",
         "macro-tech"
       ],
       "is_urgent": true,
       "urgent_reasons": [
         "확률 급변 충격",
-        "대규모 자금 쏠림"
-      ],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "5336561",
-      "primary_label": "PP",
-      "outcome_label": "Yes",
-      "price": 0.9995,
-      "delta_1h": null,
-      "delta_6h": 0.2145,
-      "delta_24h": 0.2645,
-      "delta_7d": 0.2545,
-      "top_outcomes": [
-        {
-          "label": "PP",
-          "price": 0.9995,
-          "delta_24h": 0.2645,
-          "is_primary": true
-        },
-        {
-          "label": "PSOE",
-          "price": 0.001,
-          "delta_24h": -0.264,
-          "is_primary": false
-        },
-        {
-          "label": "Vox",
-          "price": 0.0005,
-          "delta_24h": -0.006,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 2025545.77,
-      "volume_1wk": 2976018.83,
-      "spike_ratio": 4.76,
-      "liquidity": 419857.53,
-      "open_interest": 1591698.93,
-      "comment_count": 106,
-      "created_at": "2026-10-05T18:57:39.819373Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 1325.1,
-      "tags": [
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Main Election",
-        "Global Elections"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the political party that wins the greatest number of seats in the Congress of Deputies of Spain as a result of this election. If the results of the specified election are not definitively known by November 30, 2027, 11:59 PM ET, this market will re…"
-    },
-    {
-      "guid": "live:995363",
-      "event_id": "995363",
-      "slug": "which-math-problems-will-ai-solve-in-2026",
-      "title": "Which math problems will AI solve in 2026?",
-      "headline": "[급등 +20%p | 42%→62% · 판세반전 · 긴급] Which math problems will AI solve in 2026? [Riemann Hypothesis] ($235K/24h)",
-      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 146.7,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
+        "대형 마켓 50% 판세 반전"
       ],
       "is_flip": true,
       "is_focus": true,
@@ -263,40 +192,40 @@
       "primary_market_id": "4418549",
       "primary_label": "Riemann Hypothesis",
       "outcome_label": "Yes",
-      "price": 0.62,
-      "delta_1h": -0.025,
-      "delta_6h": 0.205,
-      "delta_24h": 0.205,
-      "delta_7d": -0.095,
+      "price": 0.61,
+      "delta_1h": null,
+      "delta_6h": -0.01,
+      "delta_24h": 0.185,
+      "delta_7d": -0.075,
       "top_outcomes": [
         {
           "label": "Riemann Hypothesis",
-          "price": 0.62,
-          "delta_24h": 0.205,
+          "price": 0.61,
+          "delta_24h": 0.185,
           "is_primary": true
+        },
+        {
+          "label": "Birch and Swinnerton-Dyer",
+          "price": 0.115,
+          "delta_24h": -0.01,
+          "is_primary": false
         },
         {
           "label": "Ramsey Number R(5,5)",
           "price": 0.115,
           "delta_24h": -0.025,
           "is_primary": false
-        },
-        {
-          "label": "Birch and Swinnerton-Dyer",
-          "price": 0.105,
-          "delta_24h": -0.04,
-          "is_primary": false
         }
       ],
-      "volume_24h": 234990.18,
-      "volume_1wk": 1447620.5,
-      "spike_ratio": 1.14,
-      "liquidity": 235665.59,
-      "open_interest": 743660.27,
+      "volume_24h": 288136.22,
+      "volume_1wk": 1508819.24,
+      "spike_ratio": 1.34,
+      "liquidity": 276598.39,
+      "open_interest": 769967.05,
       "comment_count": 0,
       "created_at": "2026-09-09T19:44:33.481891Z",
       "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 1948.3,
+      "age_hours": 1956.4,
       "tags": [
         "AI",
         "Math",
@@ -312,13 +241,13 @@
       "event_id": "1231977",
       "slug": "spain-general-election-psoe-of-seats",
       "title": "Spain General Election: PSOE # of seats?",
-      "headline": "[급등 +76%p | 21%→97% · 판세반전] Spain General Election: PSOE # of seats? [114-119] ($81K/24h)",
+      "headline": "[급등 +78%p | 22%→100% · 판세반전] Spain General Election: PSOE # of seats? [114-119] ($83K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-psoe-of-seats",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 458.1,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 469.5,
       "tracks": [
         "movers",
         "macro-tech"
@@ -331,40 +260,40 @@
       "primary_market_id": "6027263",
       "primary_label": "114-119",
       "outcome_label": "Yes",
-      "price": 0.974,
-      "delta_1h": -0.0115,
-      "delta_6h": 0.739,
-      "delta_24h": 0.759,
-      "delta_7d": 0.739,
+      "price": 0.9955,
+      "delta_1h": 0.0075,
+      "delta_6h": 0.0215,
+      "delta_24h": 0.7805,
+      "delta_7d": 0.7605,
       "top_outcomes": [
         {
           "label": "114-119",
-          "price": 0.974,
-          "delta_24h": 0.759,
+          "price": 0.9955,
+          "delta_24h": 0.7805,
           "is_primary": true
-        },
-        {
-          "label": "108-113",
-          "price": 0.0275,
-          "delta_24h": -0.1925,
-          "is_primary": false
         },
         {
           "label": "120+",
           "price": 0.0045,
-          "delta_24h": -0.4205,
+          "delta_24h": -0.4105,
+          "is_primary": false
+        },
+        {
+          "label": "108-113",
+          "price": 0.004,
+          "delta_24h": -0.231,
           "is_primary": false
         }
       ],
-      "volume_24h": 81404.57,
-      "volume_1wk": 109678.34,
-      "spike_ratio": 5.2,
-      "liquidity": 61255.27,
-      "open_interest": 52975.1,
+      "volume_24h": 82845.99,
+      "volume_1wk": 111066.65,
+      "spike_ratio": 5.22,
+      "liquidity": 52886.42,
+      "open_interest": 45000.56,
       "comment_count": 2,
       "created_at": "2026-10-21T22:00:40.954607Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 938.1,
+      "age_hours": 946.1,
       "tags": [
         "PSOE",
         "Spain",
@@ -376,17 +305,84 @@
       "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the number of seats won by the Spanish Socialist Workers' Party (PSOE) in the Congress of Deputies of Spain as a result of this election. If the results of this election are not definitively known by November 30, 2027, 11:59 PM ET, this market will…"
     },
     {
+      "guid": "live:1231986",
+      "event_id": "1231986",
+      "slug": "spain-general-election-pp-of-seats",
+      "title": "Spain General Election: PP # of seats?",
+      "headline": "[급등 +75%p | 25%→100% · 판세반전] Spain General Election: PP # of seats? [132-137] ($46K/24h)",
+      "url": "https://polymarket.com/event/spain-general-election-pp-of-seats",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 432.6,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "6027276",
+      "primary_label": "132-137",
+      "outcome_label": "Yes",
+      "price": 0.9955,
+      "delta_1h": -0.0025,
+      "delta_6h": 0.0135,
+      "delta_24h": 0.7505,
+      "delta_7d": 0.7655,
+      "top_outcomes": [
+        {
+          "label": "132-137",
+          "price": 0.9955,
+          "delta_24h": 0.7505,
+          "is_primary": true
+        },
+        {
+          "label": "126-131",
+          "price": 0.0025,
+          "delta_24h": -0.2025,
+          "is_primary": false
+        },
+        {
+          "label": "144+",
+          "price": 0.002,
+          "delta_24h": -0.083,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 45834.32,
+      "volume_1wk": 64419.68,
+      "spike_ratio": 4.98,
+      "liquidity": 72679.56,
+      "open_interest": 30185.15,
+      "comment_count": 3,
+      "created_at": "2026-10-21T22:04:12.192878Z",
+      "end_date": "2026-11-30T04:59:00Z",
+      "age_hours": 946.0,
+      "tags": [
+        "PP",
+        "Spain",
+        "World",
+        "Politics",
+        "Elections",
+        "Spain Elections"
+      ],
+      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the number of seats won by the People’s Party (PP) in the Congress of Deputies of Spain as a result of this election. If the results of this election are not definitively known by November 30, 2027, 11:59 PM ET, this market will resolve to the lowe…"
+    },
+    {
       "guid": "live:1231998",
       "event_id": "1231998",
       "slug": "spain-general-election-psoe-of-vote",
       "title": "Spain General Election: PSOE % of vote?",
-      "headline": "[급등 +67%p | 32%→99% · 판세반전] Spain General Election: PSOE % of vote? [28-30%] ($97K/24h)",
+      "headline": "[급등 +63%p | 36%→99% · 판세반전] Spain General Election: PSOE % of vote? [28-30%] ($93K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-psoe-of-vote",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 427.5,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 403.5,
       "tracks": [
         "movers",
         "macro-tech"
@@ -399,40 +395,40 @@
       "primary_market_id": "6027359",
       "primary_label": "28-30%",
       "outcome_label": "Yes",
-      "price": 0.993,
-      "delta_1h": 0.0015,
-      "delta_6h": 0.588,
-      "delta_24h": 0.673,
-      "delta_7d": 0.678,
+      "price": 0.994,
+      "delta_1h": null,
+      "delta_6h": 0.001,
+      "delta_24h": 0.634,
+      "delta_7d": 0.689,
       "top_outcomes": [
         {
           "label": "28-30%",
-          "price": 0.993,
-          "delta_24h": 0.673,
+          "price": 0.994,
+          "delta_24h": 0.634,
           "is_primary": true
         },
         {
           "label": "26-28%",
-          "price": 0.0055,
-          "delta_24h": -0.1895,
+          "price": 0.006,
+          "delta_24h": -0.179,
           "is_primary": false
         },
         {
           "label": "30%+",
-          "price": 0.0045,
-          "delta_24h": -0.4705,
+          "price": 0.003,
+          "delta_24h": -0.457,
           "is_primary": false
         }
       ],
-      "volume_24h": 96616.28,
-      "volume_1wk": 117574.11,
-      "spike_ratio": 5.75,
-      "liquidity": 157938.06,
-      "open_interest": 61416.63,
+      "volume_24h": 92648.46,
+      "volume_1wk": 118658.21,
+      "spike_ratio": 5.47,
+      "liquidity": 108439.48,
+      "open_interest": 58084.92,
       "comment_count": 0,
       "created_at": "2026-10-21T22:07:04.353515Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 938.0,
+      "age_hours": 946.0,
       "tags": [
         "PSOE",
         "Spain",
@@ -444,84 +440,17 @@
       "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the percentage of the valid votes cast in the election to the Congress of Deputies of Spain received by the Spanish Socialist Workers' Party (PSOE). If the reported value falls exactly between two brackets, this market will resolve to the higher br…"
     },
     {
-      "guid": "live:1231986",
-      "event_id": "1231986",
-      "slug": "spain-general-election-pp-of-seats",
-      "title": "Spain General Election: PP # of seats?",
-      "headline": "[급등 +71%p | 27%→98% · 판세반전] Spain General Election: PP # of seats? [132-137] ($47K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-pp-of-seats",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 418.8,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "6027276",
-      "primary_label": "132-137",
-      "outcome_label": "Yes",
-      "price": 0.982,
-      "delta_1h": 0.0465,
-      "delta_6h": 0.652,
-      "delta_24h": 0.712,
-      "delta_7d": 0.737,
-      "top_outcomes": [
-        {
-          "label": "132-137",
-          "price": 0.982,
-          "delta_24h": 0.712,
-          "is_primary": true
-        },
-        {
-          "label": "126-131",
-          "price": 0.009,
-          "delta_24h": -0.221,
-          "is_primary": false
-        },
-        {
-          "label": "138-143",
-          "price": 0.0055,
-          "delta_24h": -0.1345,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 46833.97,
-      "volume_1wk": 62150.38,
-      "spike_ratio": 5.27,
-      "liquidity": 73032.65,
-      "open_interest": 30647.58,
-      "comment_count": 3,
-      "created_at": "2026-10-21T22:04:12.192878Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 938.0,
-      "tags": [
-        "PP",
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Spain Elections"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the number of seats won by the People’s Party (PP) in the Congress of Deputies of Spain as a result of this election. If the results of this election are not definitively known by November 30, 2027, 11:59 PM ET, this market will resolve to the lowe…"
-    },
-    {
       "guid": "live:1232355",
       "event_id": "1232355",
       "slug": "spain-general-election-caceres-winner",
       "title": "Spain General Election: Cáceres Winner",
-      "headline": "[급락 -60%p | 63%→3% · 판세반전] Spain General Election: Cáceres Winner [PP] ($57K/24h)",
+      "headline": "[급락 -61%p | 64%→3% · 판세반전] Spain General Election: Cáceres Winner [PP] ($59K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-caceres-winner",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 382.4,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 385.6,
       "tracks": [
         "movers",
         "macro-tech"
@@ -534,22 +463,22 @@
       "primary_market_id": "6029653",
       "primary_label": "PP",
       "outcome_label": "Yes",
-      "price": 0.031,
-      "delta_1h": 0.01,
-      "delta_6h": null,
-      "delta_24h": -0.604,
-      "delta_7d": -0.649,
+      "price": 0.026,
+      "delta_1h": 0.001,
+      "delta_6h": -0.005,
+      "delta_24h": -0.609,
+      "delta_7d": -0.664,
       "top_outcomes": [
         {
           "label": "PSOE",
-          "price": 0.9695,
-          "delta_24h": 0.5995,
+          "price": 0.9815,
+          "delta_24h": 0.6065,
           "is_primary": false
         },
         {
           "label": "PP",
-          "price": 0.031,
-          "delta_24h": -0.604,
+          "price": 0.026,
+          "delta_24h": -0.609,
           "is_primary": true
         },
         {
@@ -559,15 +488,15 @@
           "is_primary": false
         }
       ],
-      "volume_24h": 57407.86,
-      "volume_1wk": 66115.36,
-      "spike_ratio": 6.08,
-      "liquidity": 51078.82,
-      "open_interest": 28713.23,
+      "volume_24h": 59068.41,
+      "volume_1wk": 67822.04,
+      "spike_ratio": 6.1,
+      "liquidity": 63912.06,
+      "open_interest": 29735.73,
       "comment_count": 0,
       "created_at": "2026-10-21T23:34:25.997061Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 936.5,
+      "age_hours": 944.5,
       "tags": [
         "Spain",
         "World",
@@ -579,84 +508,17 @@
       "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the political party that wins the greatest number of seats in the Congress of Deputies of Spain in the constituency of Cáceres as a result of this election. If the results of the specified election are not definitively known by November 30, 2027, 1…"
     },
     {
-      "guid": "live:1231994",
-      "event_id": "1231994",
-      "slug": "spain-general-election-bng-of-seats",
-      "title": "Spain General Election: BNG # of seats?",
-      "headline": "[급등 +64%p | 26%→90% · 판세반전] Spain General Election: BNG # of seats? [3] ($28K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-bng-of-seats",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 351.8,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "6027326",
-      "primary_label": "3",
-      "outcome_label": "Yes",
-      "price": 0.895,
-      "delta_1h": 0.035,
-      "delta_6h": 0.59,
-      "delta_24h": 0.635,
-      "delta_7d": 0.655,
-      "top_outcomes": [
-        {
-          "label": "3",
-          "price": 0.895,
-          "delta_24h": 0.635,
-          "is_primary": true
-        },
-        {
-          "label": "2",
-          "price": 0.115,
-          "delta_24h": -0.435,
-          "is_primary": false
-        },
-        {
-          "label": "0",
-          "price": 0.0005,
-          "delta_24h": -0.01,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 27718.86,
-      "volume_1wk": 49889.4,
-      "spike_ratio": 3.89,
-      "liquidity": 30610.08,
-      "open_interest": 18525.16,
-      "comment_count": 0,
-      "created_at": "2026-10-21T22:04:49.403388Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 938.0,
-      "tags": [
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Spain Elections",
-        "Global Elections"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the number of seats won by the Galician Nationalist Bloc (BNG) in the Congress of Deputies of Spain as a result of this election. If the results of this election are not definitively known by November 30, 2027, 11:59 PM ET, this market will resolve…"
-    },
-    {
       "guid": "live:1231999",
       "event_id": "1231999",
       "slug": "spain-general-election-vox-of-vote",
       "title": "Spain General Election: Vox % of vote?",
-      "headline": "[급등 +51%p | 44%→95% · 판세반전] Spain General Election: Vox % of vote? [16-18%] ($30K/24h)",
+      "headline": "[급등 +54%p | 41%→95% · 판세반전] Spain General Election: Vox % of vote? [16-18%] ($35K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-vox-of-vote",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 307.1,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 325.2,
       "tracks": [
         "macro-tech"
       ],
@@ -668,40 +530,40 @@
       "primary_market_id": "6027370",
       "primary_label": "16-18%",
       "outcome_label": "Yes",
-      "price": 0.948,
-      "delta_1h": 0.013,
-      "delta_6h": null,
-      "delta_24h": 0.508,
-      "delta_7d": 0.633,
+      "price": 0.951,
+      "delta_1h": -0.0115,
+      "delta_6h": 0.003,
+      "delta_24h": 0.536,
+      "delta_7d": 0.626,
       "top_outcomes": [
         {
           "label": "16-18%",
-          "price": 0.948,
-          "delta_24h": 0.508,
+          "price": 0.951,
+          "delta_24h": 0.536,
           "is_primary": true
         },
         {
           "label": "<16%",
-          "price": 0.051,
-          "delta_24h": -0.228,
+          "price": 0.0545,
+          "delta_24h": -0.1995,
           "is_primary": false
         },
         {
           "label": "18-20%",
-          "price": 0.0035,
-          "delta_24h": -0.2615,
+          "price": 0.0005,
+          "delta_24h": -0.1945,
           "is_primary": false
         }
       ],
-      "volume_24h": 29667.93,
-      "volume_1wk": 43790.64,
-      "spike_ratio": 4.74,
-      "liquidity": 25699.9,
-      "open_interest": 26828.25,
+      "volume_24h": 34861.94,
+      "volume_1wk": 49833.13,
+      "spike_ratio": 4.9,
+      "liquidity": 20238.3,
+      "open_interest": 19467.74,
       "comment_count": 2,
       "created_at": "2026-10-21T22:07:08.591854Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 938.0,
+      "age_hours": 946.0,
       "tags": [
         "VOX",
         "Spain",
@@ -713,79 +575,83 @@
       "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the percentage of the valid votes cast in the election to the Congress of Deputies of Spain received by Vox. If the reported value falls exactly between two brackets, this market will resolve to the higher bracket. If the results of this election a…"
     },
     {
-      "guid": "live:1188098",
-      "event_id": "1188098",
-      "slug": "spain-general-election-pp-vox-get-50-of-vote",
-      "title": "Spain General Election: PP + Vox get 50%+ of Vote?",
-      "headline": "[급락 -21%p | 22%→1%] Spain General Election: PP + Vox get 50%+ of Vote? ($100K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-pp-vox-get-50-of-vote",
+      "guid": "live:1269646",
+      "event_id": "1269646",
+      "slug": "quito-mayoral-election-winner-2026",
+      "title": "Quito Mayoral Election Winner",
+      "headline": "[급등 +45%p | 55%→100%] Quito Mayoral Election Winner [Pabel Muñoz] ($25K/24h)",
+      "url": "https://polymarket.com/event/quito-mayoral-election-winner-2026",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 241.6,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 223.4,
       "tracks": [
-        "movers",
         "macro-tech"
       ],
       "is_urgent": false,
       "urgent_reasons": [],
       "is_flip": false,
       "is_focus": true,
-      "is_multi_market": false,
-      "primary_market_id": "5684938",
-      "primary_label": "Spain General Election: PP + Vox get 50%+ of Vote?",
+      "is_multi_market": true,
+      "primary_market_id": "6329508",
+      "primary_label": "Pabel Muñoz",
       "outcome_label": "Yes",
-      "price": 0.0055,
-      "delta_1h": 0.0005,
-      "delta_6h": -0.3495,
-      "delta_24h": -0.2095,
-      "delta_7d": -0.3645,
+      "price": 0.9995,
+      "delta_1h": 0.0105,
+      "delta_6h": 0.0745,
+      "delta_24h": 0.4495,
+      "delta_7d": 0.5095,
       "top_outcomes": [
         {
-          "label": "Yes",
-          "price": 0.0055,
-          "delta_24h": -0.2095,
+          "label": "Pabel Muñoz",
+          "price": 0.9995,
+          "delta_24h": 0.4495,
           "is_primary": true
         },
         {
-          "label": "No",
-          "price": 0.9945,
-          "delta_24h": null,
+          "label": "Jorge Yunda",
+          "price": 0.0005,
+          "delta_24h": -0.0345,
+          "is_primary": false
+        },
+        {
+          "label": "Harold Burbano",
+          "price": 0.0005,
+          "delta_24h": -0.3345,
           "is_primary": false
         }
       ],
-      "volume_24h": 99513.33,
-      "volume_1wk": 121313.59,
-      "spike_ratio": 5.74,
-      "liquidity": 51295.48,
-      "open_interest": 80414.56,
-      "comment_count": 5,
-      "created_at": "2026-10-14T12:25:53.898752Z",
+      "volume_24h": 25118.19,
+      "volume_1wk": 76425.25,
+      "spike_ratio": 2.3,
+      "liquidity": 157003.21,
+      "open_interest": 26682.52,
+      "comment_count": 6,
+      "created_at": "2026-10-28T02:38:41.347853Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 1115.6,
+      "age_hours": 797.5,
       "tags": [
-        "Spain",
-        "World",
+        "Ecuador",
         "Politics",
         "Elections",
-        "Global Elections",
-        "International Election Props"
+        "Main Election",
+        "Global Elections"
       ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve to “Yes” if the People’s Party (PP) and Vox receive a combined total of 50% or more of the valid votes cast in the election to the Congress of Deputies of Spain. Otherwise, this market will resolve to “No”. If the results of the specified election are not defin…"
+      "description_excerpt": "The 2026 Quito, Ecuador mayoral election is currently scheduled to be held on November 29, 2026. This market will resolve according to the candidate who becomes the next Mayor of Quito as a result of this election. Temporary, interim, or placeholder mayors appointed before the election will not be considered. If the result of this election isn't known by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".…"
     },
     {
       "guid": "live:1178460",
       "event_id": "1178460",
       "slug": "spain-general-election-turnout",
       "title": "Spain General Election: Turnout",
-      "headline": "[급등 +40%p | 59%→99%] Spain General Election: Turnout [70%+] ($74K/24h)",
+      "headline": "[급등 +37%p | 63%→100%] Spain General Election: Turnout [70%+] ($78K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-turnout",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 220.6,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 209.2,
       "tracks": [
         "movers",
         "macro-tech"
@@ -798,22 +664,22 @@
       "primary_market_id": "5622719",
       "primary_label": "70%+",
       "outcome_label": "Yes",
-      "price": 0.9915,
-      "delta_1h": 0.0015,
-      "delta_6h": -0.0005,
-      "delta_24h": 0.3965,
-      "delta_7d": 0.5165,
+      "price": 0.999,
+      "delta_1h": null,
+      "delta_6h": 0.0075,
+      "delta_24h": 0.369,
+      "delta_7d": 0.539,
       "top_outcomes": [
         {
           "label": "70%+",
-          "price": 0.9915,
-          "delta_24h": 0.3965,
+          "price": 0.999,
+          "delta_24h": 0.369,
           "is_primary": true
         },
         {
           "label": "68-70%",
-          "price": 0.0045,
-          "delta_24h": -0.2505,
+          "price": 0.0015,
+          "delta_24h": -0.2685,
           "is_primary": false
         },
         {
@@ -823,15 +689,15 @@
           "is_primary": false
         }
       ],
-      "volume_24h": 74053.8,
-      "volume_1wk": 210508.17,
-      "spike_ratio": 2.46,
-      "liquidity": 175036.09,
-      "open_interest": 78743.02,
+      "volume_24h": 77613.77,
+      "volume_1wk": 211992.78,
+      "spike_ratio": 2.56,
+      "liquidity": 177169.47,
+      "open_interest": 76575.19,
       "comment_count": 27,
       "created_at": "2026-10-12T18:37:01.939271Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 1157.5,
+      "age_hours": 1165.5,
       "tags": [
         "Spain",
         "Politics",
@@ -846,13 +712,13 @@
       "event_id": "1232497",
       "slug": "spain-general-election-santa-cruz-de-tenerife-winner",
       "title": "Spain General Election: Santa Cruz de Tenerife Winner",
-      "headline": "[급락 -28%p | 30%→2%] Spain General Election: Santa Cruz de Tenerife Winner [PP] ($145K/24h)",
+      "headline": "[급락 -28%p | 31%→3%] Spain General Election: Santa Cruz de Tenerife Winner [PP] ($146K/24h)",
       "url": "https://polymarket.com/event/spain-general-election-santa-cruz-de-tenerife-winner",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 205.0,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 205.6,
       "tracks": [
         "movers",
         "surge",
@@ -866,40 +732,40 @@
       "primary_market_id": "6031067",
       "primary_label": "PP",
       "outcome_label": "Yes",
-      "price": 0.0245,
-      "delta_1h": -0.3855,
-      "delta_6h": -0.2805,
-      "delta_24h": -0.2805,
-      "delta_7d": -0.2655,
+      "price": 0.0255,
+      "delta_1h": -0.001,
+      "delta_6h": 0.001,
+      "delta_24h": -0.2795,
+      "delta_7d": -0.2345,
       "top_outcomes": [
         {
           "label": "PSOE",
-          "price": 0.969,
-          "delta_24h": 0.274,
+          "price": 0.9765,
+          "delta_24h": 0.2715,
           "is_primary": false
         },
         {
           "label": "PP",
-          "price": 0.0245,
-          "delta_24h": -0.2805,
+          "price": 0.0255,
+          "delta_24h": -0.2795,
           "is_primary": true
         },
         {
           "label": "Vox",
           "price": 0.0005,
-          "delta_24h": -0.0015,
+          "delta_24h": -0.0005,
           "is_primary": false
         }
       ],
-      "volume_24h": 144824.61,
-      "volume_1wk": 195404.36,
-      "spike_ratio": 5.19,
-      "liquidity": 105333.7,
-      "open_interest": 116514.16,
+      "volume_24h": 146234.22,
+      "volume_1wk": 194102.48,
+      "spike_ratio": 5.27,
+      "liquidity": 118046.56,
+      "open_interest": 105762.64,
       "comment_count": 1,
       "created_at": "2026-10-22T00:03:07.92287Z",
       "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 936.0,
+      "age_hours": 944.1,
       "tags": [
         "Spain",
         "World",
@@ -915,13 +781,13 @@
       "event_id": "1045598",
       "slug": "russia-military-action-against-eu-country-byptptpt",
       "title": "Russia military action against EU country by...?",
-      "headline": "[급락 -22%p | 56%→34% · 판세반전] Russia military action against EU country by...? [December 31, 2027] ($59K/24h)",
+      "headline": "[급락 -23%p | 55%→32% · 판세반전] Russia military action against EU country by...? [December 31, 2027] ($63K/24h)",
       "url": "https://polymarket.com/event/russia-military-action-against-eu-country-byptptpt",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 155.2,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 160.5,
       "tracks": [
         "movers",
         "macro-tech"
@@ -934,34 +800,34 @@
       "primary_market_id": "5203096",
       "primary_label": "December 31, 2027",
       "outcome_label": "Yes",
-      "price": 0.335,
-      "delta_1h": 0.01,
-      "delta_6h": -0.17,
-      "delta_24h": -0.215,
-      "delta_7d": 0.07,
+      "price": 0.325,
+      "delta_1h": null,
+      "delta_6h": -0.01,
+      "delta_24h": -0.225,
+      "delta_7d": 0.06,
       "top_outcomes": [
         {
           "label": "December 31, 2027",
-          "price": 0.335,
-          "delta_24h": -0.215,
+          "price": 0.325,
+          "delta_24h": -0.225,
           "is_primary": true
         },
         {
           "label": "December 31, 2026",
-          "price": 0.1715,
-          "delta_24h": -0.0855,
+          "price": 0.156,
+          "delta_24h": -0.121,
           "is_primary": false
         }
       ],
-      "volume_24h": 59118.44,
-      "volume_1wk": 167594.68,
-      "spike_ratio": 2.47,
-      "liquidity": 71239.7,
-      "open_interest": 253837.84,
+      "volume_24h": 62768.48,
+      "volume_1wk": 178394.51,
+      "spike_ratio": 2.46,
+      "liquidity": 65091.73,
+      "open_interest": 264374.73,
       "comment_count": 0,
       "created_at": "2026-09-19T00:37:14.155652Z",
       "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 1727.5,
+      "age_hours": 1735.5,
       "tags": [
         "NATO",
         "World",
@@ -973,17 +839,213 @@
       "description_excerpt": "This market will resolve to \"Yes\" if Russia takes a qualifying military action against an EU member state between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Russia, that directly impacts an EU member state. An air strike includes bombs, air-to-surface missile…"
     },
     {
+      "guid": "live:1188098",
+      "event_id": "1188098",
+      "slug": "spain-general-election-pp-vox-get-50-of-vote",
+      "title": "Spain General Election: PP + Vox get 50%+ of Vote?",
+      "headline": "[급락 -18%p | 18%→0%] Spain General Election: PP + Vox get 50%+ of Vote? ($97K/24h)",
+      "url": "https://polymarket.com/event/spain-general-election-pp-vox-get-50-of-vote",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 155.4,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": false,
+      "primary_market_id": "5684938",
+      "primary_label": "Spain General Election: PP + Vox get 50%+ of Vote?",
+      "outcome_label": "Yes",
+      "price": 0.004,
+      "delta_1h": -0.0005,
+      "delta_6h": -0.0015,
+      "delta_24h": -0.181,
+      "delta_7d": -0.386,
+      "top_outcomes": [
+        {
+          "label": "Yes",
+          "price": 0.004,
+          "delta_24h": -0.181,
+          "is_primary": true
+        },
+        {
+          "label": "No",
+          "price": 0.996,
+          "delta_24h": null,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 97279.82,
+      "volume_1wk": 121819.9,
+      "spike_ratio": 5.59,
+      "liquidity": 45939.92,
+      "open_interest": 80333.47,
+      "comment_count": 5,
+      "created_at": "2026-10-14T12:25:53.898752Z",
+      "end_date": "2026-11-30T04:59:00Z",
+      "age_hours": 1123.7,
+      "tags": [
+        "Spain",
+        "World",
+        "Politics",
+        "Elections",
+        "Global Elections",
+        "International Election Props"
+      ],
+      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve to “Yes” if the People’s Party (PP) and Vox receive a combined total of 50% or more of the valid votes cast in the election to the Congress of Deputies of Spain. Otherwise, this market will resolve to “No”. If the results of the specified election are not defin…"
+    },
+    {
+      "guid": "live:879908",
+      "event_id": "879908",
+      "slug": "victoria-parliamentary-election-2nd-place",
+      "title": "Victoria Parliamentary Election: 2nd Place",
+      "headline": "[현재 87%] Victoria Parliamentary Election: 2nd Place [Greens] ($28K/24h)",
+      "url": "https://polymarket.com/event/victoria-parliamentary-election-2nd-place",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 131.9,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "3740651",
+      "primary_label": "Greens",
+      "outcome_label": "Yes",
+      "price": 0.869,
+      "delta_1h": -0.0545,
+      "delta_6h": 0.2685,
+      "delta_24h": -0.044,
+      "delta_7d": 0.8665,
+      "top_outcomes": [
+        {
+          "label": "Greens",
+          "price": 0.869,
+          "delta_24h": -0.044,
+          "is_primary": true
+        },
+        {
+          "label": "Labor",
+          "price": 0.079,
+          "delta_24h": -0.0015,
+          "is_primary": false
+        },
+        {
+          "label": "One Nation",
+          "price": 0.0005,
+          "delta_24h": -0.003,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 28222.33,
+      "volume_1wk": 165078.16,
+      "spike_ratio": 1.2,
+      "liquidity": 40352.61,
+      "open_interest": 41439.91,
+      "comment_count": 0,
+      "created_at": "2026-08-20T09:36:01.580371Z",
+      "end_date": "2026-11-29T04:59:00Z",
+      "age_hours": 2446.5,
+      "tags": [
+        "Politics",
+        "Australia",
+        "Elections",
+        "Global Elections",
+        "International Election Props",
+        "Victoria Election"
+      ],
+      "description_excerpt": "The 2026 Victorian state election is currently scheduled to be held on 28 November 2026 to elect members of the 61st Parliament of Victoria. This market will resolve to \"Yes\" according to which party or coalition wins the second-most seats in the Legislative Assembly (Victoria's lower house) as a result of the next Victorian state election. If the results of this election are not known definitively by March 31, 2027,…"
+    },
+    {
+      "guid": "live:1412255",
+      "event_id": "1412255",
+      "slug": "section-232-rate-on-canadian-primary-aluminum",
+      "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
+      "headline": "[현재 64% · 판세반전] Canadian unwrought aluminum duty rate on December 31, 2027? [>40-50%] ($31K/24h)",
+      "url": "https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 119.6,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7126288",
+      "primary_label": ">40-50%",
+      "outcome_label": "Yes",
+      "price": 0.635,
+      "delta_1h": 0.025,
+      "delta_6h": 0.18,
+      "delta_24h": 0.035,
+      "delta_7d": 0.065,
+      "top_outcomes": [
+        {
+          "label": ">40-50%",
+          "price": 0.635,
+          "delta_24h": 0.035,
+          "is_primary": true
+        },
+        {
+          "label": ">20-40%",
+          "price": 0.22,
+          "delta_24h": -0.015,
+          "is_primary": false
+        },
+        {
+          "label": "0%",
+          "price": 0.0545,
+          "delta_24h": 0.0075,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 30936.37,
+      "volume_1wk": 164540.6,
+      "spike_ratio": 1.32,
+      "liquidity": 22922.1,
+      "open_interest": 12486.01,
+      "comment_count": 1,
+      "created_at": "2026-11-17T21:33:40.10535Z",
+      "end_date": "2027-12-31T05:01:00Z",
+      "age_hours": 298.5,
+      "tags": [
+        "Canada",
+        "Economy",
+        "Tariffs",
+        "Politics",
+        "Trade War",
+        "US Canada Trade War"
+      ],
+      "description_excerpt": "This market will resolve according to the Section 232 duty rate applicable to Canadian unwrought aluminum as of 12:01 AM ET on December 31, 2027. “Canadian unwrought aluminum” refers to unwrought aluminum not alloyed (HTSUS subheading 7601.10), that is a product of Canada and for which Canada is both the country of smelt and the country of most recent cast. Only the rate applicable generally to Canadian unwrought alu…"
+    },
+    {
       "guid": "live:995361",
       "event_id": "995361",
       "slug": "which-millennium-prize-problem-will-ai-solve-next",
       "title": "Which Millennium Prize Problem will AI solve next?",
-      "headline": "[급등 +19%p | 49%→68% · 판세반전] Which Millennium Prize Problem will AI solve next? [Riemann Hypothesis] ($114K/24h)",
+      "headline": "[급등 +17%p | 46%→63% · 판세반전] Which Millennium Prize Problem will AI solve next? [Riemann Hypothesis] ($88K/24h)",
       "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 145.8,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 118.8,
       "tracks": [
         "movers",
         "macro-tech"
@@ -996,40 +1058,40 @@
       "primary_market_id": "4418520",
       "primary_label": "Riemann Hypothesis",
       "outcome_label": "Yes",
-      "price": 0.682,
-      "delta_1h": -0.0135,
-      "delta_6h": 0.2155,
-      "delta_24h": 0.194,
-      "delta_7d": -0.047,
+      "price": 0.627,
+      "delta_1h": 0.06,
+      "delta_6h": -0.055,
+      "delta_24h": 0.1695,
+      "delta_7d": -0.108,
       "top_outcomes": [
         {
           "label": "Riemann Hypothesis",
-          "price": 0.682,
-          "delta_24h": 0.194,
+          "price": 0.627,
+          "delta_24h": 0.1695,
           "is_primary": true
         },
         {
-          "label": "P versus NP",
-          "price": 0.0775,
-          "delta_24h": 0.0055,
+          "label": "Birch and Swinnerton-Dyer",
+          "price": 0.088,
+          "delta_24h": -0.015,
           "is_primary": false
         },
         {
-          "label": "Hodge Conjecture",
-          "price": 0.071,
-          "delta_24h": -0.043,
+          "label": "P versus NP",
+          "price": 0.0755,
+          "delta_24h": -0.0455,
           "is_primary": false
         }
       ],
-      "volume_24h": 113655.23,
-      "volume_1wk": 690218.63,
-      "spike_ratio": 1.15,
-      "liquidity": 99013.87,
-      "open_interest": 209038.93,
-      "comment_count": 14,
+      "volume_24h": 88458.94,
+      "volume_1wk": 654425.54,
+      "spike_ratio": 0.95,
+      "liquidity": 145195.58,
+      "open_interest": 212631.48,
+      "comment_count": 15,
       "created_at": "2026-09-09T19:43:31.011248Z",
       "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 1948.4,
+      "age_hours": 1956.4,
       "tags": [
         "AI",
         "Math",
@@ -1041,279 +1103,17 @@
       "description_excerpt": "This market will resolve according to the first qualifying Millennium Prize Problem for which an eligible AI lab announces a solution by December 31, 2027, 11:59 PM ET. If no eligible AI lab announces a solution to a qualifying problem by December 31, 2027, 11:59 PM ET, this market will resolve to \"No solution by Dec 31, 2027\". If solutions to two or more qualifying problems are announced on the same calendar day (ET…"
     },
     {
-      "guid": "live:1237577",
-      "event_id": "1237577",
-      "slug": "spain-general-election-ceuta-winner",
-      "title": "Spain General Election: Ceuta Winner",
-      "headline": "[급락 -19%p | 22%→3%] Spain General Election: Ceuta Winner [Vox] ($48K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-ceuta-winner",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 137.3,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "6067014",
-      "primary_label": "Vox",
-      "outcome_label": "Yes",
-      "price": 0.0345,
-      "delta_1h": 0.0255,
-      "delta_6h": -0.1755,
-      "delta_24h": -0.1905,
-      "delta_7d": -0.2755,
-      "top_outcomes": [
-        {
-          "label": "PP",
-          "price": 0.9495,
-          "delta_24h": 0.1845,
-          "is_primary": false
-        },
-        {
-          "label": "Vox",
-          "price": 0.0345,
-          "delta_24h": -0.1905,
-          "is_primary": true
-        },
-        {
-          "label": "PSOE",
-          "price": 0.0005,
-          "delta_24h": -0.019,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 47500.47,
-      "volume_1wk": 79418.46,
-      "spike_ratio": 4.19,
-      "liquidity": 48152.65,
-      "open_interest": 45949.05,
-      "comment_count": 3,
-      "created_at": "2026-10-22T22:20:15.546762Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 913.7,
-      "tags": [
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Spain Elections",
-        "Global Elections"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve according to the political party that wins the seat in the Congress of Deputies of Spain allocated to the constituency of Ceuta as a result of this election. If the results of the specified election are not definitively known by November 30, 2027, 11:59 PM ET, …"
-    },
-    {
-      "guid": "live:1178432",
-      "event_id": "1178432",
-      "slug": "spain-general-election-pp-vox-majority",
-      "title": "Spain General Election: PP + Vox Majority?",
-      "headline": "[급등 +15%p | 85%→100%] Spain General Election: PP + Vox Majority? ($129K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-pp-vox-majority",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 135.5,
-      "tracks": [
-        "movers",
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": false,
-      "primary_market_id": "5621387",
-      "primary_label": "Spain General Election: PP + Vox Majority?",
-      "outcome_label": "Yes",
-      "price": 0.998,
-      "delta_1h": null,
-      "delta_6h": 0.118,
-      "delta_24h": 0.153,
-      "delta_7d": 0.103,
-      "top_outcomes": [
-        {
-          "label": "Yes",
-          "price": 0.998,
-          "delta_24h": 0.153,
-          "is_primary": true
-        },
-        {
-          "label": "No",
-          "price": 0.002,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 128959.31,
-      "volume_1wk": 182633.36,
-      "spike_ratio": 4.94,
-      "liquidity": 48285.02,
-      "open_interest": 114226.9,
-      "comment_count": 4,
-      "created_at": "2026-10-12T18:27:41.370901Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 1157.6,
-      "tags": [
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Global Elections",
-        "International Election Props"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve to “Yes” if the People’s Party (PP) and Vox win a combined total of 176 seats or more in the Congress of Deputies of Spain as a result of this election. Otherwise, this market will resolve to “No”. If the results of the specified election are not definitively k…"
-    },
-    {
-      "guid": "live:91926",
-      "event_id": "91926",
-      "slug": "extended-fdv-above-one-day-after-launch",
-      "title": "Extended FDV above ___ one day after launch?",
-      "headline": "[급등 +16%p | 42%→58% · 판세반전] Extended FDV above ___ one day after launch? [$150M] ($83K/24h)",
-      "url": "https://polymarket.com/event/extended-fdv-above-one-day-after-launch",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 125.0,
-      "tracks": [
-        "movers"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": false,
-      "is_multi_market": true,
-      "primary_market_id": "1383905",
-      "primary_label": "$150M",
-      "outcome_label": "Yes",
-      "price": 0.585,
-      "delta_1h": 0.06,
-      "delta_6h": -0.01,
-      "delta_24h": 0.16,
-      "delta_7d": -0.02,
-      "top_outcomes": [
-        {
-          "label": "$50M",
-          "price": 0.983,
-          "delta_24h": 0.0365,
-          "is_primary": false
-        },
-        {
-          "label": "$100M",
-          "price": 0.865,
-          "delta_24h": 0.075,
-          "is_primary": false
-        },
-        {
-          "label": "$150M",
-          "price": 0.585,
-          "delta_24h": 0.16,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 83376.75,
-      "volume_1wk": 210499.08,
-      "spike_ratio": 2.77,
-      "liquidity": 280471.37,
-      "open_interest": 963145.52,
-      "comment_count": 52,
-      "created_at": "2025-11-27T17:26:34.835236Z",
-      "end_date": "2027-01-01T05:00:00Z",
-      "age_hours": 8814.6,
-      "tags": [
-        "FDV",
-        "Crypto",
-        "Pre-Market",
-        "Extended"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the Fully Diluted Valuation of Extended's token is greater than the value specified in the title 1 day after launch. Otherwise, the market will resolve to \"No.\" The token must be actively, publicly transferable and tradable to be considered a launch. The FDV will be determined using the total token supply multiplied by the token price. \"1 day after launch\" is defined as 4:00 PM ET…"
-    },
-    {
-      "guid": "live:1450578",
-      "event_id": "1450578",
-      "slug": "which-ai-labs-will-be-acquired-before-2028",
-      "title": "Which AI labs will be acquired before 2028?",
-      "headline": "[급등 +17%p | 54%→71%] Which AI labs will be acquired before 2028? [Inception Labs] ($37K/24h)",
-      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-before-2028",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 112.2,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7299071",
-      "primary_label": "Inception Labs",
-      "outcome_label": "Yes",
-      "price": 0.71,
-      "delta_1h": 0.005,
-      "delta_6h": 0.005,
-      "delta_24h": 0.175,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "Inception Labs",
-          "price": 0.71,
-          "delta_24h": 0.175,
-          "is_primary": true
-        },
-        {
-          "label": "Reflection AI",
-          "price": 0.325,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "Physical Intelligence",
-          "price": 0.26,
-          "delta_24h": 0.0,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 37335.73,
-      "volume_1wk": 91701.71,
-      "spike_ratio": 2.85,
-      "liquidity": 227282.51,
-      "open_interest": 26968.74,
-      "comment_count": 0,
-      "created_at": "2026-11-24T01:43:17.564789Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 142.4,
-      "tags": [
-        "AI",
-        "Tech",
-        "Finance",
-        "Big Tech",
-        "Business",
-        "Acquisitions"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if, between market creation and December 31, 2027, 11:59 PM ET, the listed company and/or an acquiring entity officially announce that they have entered into a definitive agreement for that entity to acquire the listed company. Otherwise, this market will resolve to \"No\". The announcement must be made by the listed company, the acquiring entity, or both, for example through a press r…"
-    },
-    {
       "guid": "live:96069",
       "event_id": "96069",
       "slug": "pedro-snchez-out-as-pm-of-spain-by",
       "title": "Pedro Sánchez out as PM of Spain by...?",
-      "headline": "[급락 -9%p | 41%→32%] Pedro Sánchez out as PM of Spain by...? [January 15, 2027] ($39K/24h)",
+      "headline": "[급락 -9%p | 17%→8%] Pedro Sánchez out as PM of Spain by...? [December 31, 2026] ($40K/24h)",
       "url": "https://polymarket.com/event/pedro-snchez-out-as-pm-of-spain-by",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 103.0,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 104.5,
       "tracks": [
         "macro-tech"
       ],
@@ -1322,43 +1122,43 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "5730983",
-      "primary_label": "January 15, 2027",
+      "primary_market_id": "802374",
+      "primary_label": "December 31, 2026",
       "outcome_label": "Yes",
-      "price": 0.32,
-      "delta_1h": -0.115,
-      "delta_6h": -0.085,
-      "delta_24h": -0.085,
-      "delta_7d": -0.11,
+      "price": 0.08,
+      "delta_1h": -0.015,
+      "delta_6h": -0.04,
+      "delta_24h": -0.095,
+      "delta_7d": -0.03,
       "top_outcomes": [
         {
           "label": "January 31, 2027",
-          "price": 0.725,
-          "delta_24h": 0.01,
+          "price": 0.775,
+          "delta_24h": 0.04,
           "is_primary": false
         },
         {
           "label": "January 15, 2027",
-          "price": 0.32,
-          "delta_24h": -0.085,
-          "is_primary": true
+          "price": 0.38,
+          "delta_24h": -0.025,
+          "is_primary": false
         },
         {
           "label": "December 31, 2026",
-          "price": 0.12,
-          "delta_24h": -0.005,
-          "is_primary": false
+          "price": 0.08,
+          "delta_24h": -0.095,
+          "is_primary": true
         }
       ],
-      "volume_24h": 38580.12,
-      "volume_1wk": 49086.32,
-      "spike_ratio": 5.5,
-      "liquidity": 63027.57,
-      "open_interest": 113955.65,
+      "volume_24h": 40399.8,
+      "volume_1wk": 54049.35,
+      "spike_ratio": 5.23,
+      "liquidity": 80345.13,
+      "open_interest": 114179.67,
       "comment_count": 164,
       "created_at": "2025-12-02T22:40:18.95367Z",
       "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 8689.4,
+      "age_hours": 8697.4,
       "tags": [
         "Politics",
         "Geopolitics",
@@ -1372,15 +1172,14 @@
       "event_id": "1266253",
       "slug": "next-israeli-government-formed-by",
       "title": "Next Israeli government formed by...?",
-      "headline": "[자금급증 4.1x | 32%] Next Israeli government formed by...? [December 6, 2026] ($195K/24h)",
+      "headline": "[급락 -10%p | 69%→59%] Next Israeli government formed by...? [December 15, 2026] ($193K/24h)",
       "url": "https://polymarket.com/event/next-israeli-government-formed-by",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 94.6,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 92.8,
       "tracks": [
-        "movers",
         "surge",
         "macro-tech"
       ],
@@ -1389,49 +1188,49 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7350592",
-      "primary_label": "December 6, 2026",
+      "primary_market_id": "6935423",
+      "primary_label": "December 15, 2026",
       "outcome_label": "Yes",
-      "price": 0.32,
-      "delta_1h": 0.005,
-      "delta_6h": -0.09,
-      "delta_24h": -0.02,
-      "delta_7d": null,
+      "price": 0.59,
+      "delta_1h": null,
+      "delta_6h": -0.025,
+      "delta_24h": -0.1,
+      "delta_7d": 0.325,
       "top_outcomes": [
         {
           "label": "June 30, 2027",
-          "price": 0.932,
-          "delta_24h": 0.037,
+          "price": 0.894,
+          "delta_24h": -0.026,
           "is_primary": false
         },
         {
           "label": "February 28, 2027",
-          "price": 0.815,
-          "delta_24h": -0.02,
+          "price": 0.86,
+          "delta_24h": 0.005,
           "is_primary": false
         },
         {
           "label": "December 31, 2026",
-          "price": 0.74,
-          "delta_24h": 0.02,
+          "price": 0.765,
+          "delta_24h": -0.035,
           "is_primary": false
         },
         {
-          "label": "December 6, 2026",
-          "price": 0.32,
-          "delta_24h": -0.02,
+          "label": "December 15, 2026",
+          "price": 0.59,
+          "delta_24h": -0.1,
           "is_primary": true
         }
       ],
-      "volume_24h": 195421.56,
-      "volume_1wk": 334934.47,
-      "spike_ratio": 4.08,
-      "liquidity": 188455.29,
-      "open_interest": 167711.8,
-      "comment_count": 37,
+      "volume_24h": 193104.62,
+      "volume_1wk": 386937.82,
+      "spike_ratio": 3.49,
+      "liquidity": 257741.18,
+      "open_interest": 175999.74,
+      "comment_count": 40,
       "created_at": "2026-10-27T14:06:40.836516Z",
       "end_date": "2027-07-01T03:59:00Z",
-      "age_hours": 802.0,
+      "age_hours": 810.0,
       "tags": [
         "World",
         "Israel",
@@ -1443,17 +1242,17 @@
       "description_excerpt": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.” To qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe. Only a government formed as a result of the 2026 Knesset election or any subsequen…"
     },
     {
-      "guid": "live:1456251",
-      "event_id": "1456251",
-      "slug": "which-ai-companies-default-before-2028-1",
-      "title": "Which AI companies default before 2028?",
-      "headline": "[급락 -10%p | 18%→8%] Which AI companies default before 2028? [Crusoe] ($29K/24h)",
-      "url": "https://polymarket.com/event/which-ai-companies-default-before-2028-1",
+      "guid": "live:1460803",
+      "event_id": "1460803",
+      "slug": "which-ai-companies-get-a-credit-downgrade-before-2028",
+      "title": "Which AI companies get a credit downgrade before 2028?",
+      "headline": "[급락 -10%p | 48%→38%] Which AI companies get a credit downgrade before 2028? [CoreWeave] ($48K/24h)",
+      "url": "https://polymarket.com/event/which-ai-companies-get-a-credit-downgrade-before-2028",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 90.3,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 89.2,
       "tracks": [
         "macro-tech"
       ],
@@ -1462,71 +1261,132 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7333946",
-      "primary_label": "Crusoe",
+      "primary_market_id": "7359071",
+      "primary_label": "CoreWeave",
       "outcome_label": "Yes",
-      "price": 0.083,
-      "delta_1h": 0.0005,
-      "delta_6h": null,
-      "delta_24h": -0.097,
+      "price": 0.38,
+      "delta_1h": 0.04,
+      "delta_6h": -0.1,
+      "delta_24h": -0.1,
       "delta_7d": null,
       "top_outcomes": [
         {
+          "label": "Oracle",
+          "price": 0.63,
+          "delta_24h": 0.07,
+          "is_primary": false
+        },
+        {
+          "label": "SoftBank Group",
+          "price": 0.62,
+          "delta_24h": 0.145,
+          "is_primary": false
+        },
+        {
+          "label": "Core Scientific",
+          "price": 0.58,
+          "delta_24h": 0.195,
+          "is_primary": false
+        },
+        {
           "label": "CoreWeave",
-          "price": 0.4,
-          "delta_24h": -0.08,
-          "is_primary": false
-        },
-        {
-          "label": "Nscale",
-          "price": 0.265,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "Applied Digital",
-          "price": 0.255,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "Crusoe",
-          "price": 0.083,
-          "delta_24h": -0.097,
+          "price": 0.38,
+          "delta_24h": -0.1,
           "is_primary": true
         }
       ],
-      "volume_24h": 29102.8,
-      "volume_1wk": 49875.99,
-      "spike_ratio": 4.08,
-      "liquidity": 104450.8,
-      "open_interest": 26154.8,
+      "volume_24h": 48313.86,
+      "volume_1wk": 91497.14,
+      "spike_ratio": 3.7,
+      "liquidity": 135144.51,
+      "open_interest": 22045.54,
       "comment_count": 0,
-      "created_at": "2026-11-25T02:33:11.581732Z",
+      "created_at": "2026-11-25T23:00:06.343446Z",
       "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 117.5,
+      "age_hours": 105.1,
       "tags": [
         "AI",
+        "KPI",
         "Tech",
+        "Economy",
         "Finance",
-        "Open AI",
-        "Business",
-        "AI Bubble"
+        "Big Tech"
       ],
-      "description_excerpt": "Summary (context only; the rules below govern): this market tracks whether the Listed Company or any company it controls, including vehicles that finance its data centers and chips, has a Credit Event. It captures more than credit default swaps (CDS) do. This market will resolve to \"Yes\" if any Group Company has a Credit Event after this market is created and on or before December 31, 2027, 11:59 PM ET. Otherwise, it…"
+      "description_excerpt": "This market will resolve to \"Yes\" if S&P Global Ratings, Moody's Ratings, or Fitch Ratings publishes a rating action lowering its long-term credit rating for the company named in this market's question by one or more notches between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying downgrade by any one of the three agencies is enough for a \"Yes\" resolution. …"
     },
     {
-      "guid": "live:1461523",
-      "event_id": "1461523",
-      "slug": "h200-average-rental-price-in-december-2026",
-      "title": "H200 average rental price in December 2026?",
-      "headline": "[급등 +8%p | 44%→52%] H200 average rental price in December 2026? [Above $6.75] ($489K/24h)",
-      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "guid": "live:73339",
+      "event_id": "73339",
+      "slug": "foreign-intervention-in-gaza-by",
+      "title": "Foreign intervention in Gaza by..?",
+      "headline": "[급등 +9%p | 3%→12%] Foreign intervention in Gaza by..? ($32K/24h)",
+      "url": "https://polymarket.com/event/foreign-intervention-in-gaza-by",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 88.6,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 88.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": false,
+      "primary_market_id": "2749311",
+      "primary_label": "December 31",
+      "outcome_label": "Yes",
+      "price": 0.1215,
+      "delta_1h": 0.0045,
+      "delta_6h": null,
+      "delta_24h": 0.0855,
+      "delta_7d": 0.0665,
+      "top_outcomes": [
+        {
+          "label": "Yes",
+          "price": 0.1215,
+          "delta_24h": 0.0855,
+          "is_primary": true
+        },
+        {
+          "label": "No",
+          "price": 0.8785,
+          "delta_24h": null,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 32274.04,
+      "volume_1wk": 52327.41,
+      "spike_ratio": 4.32,
+      "liquidity": 38473.44,
+      "open_interest": 65805.12,
+      "comment_count": 0,
+      "created_at": "2025-11-05T02:50:45.797302Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 9365.3,
+      "tags": [
+        "Politics",
+        "Gaza",
+        "Israel",
+        "Geopolitics",
+        "World",
+        "Middle East"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if police officers, security forces, or military personnel belonging to neither Israel nor a Palestinian entity begin an officially acknowledged police, military, peacekeeping, and/or security operation on the ground within Gaza by March 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". The foreign personnel must physically enter the terrestrial territory of the Gaz…"
+    },
+    {
+      "guid": "live:1470179",
+      "event_id": "1470179",
+      "slug": "next-general-secretary-of-the-chinese-communist-party",
+      "title": "Next General Secretary of the Chinese Communist Party?",
+      "headline": "[자금급증 5.3x | 3%] Next General Secretary of the Chinese Communist Party? [Li Qiang] ($155K/24h)",
+      "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 84.9,
       "tracks": [
         "surge",
         "macro-tech"
@@ -1536,142 +1396,65 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7362304",
-      "primary_label": "Above $6.75",
+      "primary_market_id": "7404200",
+      "primary_label": "Li Qiang",
       "outcome_label": "Yes",
-      "price": 0.515,
-      "delta_1h": 0.01,
-      "delta_6h": 0.01,
-      "delta_24h": 0.08,
+      "price": 0.0295,
+      "delta_1h": 0.0035,
+      "delta_6h": -0.0285,
+      "delta_24h": -0.044,
       "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "Above $5.00",
-          "price": 0.9595,
-          "delta_24h": 0.0145,
+          "label": "Xi Jinping",
+          "price": 0.957,
+          "delta_24h": 0.0365,
           "is_primary": false
         },
         {
-          "label": "Above $5.25",
-          "price": 0.955,
-          "delta_24h": 0.02,
-          "is_primary": false
-        },
-        {
-          "label": "Above $5.50",
-          "price": 0.915,
-          "delta_24h": 0.02,
-          "is_primary": false
-        },
-        {
-          "label": "Above $6.75",
-          "price": 0.515,
-          "delta_24h": 0.08,
+          "label": "Li Qiang",
+          "price": 0.0295,
+          "delta_24h": -0.044,
           "is_primary": true
+        },
+        {
+          "label": "None by December 31, 2027",
+          "price": 0.0085,
+          "delta_24h": 0.0065,
+          "is_primary": false
         }
       ],
-      "volume_24h": 488681.39,
-      "volume_1wk": 910764.78,
-      "spike_ratio": 3.76,
-      "liquidity": 640911.99,
-      "open_interest": 119187.33,
-      "comment_count": 0,
-      "created_at": "2026-11-26T02:27:03.963165Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 93.6,
+      "volume_24h": 154850.99,
+      "volume_1wk": 202976.71,
+      "spike_ratio": 5.34,
+      "liquidity": 719134.67,
+      "open_interest": 59322.51,
+      "comment_count": 12,
+      "created_at": "2026-11-27T22:02:10.604011Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 58.1,
       "tags": [
-        "AI",
-        "H200",
-        "Ornn",
-        "Tech",
-        "NVIDIA",
-        "Compute"
+        "Xi",
+        "China",
+        "World",
+        "purges",
+        "Politics",
+        "Geopolitics"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
-    },
-    {
-      "guid": "live:1450805",
-      "event_id": "1450805",
-      "slug": "what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
-      "title": "What will Jensen Huang say during his GTC Washington, D.C. keynote?",
-      "headline": "[급락 -13%p | 21%→8%] What will Jensen Huang say during his GTC Washington, D.C. keynote? [SI / Super Intelligence] ($28K/24h)",
-      "url": "https://polymarket.com/event/what-will-jensen-huang-say-during-his-gtc-washington-dc-keynote",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 71.8,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7300521",
-      "primary_label": "SI / Super Intelligence",
-      "outcome_label": "Yes",
-      "price": 0.085,
-      "delta_1h": -0.005,
-      "delta_6h": -0.07,
-      "delta_24h": -0.13,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "AI (30+ times)",
-          "price": 0.115,
-          "delta_24h": -0.05,
-          "is_primary": false
-        },
-        {
-          "label": "My Family",
-          "price": 0.112,
-          "delta_24h": -0.02,
-          "is_primary": false
-        },
-        {
-          "label": "Affair / Spy",
-          "price": 0.09,
-          "delta_24h": 0.015,
-          "is_primary": false
-        },
-        {
-          "label": "SI / Super Intelligence",
-          "price": 0.085,
-          "delta_24h": -0.13,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 28326.44,
-      "volume_1wk": 149327.15,
-      "spike_ratio": 1.33,
-      "liquidity": 41433.75,
-      "open_interest": 42348.06,
-      "comment_count": 7,
-      "created_at": "2026-11-24T02:56:04.795104Z",
-      "end_date": "2026-12-02T04:59:00Z",
-      "age_hours": 141.1,
-      "tags": [
-        "Tech",
-        "Culture",
-        "Big Tech",
-        "Mentions"
-      ],
-      "description_excerpt": "Jensen Huang is scheduled to deliver the keynote at NVIDIA GTC Washington, D.C. on December 1, 2026, at 2:00 PM ET (see: https://www.nvidia.com/gtc/dc). This market will resolve to \"Yes\" if Jensen Huang says the listed term during the specified appearance. Otherwise, the market will resolve to \"No\". This market is explicitly about Jensen Huang's keynote at NVIDIA GTC Washington, D.C. The keynote may be given on any d…"
+      "description_excerpt": "This market will resolve to the next individual elected or officially announced as General Secretary of the Central Committee of the Communist Party of China (“中共中央总书记”) after market creation. The re-election of the incumbent General Secretary will count. For example, if Xi Jinping is re-elected General Secretary at the First Plenary Session of the 21st Central Committee, expected to be held immediately after the 21s…"
     },
     {
       "guid": "live:994486",
       "event_id": "994486",
       "slug": "how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
       "title": "How many more Millennium Prize Problems will AI solve in 2026?",
-      "headline": "[급락 -12%p | 46%→34%] How many more Millennium Prize Problems will AI solve in 2026? [0] ($54K/24h)",
+      "headline": "[급등 +14%p | 38%→52%] How many more Millennium Prize Problems will AI solve in 2026? [1] ($74K/24h)",
       "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 67.7,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 81.0,
       "tracks": [
         "movers",
         "macro-tech"
@@ -1681,43 +1464,43 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "4412321",
-      "primary_label": "0",
+      "primary_market_id": "4412322",
+      "primary_label": "1",
       "outcome_label": "Yes",
-      "price": 0.344,
-      "delta_1h": 0.0735,
-      "delta_6h": -0.103,
-      "delta_24h": -0.122,
-      "delta_7d": 0.119,
+      "price": 0.515,
+      "delta_1h": 0.045,
+      "delta_6h": 0.095,
+      "delta_24h": 0.14,
+      "delta_7d": 0.01,
       "top_outcomes": [
         {
           "label": "1",
-          "price": 0.42,
-          "delta_24h": 0.055,
-          "is_primary": false
-        },
-        {
-          "label": "0",
-          "price": 0.344,
-          "delta_24h": -0.122,
+          "price": 0.515,
+          "delta_24h": 0.14,
           "is_primary": true
         },
         {
+          "label": "0",
+          "price": 0.3845,
+          "delta_24h": -0.07,
+          "is_primary": false
+        },
+        {
           "label": "2",
-          "price": 0.147,
-          "delta_24h": 0.0245,
+          "price": 0.0805,
+          "delta_24h": -0.0525,
           "is_primary": false
         }
       ],
-      "volume_24h": 53554.86,
-      "volume_1wk": 455116.64,
-      "spike_ratio": 0.82,
-      "liquidity": 58866.1,
-      "open_interest": 182138.42,
+      "volume_24h": 74274.33,
+      "volume_1wk": 420240.67,
+      "spike_ratio": 1.24,
+      "liquidity": 57407.09,
+      "open_interest": 178045.76,
       "comment_count": 0,
       "created_at": "2026-09-09T16:05:19.70338Z",
       "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 1952.0,
+      "age_hours": 1960.0,
       "tags": [
         "AI",
         "Math",
@@ -1729,17 +1512,701 @@
       "description_excerpt": "This market will resolve according to the number of distinct qualifying Millennium Prize Problems for which an eligible AI lab announces a solution by December 31, 2026, 11:59 PM ET. Each qualifying problem is counted once, regardless of how many eligible AI labs announce a solution to it or how many announcements are made. The qualifying problems are, in alphabetical order, the Birch and Swinnerton-Dyer Conjecture, …"
     },
     {
-      "guid": "live:1337182",
-      "event_id": "1337182",
-      "slug": "us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
-      "title": "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-      "headline": "[급등 +11%p | 75%→86%] US x Iran Effective Ceasefire begins by...? (2 week pause) [November 22] ($60K/24h)",
-      "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108",
+      "guid": "live:1461528",
+      "event_id": "1461528",
+      "slug": "h200-average-rental-price-in-september-2027",
+      "title": "H200 average rental price in September 2027?",
+      "headline": "[급등 +5%p | 47%→52%] H200 average rental price in September 2027? [Above $6.00] ($45K/24h)",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-september-2027",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 62.6,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 71.3,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7362346",
+      "primary_label": "Above $6.00",
+      "outcome_label": "Yes",
+      "price": 0.515,
+      "delta_1h": null,
+      "delta_6h": 0.0,
+      "delta_24h": 0.05,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Above $2.00",
+          "price": 0.915,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $4.00",
+          "price": 0.735,
+          "delta_24h": 0.02,
+          "is_primary": false
+        },
+        {
+          "label": "Above $6.00",
+          "price": 0.515,
+          "delta_24h": 0.05,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 44937.74,
+      "volume_1wk": 75400.6,
+      "spike_ratio": 4.17,
+      "liquidity": 102217.84,
+      "open_interest": 11490.26,
+      "comment_count": 0,
+      "created_at": "2026-11-26T02:27:15.196192Z",
+      "end_date": "2027-10-01T03:59:00Z",
+      "age_hours": 101.7,
+      "tags": [
+        "AI",
+        "H200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in September 2027 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in September 2027 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within September 2027, as published by Ornn, rounded to the nearest cent. A daily settled value is considered…"
+    },
+    {
+      "guid": "live:1445758",
+      "event_id": "1445758",
+      "slug": "b200-average-rental-price-in-december-2027",
+      "title": "B200 average rental price in December 2027?",
+      "headline": "[급등 +11%p | 35%→46%] B200 average rental price in December 2027? [Above $8.00] ($46K/24h)",
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2027",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 67.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7277983",
+      "primary_label": "Above $8.00",
+      "outcome_label": "Yes",
+      "price": 0.465,
+      "delta_1h": null,
+      "delta_6h": 0.07,
+      "delta_24h": 0.11,
+      "delta_7d": -0.1,
+      "top_outcomes": [
+        {
+          "label": "Above $1.50",
+          "price": 0.915,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $3.00",
+          "price": 0.855,
+          "delta_24h": -0.02,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.00",
+          "price": 0.725,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $8.00",
+          "price": 0.465,
+          "delta_24h": 0.11,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 45707.72,
+      "volume_1wk": 214711.36,
+      "spike_ratio": 1.49,
+      "liquidity": 224199.65,
+      "open_interest": 48863.47,
+      "comment_count": 0,
+      "created_at": "2026-11-23T03:03:04.079067Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 173.1,
+      "tags": [
+        "AI",
+        "B200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2027 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn B200 index value in December 2027 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2027, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
+    },
+    {
+      "guid": "live:1040602",
+      "event_id": "1040602",
+      "slug": "best-chinese-ai-company-end-of-november",
+      "title": "Best Chinese AI Company end of November?",
+      "headline": "[급등 +7%p | 90%→97%] Best Chinese AI Company end of November? [Xiaomi] ($51K/24h)",
+      "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 62.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4664499",
+      "primary_label": "Xiaomi",
+      "outcome_label": "Yes",
+      "price": 0.9685,
+      "delta_1h": 0.008,
+      "delta_6h": 0.03,
+      "delta_24h": 0.069,
+      "delta_7d": 0.342,
+      "top_outcomes": [
+        {
+          "label": "Xiaomi",
+          "price": 0.9685,
+          "delta_24h": 0.069,
+          "is_primary": true
+        },
+        {
+          "label": "Alibaba",
+          "price": 0.0315,
+          "delta_24h": -0.0335,
+          "is_primary": false
+        },
+        {
+          "label": "Tencent",
+          "price": 0.004,
+          "delta_24h": -0.0075,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 51028.06,
+      "volume_1wk": 135392.96,
+      "spike_ratio": 2.64,
+      "liquidity": 76576.24,
+      "open_interest": 47772.68,
+      "comment_count": 0,
+      "created_at": "2026-09-18T00:06:13.042012Z",
+      "end_date": "2026-12-01T04:59:00Z",
+      "age_hours": 1760.0,
+      "tags": [
+        "AI",
+        "Tech",
+        "China",
+        "Moonshot",
+        "AI Rankings",
+        "Recurring"
+      ],
+      "description_excerpt": "This market will resolve according to the company that owns the model that has the highest arena rank among primarily Chinese companies, based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab is checked on November 30, 2026, 12:00 PM ET. Chinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. C…"
+    },
+    {
+      "guid": "live:1445765",
+      "event_id": "1445765",
+      "slug": "h100-average-rental-price-in-december-2027",
+      "title": "H100 average rental price in December 2027?",
+      "headline": "[현재 14%] H100 average rental price in December 2027? [Above $7.00] ($50K/24h)",
+      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2027",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 59.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7290257",
+      "primary_label": "Above $7.00",
+      "outcome_label": "Yes",
+      "price": 0.135,
+      "delta_1h": null,
+      "delta_6h": 0.0,
+      "delta_24h": 0.04,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Above $0.50",
+          "price": 0.949,
+          "delta_24h": 0.0005,
+          "is_primary": false
+        },
+        {
+          "label": "Above $1.00",
+          "price": 0.895,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $1.50",
+          "price": 0.795,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $7.00",
+          "price": 0.135,
+          "delta_24h": 0.04,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 50452.39,
+      "volume_1wk": 100299.93,
+      "spike_ratio": 3.52,
+      "liquidity": 151609.1,
+      "open_interest": 42062.68,
+      "comment_count": 0,
+      "created_at": "2026-11-23T03:04:58.601485Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 173.0,
+      "tags": [
+        "AI",
+        "H100",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H100 index value in December 2027 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H100 index value in December 2027 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H100 index dated within December 2027, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
+    },
+    {
+      "guid": "live:794064",
+      "event_id": "794064",
+      "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+      "title": "US-Iran Hormuz Agreement by...?",
+      "headline": "[급락 -6%p | 58%→52%] US-Iran Hormuz Agreement by...? [June 30, 2027] ($69K/24h)",
+      "url": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 59.0,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7394134",
+      "primary_label": "June 30, 2027",
+      "outcome_label": "Yes",
+      "price": 0.52,
+      "delta_1h": null,
+      "delta_6h": 0.0,
+      "delta_24h": -0.065,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.72,
+          "delta_24h": -0.06,
+          "is_primary": false
+        },
+        {
+          "label": "June 30, 2027",
+          "price": 0.52,
+          "delta_24h": -0.065,
+          "is_primary": true
+        },
+        {
+          "label": "March 31, 2027",
+          "price": 0.37,
+          "delta_24h": -0.03,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 69010.36,
+      "volume_1wk": 196302.21,
+      "spike_ratio": 2.46,
+      "liquidity": 214304.34,
+      "open_interest": 259870.56,
+      "comment_count": 0,
+      "created_at": "2026-08-04T02:57:41.945147Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 2837.1,
+      "tags": [
+        "Iran",
+        "Trump",
+        "Peace Deal",
+        "Geopolitics",
+        "Strait of Hormuz",
+        "Oil"
+      ],
+      "description_excerpt": "This market will resolve to “Yes” if a diplomatic agreement between the United States and Iran over traffic in the strait of Hormuz is announced by the specified date, 11:59 PM ET. A diplomatic agreement refers to an official agreement, treaty, deal, or substantially similar diplomatic instrument that establishes agreed actions, policies, obligations, or commitments between the United States and Iran. A qualifying di…"
+    }
+  ],
+  "published_items": [
+    {
+      "guid": "pm:1269646:macro-tech:20261130",
+      "event_id": "1269646",
+      "slug": "quito-mayoral-election-winner-2026",
+      "title": "Quito Mayoral Election Winner",
+      "headline": "[급등 +45%p | 55%→100%] Quito Mayoral Election Winner [Pabel Muñoz] ($25K/24h)",
+      "url": "https://polymarket.com/event/quito-mayoral-election-winner-2026",
+      "is_update": false,
+      "prev_published_price": 0.33,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 223.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "6329508",
+      "primary_label": "Pabel Muñoz",
+      "outcome_label": "Yes",
+      "price": 0.9995,
+      "delta_1h": 0.0105,
+      "delta_6h": 0.0745,
+      "delta_24h": 0.4495,
+      "delta_7d": 0.5095,
+      "top_outcomes": [
+        {
+          "label": "Pabel Muñoz",
+          "price": 0.9995,
+          "delta_24h": 0.4495,
+          "is_primary": true
+        },
+        {
+          "label": "Jorge Yunda",
+          "price": 0.0005,
+          "delta_24h": -0.0345,
+          "is_primary": false
+        },
+        {
+          "label": "Harold Burbano",
+          "price": 0.0005,
+          "delta_24h": -0.3345,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 25118.19,
+      "volume_1wk": 76425.25,
+      "spike_ratio": 2.3,
+      "liquidity": 157003.21,
+      "open_interest": 26682.52,
+      "comment_count": 6,
+      "created_at": "2026-10-28T02:38:41.347853Z",
+      "end_date": "2026-11-30T04:59:00Z",
+      "age_hours": 797.5,
+      "tags": [
+        "Ecuador",
+        "Politics",
+        "Elections",
+        "Main Election",
+        "Global Elections"
+      ],
+      "description_excerpt": "The 2026 Quito, Ecuador mayoral election is currently scheduled to be held on November 29, 2026. This market will resolve according to the candidate who becomes the next Mayor of Quito as a result of this election. Temporary, interim, or placeholder mayors appointed before the election will not be considered. If the result of this election isn't known by June 30, 2027, 11:59 PM ET, the market will resolve to \"Other\".…"
+    },
+    {
+      "guid": "pm:879908:macro-tech:upd:2026113008",
+      "event_id": "879908",
+      "slug": "victoria-parliamentary-election-2nd-place",
+      "title": "Victoria Parliamentary Election: 2nd Place",
+      "headline": "[UPDATE · 현재 87%] Victoria Parliamentary Election: 2nd Place [Greens] ($28K/24h)",
+      "url": "https://polymarket.com/event/victoria-parliamentary-election-2nd-place",
+      "is_update": true,
+      "prev_published_price": 0.7545,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 131.9,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "3740651",
+      "primary_label": "Greens",
+      "outcome_label": "Yes",
+      "price": 0.869,
+      "delta_1h": -0.0545,
+      "delta_6h": 0.2685,
+      "delta_24h": -0.044,
+      "delta_7d": 0.8665,
+      "top_outcomes": [
+        {
+          "label": "Greens",
+          "price": 0.869,
+          "delta_24h": -0.044,
+          "is_primary": true
+        },
+        {
+          "label": "Labor",
+          "price": 0.079,
+          "delta_24h": -0.0015,
+          "is_primary": false
+        },
+        {
+          "label": "One Nation",
+          "price": 0.0005,
+          "delta_24h": -0.003,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 28222.33,
+      "volume_1wk": 165078.16,
+      "spike_ratio": 1.2,
+      "liquidity": 40352.61,
+      "open_interest": 41439.91,
+      "comment_count": 0,
+      "created_at": "2026-08-20T09:36:01.580371Z",
+      "end_date": "2026-11-29T04:59:00Z",
+      "age_hours": 2446.5,
+      "tags": [
+        "Politics",
+        "Australia",
+        "Elections",
+        "Global Elections",
+        "International Election Props",
+        "Victoria Election"
+      ],
+      "description_excerpt": "The 2026 Victorian state election is currently scheduled to be held on 28 November 2026 to elect members of the 61st Parliament of Victoria. This market will resolve to \"Yes\" according to which party or coalition wins the second-most seats in the Legislative Assembly (Victoria's lower house) as a result of the next Victorian state election. If the results of this election are not known definitively by March 31, 2027,…"
+    },
+    {
+      "guid": "pm:1412255:macro-tech:20261130",
+      "event_id": "1412255",
+      "slug": "section-232-rate-on-canadian-primary-aluminum",
+      "title": "Canadian unwrought aluminum duty rate on December 31, 2027?",
+      "headline": "[현재 64% · 판세반전] Canadian unwrought aluminum duty rate on December 31, 2027? [>40-50%] ($31K/24h)",
+      "url": "https://polymarket.com/event/section-232-rate-on-canadian-primary-aluminum",
+      "is_update": false,
+      "prev_published_price": 0.615,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 119.6,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7126288",
+      "primary_label": ">40-50%",
+      "outcome_label": "Yes",
+      "price": 0.635,
+      "delta_1h": 0.025,
+      "delta_6h": 0.18,
+      "delta_24h": 0.035,
+      "delta_7d": 0.065,
+      "top_outcomes": [
+        {
+          "label": ">40-50%",
+          "price": 0.635,
+          "delta_24h": 0.035,
+          "is_primary": true
+        },
+        {
+          "label": ">20-40%",
+          "price": 0.22,
+          "delta_24h": -0.015,
+          "is_primary": false
+        },
+        {
+          "label": "0%",
+          "price": 0.0545,
+          "delta_24h": 0.0075,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 30936.37,
+      "volume_1wk": 164540.6,
+      "spike_ratio": 1.32,
+      "liquidity": 22922.1,
+      "open_interest": 12486.01,
+      "comment_count": 1,
+      "created_at": "2026-11-17T21:33:40.10535Z",
+      "end_date": "2027-12-31T05:01:00Z",
+      "age_hours": 298.5,
+      "tags": [
+        "Canada",
+        "Economy",
+        "Tariffs",
+        "Politics",
+        "Trade War",
+        "US Canada Trade War"
+      ],
+      "description_excerpt": "This market will resolve according to the Section 232 duty rate applicable to Canadian unwrought aluminum as of 12:01 AM ET on December 31, 2027. “Canadian unwrought aluminum” refers to unwrought aluminum not alloyed (HTSUS subheading 7601.10), that is a product of Canada and for which Canada is both the country of smelt and the country of most recent cast. Only the rate applicable generally to Canadian unwrought alu…"
+    },
+    {
+      "guid": "pm:1266253:surge:20261130",
+      "event_id": "1266253",
+      "slug": "next-israeli-government-formed-by",
+      "title": "Next Israeli government formed by...?",
+      "headline": "[급락 -10%p | 69%→59%] Next Israeli government formed by...? [December 15, 2026] ($193K/24h)",
+      "url": "https://polymarket.com/event/next-israeli-government-formed-by",
+      "is_update": false,
+      "prev_published_price": 0.69,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 92.8,
+      "tracks": [
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "6935423",
+      "primary_label": "December 15, 2026",
+      "outcome_label": "Yes",
+      "price": 0.59,
+      "delta_1h": null,
+      "delta_6h": -0.025,
+      "delta_24h": -0.1,
+      "delta_7d": 0.325,
+      "top_outcomes": [
+        {
+          "label": "June 30, 2027",
+          "price": 0.894,
+          "delta_24h": -0.026,
+          "is_primary": false
+        },
+        {
+          "label": "February 28, 2027",
+          "price": 0.86,
+          "delta_24h": 0.005,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.765,
+          "delta_24h": -0.035,
+          "is_primary": false
+        },
+        {
+          "label": "December 15, 2026",
+          "price": 0.59,
+          "delta_24h": -0.1,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 193104.62,
+      "volume_1wk": 386937.82,
+      "spike_ratio": 3.49,
+      "liquidity": 257741.18,
+      "open_interest": 175999.74,
+      "comment_count": 40,
+      "created_at": "2026-10-27T14:06:40.836516Z",
+      "end_date": "2027-07-01T03:59:00Z",
+      "age_hours": 810.0,
+      "tags": [
+        "World",
+        "Israel",
+        "Politics",
+        "Elections",
+        "Main Election",
+        "Israel Election"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.” To qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe. Only a government formed as a result of the 2026 Knesset election or any subsequen…"
+    },
+    {
+      "guid": "pm:73339:macro-tech:20261130",
+      "event_id": "73339",
+      "slug": "foreign-intervention-in-gaza-by",
+      "title": "Foreign intervention in Gaza by..?",
+      "headline": "[급등 +9%p | 3%→12%] Foreign intervention in Gaza by..? ($32K/24h)",
+      "url": "https://polymarket.com/event/foreign-intervention-in-gaza-by",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 88.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": false,
+      "primary_market_id": "2749311",
+      "primary_label": "December 31",
+      "outcome_label": "Yes",
+      "price": 0.1215,
+      "delta_1h": 0.0045,
+      "delta_6h": null,
+      "delta_24h": 0.0855,
+      "delta_7d": 0.0665,
+      "top_outcomes": [
+        {
+          "label": "Yes",
+          "price": 0.1215,
+          "delta_24h": 0.0855,
+          "is_primary": true
+        },
+        {
+          "label": "No",
+          "price": 0.8785,
+          "delta_24h": null,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 32274.04,
+      "volume_1wk": 52327.41,
+      "spike_ratio": 4.32,
+      "liquidity": 38473.44,
+      "open_interest": 65805.12,
+      "comment_count": 0,
+      "created_at": "2025-11-05T02:50:45.797302Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 9365.3,
+      "tags": [
+        "Politics",
+        "Gaza",
+        "Israel",
+        "Geopolitics",
+        "World",
+        "Middle East"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if police officers, security forces, or military personnel belonging to neither Israel nor a Palestinian entity begin an officially acknowledged police, military, peacekeeping, and/or security operation on the ground within Gaza by March 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". The foreign personnel must physically enter the terrestrial territory of the Gaz…"
+    },
+    {
+      "guid": "pm:994486:movers:20261130",
+      "event_id": "994486",
+      "slug": "how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "title": "How many more Millennium Prize Problems will AI solve in 2026?",
+      "headline": "[급등 +14%p | 38%→52%] How many more Millennium Prize Problems will AI solve in 2026? [1] ($74K/24h)",
+      "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
+      "is_update": false,
+      "prev_published_price": 0.466,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 81.0,
       "tracks": [
         "movers",
         "macro-tech"
@@ -1749,65 +2216,65 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "6831495",
-      "primary_label": "November 22",
+      "primary_market_id": "4412322",
+      "primary_label": "1",
       "outcome_label": "Yes",
-      "price": 0.865,
-      "delta_1h": null,
-      "delta_6h": 0.04,
-      "delta_24h": 0.11,
-      "delta_7d": 0.5,
+      "price": 0.515,
+      "delta_1h": 0.045,
+      "delta_6h": 0.095,
+      "delta_24h": 0.14,
+      "delta_7d": 0.01,
       "top_outcomes": [
         {
-          "label": "December 31",
-          "price": 0.955,
-          "delta_24h": 0.03,
-          "is_primary": false
-        },
-        {
-          "label": "November 30",
-          "price": 0.875,
-          "delta_24h": 0.065,
-          "is_primary": false
-        },
-        {
-          "label": "November 22",
-          "price": 0.865,
-          "delta_24h": 0.11,
+          "label": "1",
+          "price": 0.515,
+          "delta_24h": 0.14,
           "is_primary": true
+        },
+        {
+          "label": "0",
+          "price": 0.3845,
+          "delta_24h": -0.07,
+          "is_primary": false
+        },
+        {
+          "label": "2",
+          "price": 0.0805,
+          "delta_24h": -0.0525,
+          "is_primary": false
         }
       ],
-      "volume_24h": 60093.04,
-      "volume_1wk": 449795.02,
-      "spike_ratio": 0.94,
-      "liquidity": 119364.5,
-      "open_interest": 354919.24,
+      "volume_24h": 74274.33,
+      "volume_1wk": 420240.67,
+      "spike_ratio": 1.24,
+      "liquidity": 57407.09,
+      "open_interest": 178045.76,
       "comment_count": 0,
-      "created_at": "2026-11-08T02:48:20.729442Z",
-      "end_date": "2026-12-31T20:29:00Z",
-      "age_hours": 525.3,
+      "created_at": "2026-09-09T16:05:19.70338Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 1960.0,
       "tags": [
-        "Iran",
-        "Politics",
-        "ceasefire",
-        "Peace Deal",
-        "Geopolitics",
-        "U.S. x Iran"
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "CMI",
+        "Millennium Prize"
       ],
-      "description_excerpt": "This market will resolve to “Yes” if a continuous 14-day period during which the United States does not take a qualifying military action against Iran is completed, where the first day of that period is between market creation and the specified date (Iran Standard Time). Otherwise, this market will resolve to “No.” The first day of the 14-day period will be the calendar date (Iran Standard Time) after the most recent…"
+      "description_excerpt": "This market will resolve according to the number of distinct qualifying Millennium Prize Problems for which an eligible AI lab announces a solution by December 31, 2026, 11:59 PM ET. Each qualifying problem is counted once, regardless of how many eligible AI labs announce a solution to it or how many announcements are made. The qualifying problems are, in alphabetical order, the Birch and Swinnerton-Dyer Conjecture, …"
     },
     {
-      "guid": "live:1470179",
-      "event_id": "1470179",
-      "slug": "next-general-secretary-of-the-chinese-communist-party",
-      "title": "Next General Secretary of the Chinese Communist Party?",
-      "headline": "[현재 6%] Next General Secretary of the Chinese Communist Party? [Li Qiang] ($87K/24h)",
-      "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
+      "guid": "pm:1461528:macro-tech:20261130",
+      "event_id": "1461528",
+      "slug": "h200-average-rental-price-in-september-2027",
+      "title": "H200 average rental price in September 2027?",
+      "headline": "[급등 +5%p | 47%→52%] H200 average rental price in September 2027? [Above $6.00] ($45K/24h)",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-september-2027",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1795997090,
-      "published_at": "2026-11-30T00:04:50.729191+00:00",
-      "score": 62.5,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 71.3,
       "tracks": [
         "macro-tech"
       ],
@@ -1816,55 +2283,601 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7404200",
-      "primary_label": "Li Qiang",
+      "primary_market_id": "7362346",
+      "primary_label": "Above $6.00",
       "outcome_label": "Yes",
-      "price": 0.058,
+      "price": 0.515,
       "delta_1h": null,
-      "delta_6h": 0.0085,
-      "delta_24h": 0.003,
+      "delta_6h": 0.0,
+      "delta_24h": 0.05,
       "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "Xi Jinping",
-          "price": 0.9315,
-          "delta_24h": -0.0035,
+          "label": "Above $2.00",
+          "price": 0.915,
+          "delta_24h": 0.0,
           "is_primary": false
         },
         {
-          "label": "Li Qiang",
-          "price": 0.058,
-          "delta_24h": 0.003,
+          "label": "Above $4.00",
+          "price": 0.735,
+          "delta_24h": 0.02,
+          "is_primary": false
+        },
+        {
+          "label": "Above $6.00",
+          "price": 0.515,
+          "delta_24h": 0.05,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 44937.74,
+      "volume_1wk": 75400.6,
+      "spike_ratio": 4.17,
+      "liquidity": 102217.84,
+      "open_interest": 11490.26,
+      "comment_count": 0,
+      "created_at": "2026-11-26T02:27:15.196192Z",
+      "end_date": "2027-10-01T03:59:00Z",
+      "age_hours": 101.7,
+      "tags": [
+        "AI",
+        "H200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in September 2027 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in September 2027 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within September 2027, as published by Ornn, rounded to the nearest cent. A daily settled value is considered…"
+    },
+    {
+      "guid": "pm:1445758:macro-tech:20261130",
+      "event_id": "1445758",
+      "slug": "b200-average-rental-price-in-december-2027",
+      "title": "B200 average rental price in December 2027?",
+      "headline": "[급등 +11%p | 35%→46%] B200 average rental price in December 2027? [Above $8.00] ($46K/24h)",
+      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2027",
+      "is_update": false,
+      "prev_published_price": 0.595,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 67.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7277983",
+      "primary_label": "Above $8.00",
+      "outcome_label": "Yes",
+      "price": 0.465,
+      "delta_1h": null,
+      "delta_6h": 0.07,
+      "delta_24h": 0.11,
+      "delta_7d": -0.1,
+      "top_outcomes": [
+        {
+          "label": "Above $1.50",
+          "price": 0.915,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $3.00",
+          "price": 0.855,
+          "delta_24h": -0.02,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.00",
+          "price": 0.725,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Above $8.00",
+          "price": 0.465,
+          "delta_24h": 0.11,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 45707.72,
+      "volume_1wk": 214711.36,
+      "spike_ratio": 1.49,
+      "liquidity": 224199.65,
+      "open_interest": 48863.47,
+      "comment_count": 0,
+      "created_at": "2026-11-23T03:03:04.079067Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 173.1,
+      "tags": [
+        "AI",
+        "B200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2027 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn B200 index value in December 2027 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2027, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
+    },
+    {
+      "guid": "pm:1040602:macro-tech:20261130",
+      "event_id": "1040602",
+      "slug": "best-chinese-ai-company-end-of-november",
+      "title": "Best Chinese AI Company end of November?",
+      "headline": "[급등 +7%p | 90%→97%] Best Chinese AI Company end of November? [Xiaomi] ($51K/24h)",
+      "url": "https://polymarket.com/event/best-chinese-ai-company-end-of-november",
+      "is_update": false,
+      "prev_published_price": 0.25,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 62.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4664499",
+      "primary_label": "Xiaomi",
+      "outcome_label": "Yes",
+      "price": 0.9685,
+      "delta_1h": 0.008,
+      "delta_6h": 0.03,
+      "delta_24h": 0.069,
+      "delta_7d": 0.342,
+      "top_outcomes": [
+        {
+          "label": "Xiaomi",
+          "price": 0.9685,
+          "delta_24h": 0.069,
           "is_primary": true
         },
         {
-          "label": "Ding Xuexiang",
-          "price": 0.0075,
-          "delta_24h": -0.0005,
+          "label": "Alibaba",
+          "price": 0.0315,
+          "delta_24h": -0.0335,
+          "is_primary": false
+        },
+        {
+          "label": "Tencent",
+          "price": 0.004,
+          "delta_24h": -0.0075,
           "is_primary": false
         }
       ],
-      "volume_24h": 86879.21,
-      "volume_1wk": 121055.08,
-      "spike_ratio": 5.02,
-      "liquidity": 653797.29,
-      "open_interest": 34437.27,
-      "comment_count": 11,
-      "created_at": "2026-11-27T22:02:10.604011Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 50.0,
+      "volume_24h": 51028.06,
+      "volume_1wk": 135392.96,
+      "spike_ratio": 2.64,
+      "liquidity": 76576.24,
+      "open_interest": 47772.68,
+      "comment_count": 0,
+      "created_at": "2026-09-18T00:06:13.042012Z",
+      "end_date": "2026-12-01T04:59:00Z",
+      "age_hours": 1760.0,
       "tags": [
-        "Xi",
+        "AI",
+        "Tech",
         "China",
-        "World",
-        "purges",
-        "Politics",
-        "Geopolitics"
+        "Moonshot",
+        "AI Rankings",
+        "Recurring"
       ],
-      "description_excerpt": "This market will resolve to the next individual elected or officially announced as General Secretary of the Central Committee of the Communist Party of China (“中共中央总书记”) after market creation. The re-election of the incumbent General Secretary will count. For example, if Xi Jinping is re-elected General Secretary at the First Plenary Session of the 21st Central Committee, expected to be held immediately after the 21s…"
-    }
-  ],
-  "published_items": [
+      "description_excerpt": "This market will resolve according to the company that owns the model that has the highest arena rank among primarily Chinese companies, based on the arena.ai Text Arena (Overall) when the table under the \"Leaderboard\" tab is checked on November 30, 2026, 12:00 PM ET. Chinese Companies include but are not limited to Alibaba, Moonshot, Baidu, Z.ai, Xiaomi, DeepSeek, ByteDance, MiniMax, Meituan, Tencent, and StepFun. C…"
+    },
+    {
+      "guid": "pm:794064:macro-tech:20261130",
+      "event_id": "794064",
+      "slug": "us-iran-hormuz-agreement-byptptpt-20260803235957575",
+      "title": "US-Iran Hormuz Agreement by...?",
+      "headline": "[급락 -6%p | 58%→52%] US-Iran Hormuz Agreement by...? [June 30, 2027] ($69K/24h)",
+      "url": "https://polymarket.com/event/us-iran-hormuz-agreement-byptptpt-20260803235957575",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 59.0,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7394134",
+      "primary_label": "June 30, 2027",
+      "outcome_label": "Yes",
+      "price": 0.52,
+      "delta_1h": null,
+      "delta_6h": 0.0,
+      "delta_24h": -0.065,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.72,
+          "delta_24h": -0.06,
+          "is_primary": false
+        },
+        {
+          "label": "June 30, 2027",
+          "price": 0.52,
+          "delta_24h": -0.065,
+          "is_primary": true
+        },
+        {
+          "label": "March 31, 2027",
+          "price": 0.37,
+          "delta_24h": -0.03,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 69010.36,
+      "volume_1wk": 196302.21,
+      "spike_ratio": 2.46,
+      "liquidity": 214304.34,
+      "open_interest": 259870.56,
+      "comment_count": 0,
+      "created_at": "2026-08-04T02:57:41.945147Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 2837.1,
+      "tags": [
+        "Iran",
+        "Trump",
+        "Peace Deal",
+        "Geopolitics",
+        "Strait of Hormuz",
+        "Oil"
+      ],
+      "description_excerpt": "This market will resolve to “Yes” if a diplomatic agreement between the United States and Iran over traffic in the strait of Hormuz is announced by the specified date, 11:59 PM ET. A diplomatic agreement refers to an official agreement, treaty, deal, or substantially similar diplomatic instrument that establishes agreed actions, policies, obligations, or commitments between the United States and Iran. A qualifying di…"
+    },
+    {
+      "guid": "pm:990236:macro-tech:20261130",
+      "event_id": "990236",
+      "slug": "ai-lab-announces-another-millennium-prize-solution-by",
+      "title": "AI lab announces another Millennium Prize solution by...?",
+      "headline": "[급등 +10%p | 53%→63%] AI lab announces another Millennium Prize solution by...? [December 31, 2026] ($25K/24h)",
+      "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
+      "is_update": false,
+      "prev_published_price": 0.521,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 53.7,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4383153",
+      "primary_label": "December 31, 2026",
+      "outcome_label": "Yes",
+      "price": 0.628,
+      "delta_1h": 0.0015,
+      "delta_6h": -0.0395,
+      "delta_24h": 0.0975,
+      "delta_7d": -0.032,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.946,
+          "delta_24h": 0.044,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.628,
+          "delta_24h": 0.0975,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 25000.6,
+      "volume_1wk": 163569.46,
+      "spike_ratio": 1.07,
+      "liquidity": 55400.52,
+      "open_interest": 182719.11,
+      "comment_count": 0,
+      "created_at": "2026-09-08T19:28:20.035292Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 1980.6,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "CMI",
+        "Millennium Prize"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab, or an official representative of an eligible AI lab, announces that the lab has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture…"
+    },
+    {
+      "guid": "pm:500753:macro-tech:20261130",
+      "event_id": "500753",
+      "slug": "will-anthropics-valuation-hit-by-december-31",
+      "title": "Will Anthropic’s valuation hit __ by December 31?",
+      "headline": "[급락 -8%p | 12%→4%] Will Anthropic’s valuation hit __ by December 31? [↓$700B] ($47K/24h)",
+      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
+      "is_update": false,
+      "prev_published_price": 0.212,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 47.6,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "2299961",
+      "primary_label": "↓$700B",
+      "outcome_label": "Yes",
+      "price": 0.038,
+      "delta_1h": -0.006,
+      "delta_6h": -0.0315,
+      "delta_24h": -0.0805,
+      "delta_7d": -0.092,
+      "top_outcomes": [
+        {
+          "label": "↑$1.6T",
+          "price": 0.275,
+          "delta_24h": 0.045,
+          "is_primary": false
+        },
+        {
+          "label": "↑$1.75T",
+          "price": 0.155,
+          "delta_24h": 0.02,
+          "is_primary": false
+        },
+        {
+          "label": "↓$800B",
+          "price": 0.129,
+          "delta_24h": -0.058,
+          "is_primary": false
+        },
+        {
+          "label": "↓$700B",
+          "price": 0.038,
+          "delta_24h": -0.0805,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 46549.07,
+      "volume_1wk": 489599.27,
+      "spike_ratio": 0.67,
+      "liquidity": 651429.19,
+      "open_interest": 1971051.2,
+      "comment_count": 0,
+      "created_at": "2026-05-19T04:16:45.70321Z",
+      "end_date": "2027-01-05T04:59:00Z",
+      "age_hours": 4683.8,
+      "tags": [
+        "Finance",
+        "Privates",
+        "llm",
+        "Anthropic",
+        "Dario Amodei",
+        "Claude"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's private market valuation, as measured by the NPM Price reported by Nasdaq Private Market, LLC (NPM) for any date between market creation and December 31, 2026, is equal to or beyond (equal to or above for ↑ HIGH valuations, equal to or below for ↓ LOW valuations) the listed amount. Otherwise, this market will resolve to \"No\". NPM Prices are published for trading days o…"
+    },
+    {
+      "guid": "pm:715392:macro-tech:20261130",
+      "event_id": "715392",
+      "slug": "1-searched-person-on-google-this-year-20260717214320563",
+      "title": "#1 Searched Person on Google 2026?",
+      "headline": "[현재 5%] #1 Searched Person on Google 2026? [Nancy Guthrie] ($61K/24h)",
+      "url": "https://polymarket.com/event/1-searched-person-on-google-this-year-20260717214320563",
+      "is_update": false,
+      "prev_published_price": 0.105,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 42.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "2965193",
+      "primary_label": "Nancy Guthrie",
+      "outcome_label": "Yes",
+      "price": 0.0475,
+      "delta_1h": 0.0055,
+      "delta_6h": -0.0645,
+      "delta_24h": 0.032,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Lindsay Clancy",
+          "price": 0.365,
+          "delta_24h": -0.01,
+          "is_primary": false
+        },
+        {
+          "label": "Jensen Huang",
+          "price": 0.155,
+          "delta_24h": 0.03,
+          "is_primary": false
+        },
+        {
+          "label": "Erling Haaland",
+          "price": 0.115,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "Nancy Guthrie",
+          "price": 0.0475,
+          "delta_24h": 0.032,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 61211.51,
+      "volume_1wk": 388810.62,
+      "spike_ratio": 1.1,
+      "liquidity": 1076207.07,
+      "open_interest": 371591.68,
+      "comment_count": 0,
+      "created_at": "2026-07-17T22:44:54.209503Z",
+      "end_date": "2027-04-01T03:59:00Z",
+      "age_hours": 3249.4,
+      "tags": [
+        "Tech",
+        "google",
+        "Culture",
+        "Celebrities",
+        "Best of 2026",
+        "Google Search"
+      ],
+      "description_excerpt": "This market will resolve according to the individual ranked #1 in Google’s official Year in Search Global \"People\" list for 2026. The specified list is expected to be displayed on the Google Trends Year in Search hub, with location selected to Global. The navigation procedure as of market creation involves going to trends.withgoogle.com/year-in-search/ and clicking through Global → Trending → People. The 2026 page is…"
+    },
+    {
+      "guid": "pm:996200:macro-tech:20261130",
+      "event_id": "996200",
+      "slug": "top-5-most-searched-people-on-google-2026",
+      "title": "Top 5 Most Searched People on Google 2026",
+      "headline": "[급등 +7%p | 49%→56%] Top 5 Most Searched People on Google 2026 [Erling Haaland] ($28K/24h)",
+      "url": "https://polymarket.com/event/top-5-most-searched-people-on-google-2026",
+      "is_update": false,
+      "prev_published_price": 0.56,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 38.9,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4425383",
+      "primary_label": "Erling Haaland",
+      "outcome_label": "Yes",
+      "price": 0.56,
+      "delta_1h": null,
+      "delta_6h": -0.015,
+      "delta_24h": 0.065,
+      "delta_7d": 0.065,
+      "top_outcomes": [
+        {
+          "label": "Lindsay Clancy",
+          "price": 0.76,
+          "delta_24h": -0.03,
+          "is_primary": false
+        },
+        {
+          "label": "Jensen Huang",
+          "price": 0.665,
+          "delta_24h": -0.01,
+          "is_primary": false
+        },
+        {
+          "label": "Erling Haaland",
+          "price": 0.56,
+          "delta_24h": 0.065,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 27735.9,
+      "volume_1wk": 222084.25,
+      "spike_ratio": 0.87,
+      "liquidity": 82869.62,
+      "open_interest": 247071.81,
+      "comment_count": 1,
+      "created_at": "2026-09-09T22:07:09.867739Z",
+      "end_date": "2026-12-31T23:59:00Z",
+      "age_hours": 1954.0,
+      "tags": [
+        "Tech",
+        "google",
+        "Culture",
+        "Celebrities",
+        "Best of 2026",
+        "Google Search"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the listed individual is ranked in the Top 5 of Google’s official Year in Search Global \"People\" list for 2026. Otherwise, this market will resolve to \"No.\" The specified list is expected to be displayed on the Google Trends Year in Search hub, with location selected to Global. The navigation procedure as of market creation involves going to trends.withgoogle.com/year-in-search/ a…"
+    },
+    {
+      "guid": "pm:1040303:macro-tech:20261130",
+      "event_id": "1040303",
+      "slug": "anthropic-announces-bankruptcy-by",
+      "title": "Anthropic announces bankruptcy by...?",
+      "headline": "[현재 8%] Anthropic announces bankruptcy by...? [December 31, 2027] ($120K/24h)",
+      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
+      "is_update": false,
+      "prev_published_price": 0.155,
+      "published_ts": 1796025986,
+      "published_at": "2026-11-30T08:06:26.439390+00:00",
+      "score": 35.7,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4662693",
+      "primary_label": "December 31, 2027",
+      "outcome_label": "Yes",
+      "price": 0.085,
+      "delta_1h": null,
+      "delta_6h": -0.005,
+      "delta_24h": 0.0,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2029",
+          "price": 0.205,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2028",
+          "price": 0.155,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2027",
+          "price": 0.085,
+          "delta_24h": 0.0,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 120475.3,
+      "volume_1wk": 288181.86,
+      "spike_ratio": 2.93,
+      "liquidity": 225886.89,
+      "open_interest": 1012346.48,
+      "comment_count": 17,
+      "created_at": "2026-09-17T22:37:46.438505Z",
+      "end_date": "2030-01-01T04:59:00Z",
+      "age_hours": 1761.5,
+      "tags": [
+        "Tech",
+        "Finance",
+        "Business",
+        "Anthropic",
+        "Corporate Financials",
+        "Earn 3.25%"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic announces that it will file for bankruptcy or has filed for bankruptcy of any variety by the listed date, 11:59 PM ET. An announcement will suffice for a \"Yes\" resolution, regardless of if or when the actual filing occurs. The announcement must be made through any of their official or verified channels, as a recorded or written statement by their CEO, legal representatio…"
+    },
     {
       "guid": "pm:1231977:movers:20261130",
       "event_id": "1231977",
@@ -4228,1011 +5241,6 @@
         "United States"
       ],
       "description_excerpt": "This market will resolve according to the range that contains the Democratic Party's hourly odds value in the \"2028 Presidential Winner by Party\" listing on PredictionMarketOdds.com for the \"Time Window (ET)\" ending at 12:00 PM ET on December 4, 2026. An hourly odds value is the value in the \"Odds of Happening\" column that PredictionMarketOdds.com publishes for an option for a one-hour \"Time Window (ET)\", as shown on…"
-    },
-    {
-      "guid": "pm:1266253:movers:20261129",
-      "event_id": "1266253",
-      "slug": "next-israeli-government-formed-by",
-      "title": "Next Israeli government formed by...?",
-      "headline": "[급등 +7%p | 62%→69%] Next Israeli government formed by...? [December 15, 2026] ($70K/24h)",
-      "url": "https://polymarket.com/event/next-israeli-government-formed-by",
-      "is_update": false,
-      "prev_published_price": 0.6,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 86.0,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "6935423",
-      "primary_label": "December 15, 2026",
-      "outcome_label": "Yes",
-      "price": 0.69,
-      "delta_1h": 0.02,
-      "delta_6h": 0.12,
-      "delta_24h": 0.075,
-      "delta_7d": 0.445,
-      "top_outcomes": [
-        {
-          "label": "June 30, 2027",
-          "price": 0.92,
-          "delta_24h": -0.02,
-          "is_primary": false
-        },
-        {
-          "label": "February 28, 2027",
-          "price": 0.855,
-          "delta_24h": 0.03,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2026",
-          "price": 0.8,
-          "delta_24h": 0.09,
-          "is_primary": false
-        },
-        {
-          "label": "December 15, 2026",
-          "price": 0.69,
-          "delta_24h": 0.075,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 69855.3,
-      "volume_1wk": 196166.86,
-      "spike_ratio": 2.49,
-      "liquidity": 190425.84,
-      "open_interest": 137848.14,
-      "comment_count": 31,
-      "created_at": "2026-10-27T14:06:40.836516Z",
-      "end_date": "2027-07-01T03:59:00Z",
-      "age_hours": 786.6,
-      "tags": [
-        "World",
-        "Israel",
-        "Politics",
-        "Elections",
-        "Main Election",
-        "Israel Election"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if a new Government of Israel is officially sworn in by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No.” To qualify, a newly formed government, headed by a Prime Minister and composed of appointed ministers must be sworn in before the Knesset within this market's timeframe. Only a government formed as a result of the 2026 Knesset election or any subsequen…"
-    },
-    {
-      "guid": "pm:1461523:movers:20261129",
-      "event_id": "1461523",
-      "slug": "h200-average-rental-price-in-december-2026",
-      "title": "H200 average rental price in December 2026?",
-      "headline": "[급등 +8%p | 58%→66%] H200 average rental price in December 2026? [Above $6.50] ($217K/24h)",
-      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
-      "is_update": false,
-      "prev_published_price": 0.575,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 76.4,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7362305",
-      "primary_label": "Above $6.50",
-      "outcome_label": "Yes",
-      "price": 0.655,
-      "delta_1h": null,
-      "delta_6h": 0.09,
-      "delta_24h": 0.08,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "Above $5.00",
-          "price": 0.9655,
-          "delta_24h": 0.0305,
-          "is_primary": false
-        },
-        {
-          "label": "Above $5.25",
-          "price": 0.945,
-          "delta_24h": 0.01,
-          "is_primary": false
-        },
-        {
-          "label": "Above $5.50",
-          "price": 0.925,
-          "delta_24h": 0.03,
-          "is_primary": false
-        },
-        {
-          "label": "Above $6.50",
-          "price": 0.655,
-          "delta_24h": 0.08,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 217494.61,
-      "volume_1wk": 601347.83,
-      "spike_ratio": 2.53,
-      "liquidity": 461825.4,
-      "open_interest": 125840.08,
-      "comment_count": 0,
-      "created_at": "2026-11-26T02:27:03.963165Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 78.2,
-      "tags": [
-        "AI",
-        "H200",
-        "Ornn",
-        "Tech",
-        "NVIDIA",
-        "Compute"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
-    },
-    {
-      "guid": "pm:1023113:macro-tech:20261129",
-      "event_id": "1023113",
-      "slug": "which-coalition-will-form-the-next-swedish-government",
-      "title": "Which coalition will form the next Swedish government?",
-      "headline": "[급등 +12%p | 81%→93%] Which coalition will form the next Swedish government? [M + KD + L + C] ($31K/24h)",
-      "url": "https://polymarket.com/event/which-coalition-will-form-the-next-swedish-government",
-      "is_update": false,
-      "prev_published_price": 0.775,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 68.2,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4554109",
-      "primary_label": "M + KD + L + C",
-      "outcome_label": "Yes",
-      "price": 0.9275,
-      "delta_1h": null,
-      "delta_6h": 0.0445,
-      "delta_24h": 0.125,
-      "delta_7d": 0.595,
-      "top_outcomes": [
-        {
-          "label": "M + KD + L + C",
-          "price": 0.9275,
-          "delta_24h": 0.125,
-          "is_primary": true
-        },
-        {
-          "label": "S + MP + C",
-          "price": 0.031,
-          "delta_24h": -0.058,
-          "is_primary": false
-        },
-        {
-          "label": "M + KD + L + SD",
-          "price": 0.0305,
-          "delta_24h": -0.0125,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 30854.39,
-      "volume_1wk": 184485.49,
-      "spike_ratio": 1.17,
-      "liquidity": 284074.02,
-      "open_interest": 38258.26,
-      "comment_count": 26,
-      "created_at": "2026-09-14T14:50:14.476195Z",
-      "end_date": "2027-08-01T03:59:00Z",
-      "age_hours": 1817.9,
-      "tags": [
-        "Sweden",
-        "Politics",
-        "Elections",
-        "World Elections",
-        "Global Elections",
-        "Sweden Elections"
-      ],
-      "description_excerpt": "Parliamentary elections were held in Sweden on September 13, 2026. This market will resolve to the first ruling coalition of parties that forms after the 2026 Swedish parliamentary election. A party will only be considered part of the ruling coalition if it provides at least one cabinet minister. Parties that merely support the government (e.g., through confidence-and-supply arrangements, parliamentary support agreem…"
-    },
-    {
-      "guid": "pm:1178432:macro-tech:20261129",
-      "event_id": "1178432",
-      "slug": "spain-general-election-pp-vox-majority",
-      "title": "Spain General Election: PP + Vox Majority?",
-      "headline": "[급등 +7%p | 86%→93%] Spain General Election: PP + Vox Majority? ($40K/24h)",
-      "url": "https://polymarket.com/event/spain-general-election-pp-vox-majority",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 63.4,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": false,
-      "primary_market_id": "5621387",
-      "primary_label": "Spain General Election: PP + Vox Majority?",
-      "outcome_label": "Yes",
-      "price": 0.93,
-      "delta_1h": 0.005,
-      "delta_6h": 0.085,
-      "delta_24h": 0.07,
-      "delta_7d": 0.035,
-      "top_outcomes": [
-        {
-          "label": "Yes",
-          "price": 0.93,
-          "delta_24h": 0.07,
-          "is_primary": true
-        },
-        {
-          "label": "No",
-          "price": 0.07,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 39965.2,
-      "volume_1wk": 127748.11,
-      "spike_ratio": 2.19,
-      "liquidity": 56230.74,
-      "open_interest": 75266.2,
-      "comment_count": 3,
-      "created_at": "2026-10-12T18:27:41.370901Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 1142.2,
-      "tags": [
-        "Spain",
-        "World",
-        "Politics",
-        "Elections",
-        "Global Elections",
-        "International Election Props"
-      ],
-      "description_excerpt": "Legislative elections to elect the 350 members of the Congress of Deputies of Spain are scheduled to take place on November 29, 2026. This market will resolve to “Yes” if the People’s Party (PP) and Vox win a combined total of 176 seats or more in the Congress of Deputies of Spain as a result of this election. Otherwise, this market will resolve to “No”. If the results of the specified election are not definitively k…"
-    },
-    {
-      "guid": "pm:73897:macro-tech:20261129",
-      "event_id": "73897",
-      "slug": "who-will-leave-trump-administration-before-2027",
-      "title": "Who will leave Trump Administration before 2027?",
-      "headline": "[급락 -11%p | 27%→16%] Who will leave Trump Administration before 2027? [Markwayne Mullin] ($25K/24h)",
-      "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 61.1,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "2937548",
-      "primary_label": "Markwayne Mullin",
-      "outcome_label": "Yes",
-      "price": 0.155,
-      "delta_1h": null,
-      "delta_6h": -0.04,
-      "delta_24h": -0.11,
-      "delta_7d": 0.045,
-      "top_outcomes": [
-        {
-          "label": "Markwayne Mullin",
-          "price": 0.155,
-          "delta_24h": -0.11,
-          "is_primary": true
-        },
-        {
-          "label": "David Sacks",
-          "price": 0.1345,
-          "delta_24h": 0.0135,
-          "is_primary": false
-        },
-        {
-          "label": "Howard Lutnick",
-          "price": 0.105,
-          "delta_24h": 0.0,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 25057.79,
-      "volume_1wk": 142761.27,
-      "spike_ratio": 1.23,
-      "liquidity": 375384.29,
-      "open_interest": 524720.34,
-      "comment_count": 0,
-      "created_at": "2025-11-05T17:04:11.981704Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 9327.6,
-      "tags": [
-        "Politics",
-        "Trump",
-        "Cabinet Shakeup"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the an…"
-    },
-    {
-      "guid": "pm:1445759:macro-tech:20261129",
-      "event_id": "1445759",
-      "slug": "b200-average-rental-price-in-december-2028",
-      "title": "B200 average rental price in December 2028?",
-      "headline": "[급락 -6%p | 60%→54%] B200 average rental price in December 2028? [Above $5.00] ($101K/24h)",
-      "url": "https://polymarket.com/event/b200-average-rental-price-in-december-2028",
-      "is_update": false,
-      "prev_published_price": 0.845,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 57.3,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7277996",
-      "primary_label": "Above $5.00",
-      "outcome_label": "Yes",
-      "price": 0.535,
-      "delta_1h": null,
-      "delta_6h": -0.02,
-      "delta_24h": -0.06,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "Above $0.50",
-          "price": 0.875,
-          "delta_24h": 0.03,
-          "is_primary": false
-        },
-        {
-          "label": "Above $1.00",
-          "price": 0.835,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "Above $3.00",
-          "price": 0.725,
-          "delta_24h": -0.01,
-          "is_primary": false
-        },
-        {
-          "label": "Above $5.00",
-          "price": 0.535,
-          "delta_24h": -0.06,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 101045.1,
-      "volume_1wk": 290320.47,
-      "spike_ratio": 2.44,
-      "liquidity": 414608.83,
-      "open_interest": 71991.55,
-      "comment_count": 0,
-      "created_at": "2026-11-23T03:03:20.698033Z",
-      "end_date": "2029-01-01T04:59:00Z",
-      "age_hours": 149.6,
-      "tags": [
-        "AI",
-        "B200",
-        "Ornn",
-        "Tech",
-        "NVIDIA",
-        "Compute"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn B200 index value in December 2028 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn B200 index value in December 2028 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-B200 index dated within December 2028, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
-    },
-    {
-      "guid": "pm:637442:macro-tech:20261129",
-      "event_id": "637442",
-      "slug": "next-prime-minister-of-spain-20260625005215443",
-      "title": "Next Prime Minister of Spain?",
-      "headline": "[급등 +5%p | 87%→92%] Next Prime Minister of Spain? [Alberto Núñez Feijóo] ($1.1M/24h)",
-      "url": "https://polymarket.com/event/next-prime-minister-of-spain-20260625005215443",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 52.2,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "2695686",
-      "primary_label": "Alberto Núñez Feijóo",
-      "outcome_label": "Yes",
-      "price": 0.925,
-      "delta_1h": 0.005,
-      "delta_6h": 0.05,
-      "delta_24h": 0.05,
-      "delta_7d": 0.04,
-      "top_outcomes": [
-        {
-          "label": "Alberto Núñez Feijóo",
-          "price": 0.925,
-          "delta_24h": 0.05,
-          "is_primary": true
-        },
-        {
-          "label": "Pedro Sánchez",
-          "price": 0.0755,
-          "delta_24h": -0.0475,
-          "is_primary": false
-        },
-        {
-          "label": "Santiago Abascal",
-          "price": 0.0035,
-          "delta_24h": 0.001,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 1069582.02,
-      "volume_1wk": 3730056.78,
-      "spike_ratio": 2.01,
-      "liquidity": 6132007.83,
-      "open_interest": 1606476.31,
-      "comment_count": 153,
-      "created_at": "2026-06-26T16:49:22.672192Z",
-      "end_date": "2026-11-30T04:59:00Z",
-      "age_hours": 3735.9,
-      "tags": [
-        "Spain",
-        "Politics",
-        "Elections",
-        "parliament",
-        "Main Election",
-        "Pedro Sanchez"
-      ],
-      "description_excerpt": "This market will resolve to the next individual who officially assumes the office of Prime Minister of Spain by March 31, 2028, 11:59 PM ET. To count for resolution, the individual must receive a vote of confidence from the Congress of Deputies and be formally sworn-in, resulting in the official formation of a new government. Any interim or caretaker Prime Minister who does not receive a parliamentary vote of confide…"
-    },
-    {
-      "guid": "pm:1040303:macro-tech:20261129",
-      "event_id": "1040303",
-      "slug": "anthropic-announces-bankruptcy-by",
-      "title": "Anthropic announces bankruptcy by...?",
-      "headline": "[현재 16%] Anthropic announces bankruptcy by...? [December 31, 2028] ($74K/24h)",
-      "url": "https://polymarket.com/event/anthropic-announces-bankruptcy-by",
-      "is_update": false,
-      "prev_published_price": 0.11,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 38.2,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4662694",
-      "primary_label": "December 31, 2028",
-      "outcome_label": "Yes",
-      "price": 0.155,
-      "delta_1h": null,
-      "delta_6h": 0.015,
-      "delta_24h": 0.03,
-      "delta_7d": -0.01,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2029",
-          "price": 0.205,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2028",
-          "price": 0.155,
-          "delta_24h": 0.03,
-          "is_primary": true
-        },
-        {
-          "label": "December 31, 2027",
-          "price": 0.085,
-          "delta_24h": 0.0,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 74220.45,
-      "volume_1wk": 244076.3,
-      "spike_ratio": 2.13,
-      "liquidity": 218053.28,
-      "open_interest": 973392.8,
-      "comment_count": 17,
-      "created_at": "2026-09-17T22:37:46.438505Z",
-      "end_date": "2030-01-01T04:59:00Z",
-      "age_hours": 1738.1,
-      "tags": [
-        "Tech",
-        "Finance",
-        "Business",
-        "Anthropic",
-        "Corporate Financials",
-        "Earn 3.25%"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic announces that it will file for bankruptcy or has filed for bankruptcy of any variety by the listed date, 11:59 PM ET. An announcement will suffice for a \"Yes\" resolution, regardless of if or when the actual filing occurs. The announcement must be made through any of their official or verified channels, as a recorded or written statement by their CEO, legal representatio…"
-    },
-    {
-      "guid": "pm:79987:macro-tech:20261129",
-      "event_id": "79987",
-      "slug": "next-french-presidential-election",
-      "title": "Next French Presidential Election",
-      "headline": "[현재 23%] Next French Presidential Election [David Lisnard] ($1.1M/24h)",
-      "url": "https://polymarket.com/event/next-french-presidential-election",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 36.6,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "679022",
-      "primary_label": "David Lisnard",
-      "outcome_label": "Yes",
-      "price": 0.2315,
-      "delta_1h": -0.001,
-      "delta_6h": -0.021,
-      "delta_24h": -0.037,
-      "delta_7d": 0.061,
-      "top_outcomes": [
-        {
-          "label": "Marine Le Pen",
-          "price": 0.4415,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "David Lisnard",
-          "price": 0.2315,
-          "delta_24h": -0.037,
-          "is_primary": true
-        },
-        {
-          "label": "Jean-Luc Mélenchon",
-          "price": 0.145,
-          "delta_24h": 0.0,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 1092651.83,
-      "volume_1wk": 5648604.5,
-      "spike_ratio": 1.35,
-      "liquidity": 25893640.29,
-      "open_interest": 5507915.38,
-      "comment_count": 1603,
-      "created_at": "2025-11-12T20:05:10.865928Z",
-      "end_date": "2027-04-19T03:59:00Z",
-      "age_hours": 9156.6,
-      "tags": [
-        "French Election",
-        "Main Election",
-        "France",
-        "World",
-        "Politics",
-        "Global Elections"
-      ],
-      "description_excerpt": "The next French presidential election is currently expected to be held around April 2027. This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. The President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achie…"
-    },
-    {
-      "guid": "pm:770450:macro-tech:20261129",
-      "event_id": "770450",
-      "slug": "fed-decision-in-december-20260729232808632",
-      "title": "Fed Decision in December?",
-      "headline": "[현재 4%] Fed Decision in December? [No change] ($1.5M/24h)",
-      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795941696,
-      "published_at": "2026-11-29T08:41:36.575588+00:00",
-      "score": 12.5,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "3215007",
-      "primary_label": "No change",
-      "outcome_label": "Yes",
-      "price": 0.0385,
-      "delta_1h": null,
-      "delta_6h": 0.0,
-      "delta_24h": 0.004,
-      "delta_7d": -0.028,
-      "top_outcomes": [
-        {
-          "label": "25 bps increase",
-          "price": 0.945,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "No change",
-          "price": 0.0385,
-          "delta_24h": 0.004,
-          "is_primary": true
-        },
-        {
-          "label": "50+ bps increase",
-          "price": 0.0175,
-          "delta_24h": 0.0,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 1492221.62,
-      "volume_1wk": 20275276.85,
-      "spike_ratio": 0.52,
-      "liquidity": 4239552.45,
-      "open_interest": 10058881.21,
-      "comment_count": 0,
-      "created_at": "2026-07-30T00:36:56.42426Z",
-      "end_date": "2026-12-10T04:59:00Z",
-      "age_hours": 2936.1,
-      "tags": [
-        "Fed",
-        "fomc",
-        "Trump",
-        "Economy",
-        "Fed Rates",
-        "Kevin Warsh"
-      ],
-      "description_excerpt": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made by the Federal Open Market Committee (FOMC) meetings. This market will resolve to the amount of basis points the upper bound of the target federal funds rate is changed by versus the level it was prior to the Federal Reserve's December 2026 meeting. If the ta…"
-    },
-    {
-      "guid": "pm:848448:movers:20261129",
-      "event_id": "848448",
-      "slug": "yunlin-county-magistrate-election-winner-20260813135716800",
-      "title": "Yunlin County Magistrate Election Winner",
-      "headline": "[급등 +78%p | 16%→94% · 판세반전] Yunlin County Magistrate Election Winner [Liu Chien-kuo] ($94K/24h)",
-      "url": "https://polymarket.com/event/yunlin-county-magistrate-election-winner-20260813135716800",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1795912379,
-      "published_at": "2026-11-29T00:32:59.419734+00:00",
-      "score": 480.5,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "3581794",
-      "primary_label": "Liu Chien-kuo",
-      "outcome_label": "Yes",
-      "price": 0.945,
-      "delta_1h": 0.004,
-      "delta_6h": null,
-      "delta_24h": 0.775,
-      "delta_7d": 0.77,
-      "top_outcomes": [
-        {
-          "label": "Liu Chien-kuo",
-          "price": 0.945,
-          "delta_24h": 0.775,
-          "is_primary": true
-        },
-        {
-          "label": "Chang Chia-chun",
-          "price": 0.057,
-          "delta_24h": -0.763,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 94285.97,
-      "volume_1wk": 94584.04,
-      "spike_ratio": 6.98,
-      "liquidity": 37423.39,
-      "open_interest": 50064.45,
-      "comment_count": 3,
-      "created_at": "2026-08-14T12:59:03.489901Z",
-      "end_date": "2026-11-29T04:59:00Z",
-      "age_hours": 2555.6,
-      "tags": [
-        "Taiwan",
-        "Politics",
-        "Elections",
-        "Main Election",
-        "Global Elections",
-        "Taiwan Elections"
-      ],
-      "description_excerpt": "Taiwanese local elections are scheduled to be held on November 28, 2026. This market will resolve according to the candidate who becomes the next Magistrate of Yunlin County as a result of this election. Temporary, interim, or placeholder Magistrates appointed before the election will not be considered. If the result of this election isn't known, or no candidate has been elected, by June 30, 2027, 11:59 PM ET, the ma…"
-    },
-    {
-      "guid": "pm:995363:movers:20261129",
-      "event_id": "995363",
-      "slug": "which-math-problems-will-ai-solve-in-2026",
-      "title": "Which math problems will AI solve in 2026?",
-      "headline": "[급락 -37%p | 79%→42% · 판세반전 · 긴급] Which math problems will AI solve in 2026? [Riemann Hypothesis] ($323K/24h)",
-      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-      "is_update": false,
-      "prev_published_price": 0.78,
-      "published_ts": 1795912379,
-      "published_at": "2026-11-29T00:32:59.419734+00:00",
-      "score": 243.6,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격",
-        "대형 마켓 50% 판세 반전"
-      ],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4418549",
-      "primary_label": "Riemann Hypothesis",
-      "outcome_label": "Yes",
-      "price": 0.415,
-      "delta_1h": -0.015,
-      "delta_6h": -0.3,
-      "delta_24h": -0.365,
-      "delta_7d": -0.375,
-      "top_outcomes": [
-        {
-          "label": "Riemann Hypothesis",
-          "price": 0.415,
-          "delta_24h": -0.365,
-          "is_primary": true
-        },
-        {
-          "label": "Hadwiger-Nelson Problem",
-          "price": 0.165,
-          "delta_24h": -0.01,
-          "is_primary": false
-        },
-        {
-          "label": "Birch and Swinnerton-Dyer",
-          "price": 0.145,
-          "delta_24h": 0.03,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 322682.8,
-      "volume_1wk": 1389250.8,
-      "spike_ratio": 1.63,
-      "liquidity": 174394.34,
-      "open_interest": 712004.73,
-      "comment_count": 0,
-      "created_at": "2026-09-09T19:44:33.481891Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 1924.8,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Millennium Prize",
-        "AI Achievements"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress tow…"
-    },
-    {
-      "guid": "pm:990236:movers:upd:2026112900",
-      "event_id": "990236",
-      "slug": "ai-lab-announces-another-millennium-prize-solution-by",
-      "title": "AI lab announces another Millennium Prize solution by...?",
-      "headline": "[UPDATE · 급락 -33%p | 85%→52% · 판세반전] AI lab announces another Millennium Prize solution by...? [December 31, 2026] ($77K/24h)",
-      "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
-      "is_update": true,
-      "prev_published_price": 0.749,
-      "published_ts": 1795912379,
-      "published_at": "2026-11-29T00:32:59.419734+00:00",
-      "score": 215.7,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4383153",
-      "primary_label": "December 31, 2026",
-      "outcome_label": "Yes",
-      "price": 0.521,
-      "delta_1h": 0.0005,
-      "delta_6h": -0.244,
-      "delta_24h": -0.3285,
-      "delta_7d": -0.304,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.938,
-          "delta_24h": -0.0525,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2026",
-          "price": 0.521,
-          "delta_24h": -0.3285,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 77176.19,
-      "volume_1wk": 201971.94,
-      "spike_ratio": 2.67,
-      "liquidity": 26332.38,
-      "open_interest": 167333.34,
-      "comment_count": 0,
-      "created_at": "2026-09-08T19:28:20.035292Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 1949.1,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "CMI",
-        "Millennium Prize"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab, or an official representative of an eligible AI lab, announces that the lab has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture…"
-    },
-    {
-      "guid": "pm:994486:movers:20261129",
-      "event_id": "994486",
-      "slug": "how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-      "title": "How many more Millennium Prize Problems will AI solve in 2026?",
-      "headline": "[급등 +32%p | 15%→47% · 판세반전] How many more Millennium Prize Problems will AI solve in 2026? [0] ($81K/24h)",
-      "url": "https://polymarket.com/event/how-many-more-millennium-prize-problems-will-ai-solve-in-2026",
-      "is_update": false,
-      "prev_published_price": 0.15,
-      "published_ts": 1795912379,
-      "published_at": "2026-11-29T00:32:59.419734+00:00",
-      "score": 191.0,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4412321",
-      "primary_label": "0",
-      "outcome_label": "Yes",
-      "price": 0.466,
-      "delta_1h": 0.0225,
-      "delta_6h": 0.2435,
-      "delta_24h": 0.316,
-      "delta_7d": 0.321,
-      "top_outcomes": [
-        {
-          "label": "0",
-          "price": 0.466,
-          "delta_24h": 0.316,
-          "is_primary": true
-        },
-        {
-          "label": "1",
-          "price": 0.365,
-          "delta_24h": -0.27,
-          "is_primary": false
-        },
-        {
-          "label": "2",
-          "price": 0.1225,
-          "delta_24h": -0.0545,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 80715.12,
-      "volume_1wk": 525750.54,
-      "spike_ratio": 1.07,
-      "liquidity": 55334.05,
-      "open_interest": 186869.77,
-      "comment_count": 0,
-      "created_at": "2026-09-09T16:05:19.70338Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 1928.5,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "CMI",
-        "Millennium Prize"
-      ],
-      "description_excerpt": "This market will resolve according to the number of distinct qualifying Millennium Prize Problems for which an eligible AI lab announces a solution by December 31, 2026, 11:59 PM ET. Each qualifying problem is counted once, regardless of how many eligible AI labs announce a solution to it or how many announcements are made. The qualifying problems are, in alphabetical order, the Birch and Swinnerton-Dyer Conjecture, …"
-    },
-    {
-      "guid": "pm:994477:macro-tech:upd:2026112900",
-      "event_id": "994477",
-      "slug": "anthropic-announces-a-millennium-prize-solution-byptptpt",
-      "title": "Anthropic announces a Millennium Prize solution by...?",
-      "headline": "[UPDATE · 급락 -26%p | 78%→52% · 판세반전] Anthropic announces a Millennium Prize solution by...? [December 31, 2026] ($38K/24h)",
-      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
-      "is_update": true,
-      "prev_published_price": 0.7455,
-      "published_ts": 1795912379,
-      "published_at": "2026-11-29T00:32:59.419734+00:00",
-      "score": 177.1,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4412298",
-      "primary_label": "December 31, 2026",
-      "outcome_label": "Yes",
-      "price": 0.5155,
-      "delta_1h": 0.0075,
-      "delta_6h": -0.1575,
-      "delta_24h": -0.263,
-      "delta_7d": -0.1925,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.82,
-          "delta_24h": -0.108,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2026",
-          "price": 0.5155,
-          "delta_24h": -0.263,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 38286.12,
-      "volume_1wk": 95941.82,
-      "spike_ratio": 2.79,
-      "liquidity": 17755.84,
-      "open_interest": 49555.34,
-      "comment_count": 0,
-      "created_at": "2026-09-09T16:01:08.150518Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 1928.5,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Anthropic",
-        "CMI"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic, or an official representative of Anthropic, announces that Anthropic has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture, and the Birch …"
     }
   ]
 }
