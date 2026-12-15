@@ -3,582 +3,37 @@
   "title": "Polymarket 세상물정 스캐너",
   "home_page_url": "https://taeoh416.github.io/polymarket-scanner/",
   "feed_url": "https://taeoh416.github.io/polymarket-scanner/feed.json",
-  "updated_at_utc": "2026-12-14T22:25:52.012993+00:00",
-  "updated_at_kst": "2026-12-15T07:25:52.012993+09:00",
+  "updated_at_utc": "2026-12-15T16:43:57.409877+00:00",
+  "updated_at_kst": "2026-12-16T01:43:57.409877+09:00",
   "stats": {
-    "input_events": 792,
-    "excluded_noise": 537,
-    "excluded_low_liquidity_or_volume": 125,
+    "input_events": 790,
+    "excluded_noise": 555,
+    "excluded_low_liquidity_or_volume": 107,
     "excluded_no_open_markets": 0,
-    "excluded_high_spread": 2,
-    "excluded_settled_stagnant": 34,
-    "tracked_snapshots": 255,
-    "candidate_signals": 35,
-    "urgent_candidates": 3,
-    "excluded_series_duplicate": 1,
+    "excluded_high_spread": 4,
+    "excluded_settled_stagnant": 33,
+    "tracked_snapshots": 235,
+    "candidate_signals": 33,
+    "urgent_candidates": 0,
+    "excluded_series_duplicate": 2,
     "newly_emitted_this_run": 15,
-    "history_total": 180,
-    "urgent_active_count": 3
+    "history_total": 165,
+    "urgent_active_count": 0
   },
-  "urgent_signals": [
-    {
-      "guid": "pm:500753:movers:20261214",
-      "event_id": "500753",
-      "slug": "will-anthropics-valuation-hit-by-december-31",
-      "title": "Will Anthropic’s valuation hit __ by December 31?",
-      "headline": "[급등 +42%p | 58%→100% · 긴급] Will Anthropic’s valuation hit __ by December 31? [↑$1.75T] ($239K/24h)",
-      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
-      "is_update": false,
-      "prev_published_price": 0.585,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 275.9,
-      "tracks": [
-        "movers",
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "2299955",
-      "primary_label": "↑$1.75T",
-      "outcome_label": "Yes",
-      "price": 0.999,
-      "delta_1h": 0.0005,
-      "delta_6h": null,
-      "delta_24h": 0.424,
-      "delta_7d": 0.564,
-      "top_outcomes": [
-        {
-          "label": "↑$1.75T",
-          "price": 0.999,
-          "delta_24h": 0.424,
-          "is_primary": true
-        },
-        {
-          "label": "↑$2.0T",
-          "price": 0.22,
-          "delta_24h": 0.045,
-          "is_primary": false
-        },
-        {
-          "label": "↑$2.25T",
-          "price": 0.056,
-          "delta_24h": 0.0075,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 239317.02,
-      "volume_1wk": 403208.13,
-      "spike_ratio": 4.15,
-      "liquidity": 410571.64,
-      "open_interest": 1982683.96,
-      "comment_count": 0,
-      "created_at": "2026-05-19T04:16:45.70321Z",
-      "end_date": "2027-01-05T04:59:00Z",
-      "age_hours": 5034.2,
-      "tags": [
-        "Finance",
-        "Privates",
-        "llm",
-        "Anthropic",
-        "Dario Amodei",
-        "Claude"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's private market valuation, as measured by the NPM Price reported by Nasdaq Private Market, LLC (NPM) for any date between market creation and December 31, 2026, is equal to or beyond (equal to or above for ↑ HIGH valuations, equal to or below for ↓ LOW valuations) the listed amount. Otherwise, this market will resolve to \"No\". NPM Prices are published for trading days o…"
-    },
-    {
-      "guid": "pm:634802:movers:20261214",
-      "event_id": "634802",
-      "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
-      "title": "Iran full airspace closure by...?",
-      "headline": "[급락 -28%p | 28%→0% · 긴급] Iran full airspace closure by...? [December 15, 2026] ($244K/24h)",
-      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-      "is_update": false,
-      "prev_published_price": 0.2805,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 164.6,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7393476",
-      "primary_label": "December 15, 2026",
-      "outcome_label": "Yes",
-      "price": 0.0035,
-      "delta_1h": -0.2935,
-      "delta_6h": null,
-      "delta_24h": -0.2815,
-      "delta_7d": -0.0385,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2026",
-          "price": 0.056,
-          "delta_24h": -0.229,
-          "is_primary": false
-        },
-        {
-          "label": "December 15, 2026",
-          "price": 0.0035,
-          "delta_24h": -0.2815,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 243953.28,
-      "volume_1wk": 1371943.65,
-      "spike_ratio": 1.24,
-      "liquidity": 99732.21,
-      "open_interest": 484246.26,
-      "comment_count": 0,
-      "created_at": "2026-06-25T23:21:24.63418Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 4127.1,
-      "tags": [
-        "Iran",
-        "close",
-        "U.S. x Iran",
-        "Israel x Iran",
-        "Iran Ceasefire",
-        "Geopolitics"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”. A “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifyi…"
-    },
-    {
-      "guid": "pm:79831:movers:upd:2026121422",
-      "event_id": "79831",
-      "slug": "highest-grossing-movie-in-2026",
-      "title": "Highest grossing movie in 2026?",
-      "headline": "[UPDATE · 급락 -24%p | 51%→27% · 긴급] Highest grossing movie in 2026? [Avengers: Doomsday] ($709K/24h)",
-      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
-      "is_update": true,
-      "prev_published_price": 0.5685,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 150.4,
-      "tracks": [
-        "movers"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": false,
-      "is_multi_market": true,
-      "primary_market_id": "678416",
-      "primary_label": "Avengers: Doomsday",
-      "outcome_label": "Yes",
-      "price": 0.2685,
-      "delta_1h": 0.0015,
-      "delta_6h": null,
-      "delta_24h": -0.239,
-      "delta_7d": 0.0285,
-      "top_outcomes": [
-        {
-          "label": "Spider-Man: Brand New Day",
-          "price": 0.72,
-          "delta_24h": 0.225,
-          "is_primary": false
-        },
-        {
-          "label": "Avengers: Doomsday",
-          "price": 0.2685,
-          "delta_24h": -0.239,
-          "is_primary": true
-        },
-        {
-          "label": "Wicked: For Good",
-          "price": 0.0005,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 708703.79,
-      "volume_1wk": 2632265.77,
-      "spike_ratio": 1.88,
-      "liquidity": 7854800.84,
-      "open_interest": 2279311.86,
-      "comment_count": 1,
-      "created_at": "2025-11-12T16:37:57.724182Z",
-      "end_date": "2027-01-08T04:59:00Z",
-      "age_hours": 9533.8,
-      "tags": [
-        "Rewards 20, 4.5, 50",
-        "The Odyssey",
-        "Culture",
-        "Movies",
-        "Spider-Man",
-        "Avengers: Doomsday"
-      ],
-      "description_excerpt": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. Note: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross. In the event of an exact tie the film that c…"
-    }
-  ],
+  "urgent_signals": [],
   "live_top_signals": [
     {
-      "guid": "live:500753",
-      "event_id": "500753",
-      "slug": "will-anthropics-valuation-hit-by-december-31",
-      "title": "Will Anthropic’s valuation hit __ by December 31?",
-      "headline": "[급등 +42%p | 58%→100% · 긴급] Will Anthropic’s valuation hit __ by December 31? [↑$1.75T] ($239K/24h)",
-      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
+      "guid": "live:995363",
+      "event_id": "995363",
+      "slug": "which-math-problems-will-ai-solve-in-2026",
+      "title": "Which math problems will AI labs announce solving in 2026?",
+      "headline": "[급등 +95%p | 5%→100% · 판세반전] Which math problems will AI labs announce solving in 2026? [Beal's Conjecture] ($122K/24h)",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 275.9,
-      "tracks": [
-        "movers",
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "2299955",
-      "primary_label": "↑$1.75T",
-      "outcome_label": "Yes",
-      "price": 0.999,
-      "delta_1h": 0.0005,
-      "delta_6h": null,
-      "delta_24h": 0.424,
-      "delta_7d": 0.564,
-      "top_outcomes": [
-        {
-          "label": "↑$1.75T",
-          "price": 0.999,
-          "delta_24h": 0.424,
-          "is_primary": true
-        },
-        {
-          "label": "↑$2.0T",
-          "price": 0.22,
-          "delta_24h": 0.045,
-          "is_primary": false
-        },
-        {
-          "label": "↑$2.25T",
-          "price": 0.056,
-          "delta_24h": 0.0075,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 239317.02,
-      "volume_1wk": 403208.13,
-      "spike_ratio": 4.15,
-      "liquidity": 410571.64,
-      "open_interest": 1982683.96,
-      "comment_count": 0,
-      "created_at": "2026-05-19T04:16:45.70321Z",
-      "end_date": "2027-01-05T04:59:00Z",
-      "age_hours": 5034.2,
-      "tags": [
-        "Finance",
-        "Privates",
-        "llm",
-        "Anthropic",
-        "Dario Amodei",
-        "Claude"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's private market valuation, as measured by the NPM Price reported by Nasdaq Private Market, LLC (NPM) for any date between market creation and December 31, 2026, is equal to or beyond (equal to or above for ↑ HIGH valuations, equal to or below for ↓ LOW valuations) the listed amount. Otherwise, this market will resolve to \"No\". NPM Prices are published for trading days o…"
-    },
-    {
-      "guid": "live:634802",
-      "event_id": "634802",
-      "slug": "iran-full-airspace-closure-byptptpt-20260625195253028",
-      "title": "Iran full airspace closure by...?",
-      "headline": "[급락 -28%p | 28%→0% · 긴급] Iran full airspace closure by...? [December 15, 2026] ($244K/24h)",
-      "url": "https://polymarket.com/event/iran-full-airspace-closure-byptptpt-20260625195253028",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 164.6,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7393476",
-      "primary_label": "December 15, 2026",
-      "outcome_label": "Yes",
-      "price": 0.0035,
-      "delta_1h": -0.2935,
-      "delta_6h": null,
-      "delta_24h": -0.2815,
-      "delta_7d": -0.0385,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2026",
-          "price": 0.056,
-          "delta_24h": -0.229,
-          "is_primary": false
-        },
-        {
-          "label": "December 15, 2026",
-          "price": 0.0035,
-          "delta_24h": -0.2815,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 243953.28,
-      "volume_1wk": 1371943.65,
-      "spike_ratio": 1.24,
-      "liquidity": 99732.21,
-      "open_interest": 484246.26,
-      "comment_count": 0,
-      "created_at": "2026-06-25T23:21:24.63418Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 4127.1,
-      "tags": [
-        "Iran",
-        "close",
-        "U.S. x Iran",
-        "Israel x Iran",
-        "Iran Ceasefire",
-        "Geopolitics"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if Iran initiates a general closure of its airspace, that is not solely due to weather conditions, between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”. A “general closure” refers to a cancellation or suspension of aviation which is generally applicable to all commercial flights transiting Iranian airspace (“Tehran FIR”). A qualifyi…"
-    },
-    {
-      "guid": "live:79831",
-      "event_id": "79831",
-      "slug": "highest-grossing-movie-in-2026",
-      "title": "Highest grossing movie in 2026?",
-      "headline": "[급락 -24%p | 51%→27% · 긴급] Highest grossing movie in 2026? [Avengers: Doomsday] ($709K/24h)",
-      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 150.4,
-      "tracks": [
-        "movers"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격"
-      ],
-      "is_flip": false,
-      "is_focus": false,
-      "is_multi_market": true,
-      "primary_market_id": "678416",
-      "primary_label": "Avengers: Doomsday",
-      "outcome_label": "Yes",
-      "price": 0.2685,
-      "delta_1h": 0.0015,
-      "delta_6h": null,
-      "delta_24h": -0.239,
-      "delta_7d": 0.0285,
-      "top_outcomes": [
-        {
-          "label": "Spider-Man: Brand New Day",
-          "price": 0.72,
-          "delta_24h": 0.225,
-          "is_primary": false
-        },
-        {
-          "label": "Avengers: Doomsday",
-          "price": 0.2685,
-          "delta_24h": -0.239,
-          "is_primary": true
-        },
-        {
-          "label": "Wicked: For Good",
-          "price": 0.0005,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 708703.79,
-      "volume_1wk": 2632265.77,
-      "spike_ratio": 1.88,
-      "liquidity": 7854800.84,
-      "open_interest": 2279311.86,
-      "comment_count": 1,
-      "created_at": "2025-11-12T16:37:57.724182Z",
-      "end_date": "2027-01-08T04:59:00Z",
-      "age_hours": 9533.8,
-      "tags": [
-        "Rewards 20, 4.5, 50",
-        "The Odyssey",
-        "Culture",
-        "Movies",
-        "Spider-Man",
-        "Avengers: Doomsday"
-      ],
-      "description_excerpt": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. Note: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross. In the event of an exact tie the film that c…"
-    },
-    {
-      "guid": "live:1373261",
-      "event_id": "1373261",
-      "slug": "russia-x-ukraine-prisoner-exchange-byptptpt",
-      "title": "Russia x Ukraine prisoner exchange by...?",
-      "headline": "[급등 +37%p | 56%→93%] Russia x Ukraine prisoner exchange by...? [December 15] ($59K/24h)",
-      "url": "https://polymarket.com/event/russia-x-ukraine-prisoner-exchange-byptptpt",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 223.7,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7373971",
-      "primary_label": "December 15",
-      "outcome_label": "Yes",
-      "price": 0.93,
-      "delta_1h": 0.005,
-      "delta_6h": null,
-      "delta_24h": 0.37,
-      "delta_7d": 0.39,
-      "top_outcomes": [
-        {
-          "label": "December 31",
-          "price": 0.997,
-          "delta_24h": 0.047,
-          "is_primary": false
-        },
-        {
-          "label": "December 20",
-          "price": 0.9925,
-          "delta_24h": 0.1245,
-          "is_primary": false
-        },
-        {
-          "label": "December 15",
-          "price": 0.93,
-          "delta_24h": 0.37,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 58995.43,
-      "volume_1wk": 100779.93,
-      "spike_ratio": 4.1,
-      "liquidity": 116831.72,
-      "open_interest": 47185.24,
-      "comment_count": 0,
-      "created_at": "2026-11-12T18:44:56.952719Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 771.7,
-      "tags": [
-        "World",
-        "putin",
-        "Ukraine",
-        "Politics",
-        "zelensky",
-        "Geopolitics"
-      ],
-      "description_excerpt": "On November 11, 2026, following US-mediated talks in Abu Dhabi, Russia and Ukraine agreed in principle to a large-scale exchange of prisoners of war, with the number of prisoners involved still being finalized. This market will resolve to \"Yes\" if any confirmed prisoner exchange between Russia and Ukraine takes place between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to \"No\"…"
-    },
-    {
-      "guid": "live:1373158",
-      "event_id": "1373158",
-      "slug": "russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
-      "title": "Russia x Ukraine any diplomatic meeting by...?",
-      "headline": "[급등 +34%p | 58%→92%] Russia x Ukraine any diplomatic meeting by...? [December 15] ($51K/24h)",
-      "url": "https://polymarket.com/event/russia-x-ukraine-any-diplomatic-meeting-byptptpt-20261111",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 188.2,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7374009",
-      "primary_label": "December 15",
-      "outcome_label": "Yes",
-      "price": 0.915,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": 0.345,
-      "delta_7d": 0.52,
-      "top_outcomes": [
-        {
-          "label": "December 31",
-          "price": 0.9745,
-          "delta_24h": 0.062,
-          "is_primary": false
-        },
-        {
-          "label": "December 20",
-          "price": 0.959,
-          "delta_24h": 0.074,
-          "is_primary": false
-        },
-        {
-          "label": "December 15",
-          "price": 0.915,
-          "delta_24h": 0.345,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 51298.65,
-      "volume_1wk": 155510.57,
-      "spike_ratio": 2.31,
-      "liquidity": 70865.93,
-      "open_interest": 83029.4,
-      "comment_count": 0,
-      "created_at": "2026-11-12T18:25:59.300861Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 772.0,
-      "tags": [
-        "putin",
-        "Russia",
-        "Ukraine",
-        "zelensky",
-        "zelenskyy",
-        "Geopolitics"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if there is a direct or indirect diplomatic meeting between Russia and Ukraine between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to “No”. A diplomatic meeting occurs when representatives of both listed countries who are acting in an official capacity and are authorized to engage in diplomacy on behalf of their respective governments or gove…"
-    },
-    {
-      "guid": "live:85299",
-      "event_id": "85299",
-      "slug": "ai-bubble-burst-by",
-      "title": "AI bubble burst by...?",
-      "headline": "[급등 +20%p | 48%→68% · 판세반전] AI bubble burst by...? [December 31, 2026] ($90K/24h)",
-      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 140.8,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 539.6,
       "tracks": [
         "movers",
         "macro-tech"
@@ -588,37 +43,446 @@
       "is_flip": true,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "691340",
-      "primary_label": "December 31, 2026",
+      "primary_market_id": "4418561",
+      "primary_label": "Beal's Conjecture",
       "outcome_label": "Yes",
-      "price": 0.6835,
-      "delta_1h": 0.0265,
+      "price": 0.9965,
+      "delta_1h": -0.003,
       "delta_6h": null,
-      "delta_24h": 0.205,
-      "delta_7d": 0.358,
+      "delta_24h": 0.9545,
+      "delta_7d": 0.949,
       "top_outcomes": [
         {
-          "label": "June 30, 2027",
-          "price": 0.845,
-          "delta_24h": 0.1,
+          "label": "Beal's Conjecture",
+          "price": 0.9965,
+          "delta_24h": 0.9545,
+          "is_primary": true
+        },
+        {
+          "label": "Ramsey Number R(5,5)",
+          "price": 0.099,
+          "delta_24h": 0.059,
+          "is_primary": false
+        },
+        {
+          "label": "Yang-Mills",
+          "price": 0.093,
+          "delta_24h": 0.0305,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 122033.88,
+      "volume_1wk": 330123.44,
+      "spike_ratio": 2.59,
+      "liquidity": 113391.89,
+      "open_interest": 749846.71,
+      "comment_count": 0,
+      "created_at": "2026-09-09T19:44:33.481891Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 2325.0,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "Millennium Prize",
+        "AI Achievements"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress tow…"
+    },
+    {
+      "guid": "live:1375815",
+      "event_id": "1375815",
+      "slug": "russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "title": "Russia x Ukraine major prisoner exchange by...?",
+      "headline": "[급등 +65%p | 35%→100% · 판세반전] Russia x Ukraine major prisoner exchange by...? [December 15] ($195K/24h)",
+      "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 418.1,
+      "tracks": [
+        "movers",
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7373957",
+      "primary_label": "December 15",
+      "outcome_label": "Yes",
+      "price": 0.9955,
+      "delta_1h": -0.0025,
+      "delta_6h": null,
+      "delta_24h": 0.6505,
+      "delta_7d": 0.7655,
+      "top_outcomes": [
+        {
+          "label": "December 31",
+          "price": 0.9995,
+          "delta_24h": 0.025,
+          "is_primary": false
+        },
+        {
+          "label": "December 20",
+          "price": 0.9995,
+          "delta_24h": 0.0355,
+          "is_primary": false
+        },
+        {
+          "label": "December 15",
+          "price": 0.9955,
+          "delta_24h": 0.6505,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 195108.26,
+      "volume_1wk": 321478.02,
+      "spike_ratio": 4.25,
+      "liquidity": 157365.99,
+      "open_interest": 137705.84,
+      "comment_count": 0,
+      "created_at": "2026-11-13T00:41:23.280064Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 784.0,
+      "tags": [
+        "World",
+        "putin",
+        "Ukraine",
+        "Politics",
+        "zelensky",
+        "Geopolitics"
+      ],
+      "description_excerpt": "On November 11, 2026, following US-mediated talks in Abu Dhabi, Russia and Ukraine agreed in principle to a large-scale exchange of prisoners of war, with the number of prisoners involved still being finalized. This market will resolve to \"Yes\" if a confirmed major prisoner exchange between Russia and Ukraine takes place between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to …"
+    },
+    {
+      "guid": "live:994477",
+      "event_id": "994477",
+      "slug": "anthropic-announces-a-millennium-prize-solution-byptptpt",
+      "title": "Anthropic announces a Millennium Prize solution by...?",
+      "headline": "[급등 +45%p | 22%→67% · 판세반전] Anthropic announces a Millennium Prize solution by...? [December 31, 2026] ($119K/24h)",
+      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 310.9,
+      "tracks": [
+        "movers",
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4412298",
+      "primary_label": "December 31, 2026",
+      "outcome_label": "Yes",
+      "price": 0.6735,
+      "delta_1h": -0.002,
+      "delta_6h": null,
+      "delta_24h": 0.446,
+      "delta_7d": 0.47,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.8265,
+          "delta_24h": 0.1275,
           "is_primary": false
         },
         {
           "label": "December 31, 2026",
-          "price": 0.6835,
-          "delta_24h": 0.205,
+          "price": 0.6735,
+          "delta_24h": 0.446,
           "is_primary": true
         }
       ],
-      "volume_24h": 89953.19,
-      "volume_1wk": 465635.2,
-      "spike_ratio": 1.35,
-      "liquidity": 84592.33,
-      "open_interest": 572467.77,
-      "comment_count": 342,
+      "volume_24h": 119322.42,
+      "volume_1wk": 162945.6,
+      "spike_ratio": 5.13,
+      "liquidity": 29496.0,
+      "open_interest": 115173.49,
+      "comment_count": 0,
+      "created_at": "2026-09-09T16:01:08.150518Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 2328.7,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "Anthropic",
+        "CMI"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic, or an official representative of Anthropic, announces that Anthropic has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture, and the Birch …"
+    },
+    {
+      "guid": "live:1114162",
+      "event_id": "1114162",
+      "slug": "avengers-doomsday-rotten-tomatoes-score-20261221",
+      "title": "\"Avengers: Doomsday\" Rotten Tomatoes Score?",
+      "headline": "[급락 -50%p | 68%→18% · 판세반전] \"Avengers: Doomsday\" Rotten Tomatoes Score? [75+] ($51K/24h)",
+      "url": "https://polymarket.com/event/avengers-doomsday-rotten-tomatoes-score-20261221",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 293.3,
+      "tracks": [
+        "movers"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": false,
+      "is_multi_market": true,
+      "primary_market_id": "7179198",
+      "primary_label": "75+",
+      "outcome_label": "Yes",
+      "price": 0.18,
+      "delta_1h": -0.055,
+      "delta_6h": null,
+      "delta_24h": -0.5,
+      "delta_7d": -0.505,
+      "top_outcomes": [
+        {
+          "label": "65+",
+          "price": 0.445,
+          "delta_24h": -0.44,
+          "is_primary": false
+        },
+        {
+          "label": "70+",
+          "price": 0.2815,
+          "delta_24h": -0.476,
+          "is_primary": false
+        },
+        {
+          "label": "75+",
+          "price": 0.18,
+          "delta_24h": -0.5,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 50567.96,
+      "volume_1wk": 94190.77,
+      "spike_ratio": 3.76,
+      "liquidity": 93344.55,
+      "open_interest": 79710.21,
+      "comment_count": 0,
+      "created_at": "2026-10-01T14:59:35.843968Z",
+      "end_date": "2026-12-21T23:59:00Z",
+      "age_hours": 1801.7,
+      "tags": [
+        "Movies",
+        "Culture",
+        "Rotten Tomatoes",
+        "Avengers: Doomsday"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Avengers: Doomsday is at least equal to the specified number at 10:00 AM ET on the Monday following the movie's wide theatrical release. Otherwise, this market will resolve to \"No\". If, for any reason, the resolution data is unavailable at this market's specified check time, the resolution source will be checked unt…"
+    },
+    {
+      "guid": "live:333162",
+      "event_id": "333162",
+      "slug": "which-characters-will-appear-in-avengers-doomsday",
+      "title": "Which characters will appear in Avengers: Doomsday?",
+      "headline": "[급등 +42%p | 48%→90%] Which characters will appear in Avengers: Doomsday? [Robert Downey Jr. as Iron Man] ($115K/24h)",
+      "url": "https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 235.8,
+      "tracks": [
+        "movers"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": false,
+      "is_multi_market": true,
+      "primary_market_id": "7730636",
+      "primary_label": "Robert Downey Jr. as Iron Man",
+      "outcome_label": "Yes",
+      "price": 0.9,
+      "delta_1h": 0.065,
+      "delta_6h": null,
+      "delta_24h": 0.42,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Ryan Reynolds as Deadpool",
+          "price": 0.9905,
+          "delta_24h": 0.028,
+          "is_primary": false
+        },
+        {
+          "label": "Hugh Jackman as Wolverine",
+          "price": 0.99,
+          "delta_24h": 0.0225,
+          "is_primary": false
+        },
+        {
+          "label": "Tobey Maguire as Spider-Man",
+          "price": 0.9855,
+          "delta_24h": 0.0445,
+          "is_primary": false
+        },
+        {
+          "label": "Robert Downey Jr. as Iron Man",
+          "price": 0.9,
+          "delta_24h": 0.42,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 115103.35,
+      "volume_1wk": 274422.8,
+      "spike_ratio": 2.94,
+      "liquidity": 64601.41,
+      "open_interest": 161268.03,
+      "comment_count": 49,
+      "created_at": "2026-04-01T17:55:18.897171Z",
+      "end_date": "2027-07-01T03:59:00Z",
+      "age_hours": 6190.8,
+      "tags": [
+        "Movies",
+        "Culture",
+        "Avengers: Doomsday"
+      ],
+      "description_excerpt": "Avengers: Doomsday is a Marvel film scheduled to release on December, 18, 2026. This market will resolve to \"Yes\" if the listed actor playing the listed character appears in Avengers: Doomsday. Otherwise, this market will resolve to \"No\". This market will resolve upon announcement of casting, regardless of if the film is delayed, cancelled, or otherwise fails to be released. If no casting is announced, this market wi…"
+    },
+    {
+      "guid": "live:1461523",
+      "event_id": "1461523",
+      "slug": "h200-average-rental-price-in-december-2026",
+      "title": "H200 average rental price in December 2026?",
+      "headline": "[급락 -28%p | 84%→56% · 판세반전] H200 average rental price in December 2026? [Above $5.75] ($95K/24h)",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 171.8,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7362308",
+      "primary_label": "Above $5.75",
+      "outcome_label": "Yes",
+      "price": 0.565,
+      "delta_1h": -0.015,
+      "delta_6h": null,
+      "delta_24h": -0.275,
+      "delta_7d": -0.27,
+      "top_outcomes": [
+        {
+          "label": "Above $5.00",
+          "price": 0.989,
+          "delta_24h": -0.0005,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.25",
+          "price": 0.976,
+          "delta_24h": -0.0085,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.50",
+          "price": 0.834,
+          "delta_24h": -0.1305,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.75",
+          "price": 0.565,
+          "delta_24h": -0.275,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 94676.68,
+      "volume_1wk": 884874.31,
+      "spike_ratio": 0.75,
+      "liquidity": 283474.87,
+      "open_interest": 143582.22,
+      "comment_count": 0,
+      "created_at": "2026-11-26T02:27:03.963165Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 470.3,
+      "tags": [
+        "AI",
+        "H200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
+    },
+    {
+      "guid": "live:85299",
+      "event_id": "85299",
+      "slug": "ai-bubble-burst-by",
+      "title": "AI bubble burst by...?",
+      "headline": "[급등 +19%p | 68%→87%] AI bubble burst by...? [December 31, 2026] ($133K/24h)",
+      "url": "https://polymarket.com/event/ai-bubble-burst-by",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 113.9,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "691340",
+      "primary_label": "December 31, 2026",
+      "outcome_label": "Yes",
+      "price": 0.8695,
+      "delta_1h": 0.009,
+      "delta_6h": null,
+      "delta_24h": 0.186,
+      "delta_7d": 0.534,
+      "top_outcomes": [
+        {
+          "label": "June 30, 2027",
+          "price": 0.9305,
+          "delta_24h": 0.0855,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.8695,
+          "delta_24h": 0.186,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 133122.16,
+      "volume_1wk": 541864.66,
+      "spike_ratio": 1.72,
+      "liquidity": 118984.68,
+      "open_interest": 590611.75,
+      "comment_count": 365,
       "created_at": "2025-11-19T14:24:47.154407Z",
       "end_date": "2027-07-01T03:59:00Z",
-      "age_hours": 9368.0,
+      "age_hours": 9386.3,
       "tags": [
         "Business",
         "Tech",
@@ -629,19 +493,85 @@
       "description_excerpt": "This market will resolve to \"Yes\" if the AI industry experiences an industry downturn by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". For the purposes of this market, the AI industry will be considered to have experienced an industry downturn once at least three of the following events have occurred within 90 days of this market's specified timeframe: - NVIDIA Corporation (NVDA) closi…"
     },
     {
-      "guid": "live:1445599",
-      "event_id": "1445599",
-      "slug": "h100-average-rental-price-in-december-2026",
-      "title": "H100 average rental price in December 2026?",
-      "headline": "[급락 -22%p | 61%→39% · 판세반전] H100 average rental price in December 2026? [Above $2.90] ($78K/24h)",
-      "url": "https://polymarket.com/event/h100-average-rental-price-in-december-2026",
+      "guid": "live:1405176",
+      "event_id": "1405176",
+      "slug": "republican-nomination-odds-leader-on-march-31",
+      "title": "Republican nomination odds leader on March 31?",
+      "headline": "[급락 -12%p | 77%→65%] Republican nomination odds leader on March 31? [JD Vance] ($33K/24h)",
+      "url": "https://polymarket.com/event/republican-nomination-odds-leader-on-march-31",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 140.2,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 109.1,
       "tracks": [
-        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7104937",
+      "primary_label": "JD Vance",
+      "outcome_label": "Yes",
+      "price": 0.65,
+      "delta_1h": -0.01,
+      "delta_6h": null,
+      "delta_24h": -0.115,
+      "delta_7d": -0.15,
+      "top_outcomes": [
+        {
+          "label": "JD Vance",
+          "price": 0.65,
+          "delta_24h": -0.115,
+          "is_primary": true
+        },
+        {
+          "label": "Marco Rubio",
+          "price": 0.2815,
+          "delta_24h": 0.097,
+          "is_primary": false
+        },
+        {
+          "label": "Ron DeSantis",
+          "price": 0.0275,
+          "delta_24h": -0.014,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 33328.25,
+      "volume_1wk": 47372.83,
+      "spike_ratio": 4.92,
+      "liquidity": 354093.51,
+      "open_interest": 20561.67,
+      "comment_count": 0,
+      "created_at": "2026-11-16T22:29:22.884606Z",
+      "end_date": "2027-03-31T16:00:00Z",
+      "age_hours": 690.2,
+      "tags": [
+        "Politics",
+        "Elections",
+        "Primaries",
+        "Derivatives",
+        "US Election",
+        "2028 Election"
+      ],
+      "description_excerpt": "This market will resolve according to the option with the highest hourly odds value in the \"2028 Republican Nomination\" listing on PredictionMarketOdds.com for the \"Time Window (ET)\" ending at 12:00 PM ET on March 31, 2027. If that option is not a listed outcome of this market, this market will resolve to \"Other\". An hourly odds value is the value in the \"Odds of Happening\" column that PredictionMarketOdds.com publis…"
+    },
+    {
+      "guid": "live:531333",
+      "event_id": "531333",
+      "slug": "next-french-presidential-election-who-will-advance-to-the-2nd-round",
+      "title": "Next French Presidential Election: who will advance to the 2nd round?",
+      "headline": "[급락 -6%p | 54%→48% · 판세반전] Next French Presidential Election: who will advance to the 2nd round? [David Lisnard] ($49K/24h)",
+      "url": "https://polymarket.com/event/next-french-presidential-election-who-will-advance-to-the-2nd-round",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 99.3,
+      "tracks": [
         "macro-tech"
       ],
       "is_urgent": false,
@@ -649,213 +579,65 @@
       "is_flip": true,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7276618",
-      "primary_label": "Above $2.90",
+      "primary_market_id": "2371049",
+      "primary_label": "David Lisnard",
       "outcome_label": "Yes",
-      "price": 0.39,
-      "delta_1h": null,
+      "price": 0.4785,
+      "delta_1h": -0.001,
       "delta_6h": null,
-      "delta_24h": -0.215,
-      "delta_7d": -0.195,
+      "delta_24h": -0.057,
+      "delta_7d": -0.0485,
       "top_outcomes": [
         {
-          "label": "Above $2.40",
-          "price": 0.997,
-          "delta_24h": -0.0005,
+          "label": "Marine Le Pen",
+          "price": 0.885,
+          "delta_24h": 0.0,
           "is_primary": false
         },
         {
-          "label": "Above $2.50",
-          "price": 0.9855,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "Above $2.60",
-          "price": 0.9605,
-          "delta_24h": -0.021,
-          "is_primary": false
-        },
-        {
-          "label": "Above $2.90",
-          "price": 0.39,
-          "delta_24h": -0.215,
+          "label": "David Lisnard",
+          "price": 0.4785,
+          "delta_24h": -0.057,
           "is_primary": true
+        },
+        {
+          "label": "Jean-Luc Mélenchon",
+          "price": 0.445,
+          "delta_24h": 0.03,
+          "is_primary": false
         }
       ],
-      "volume_24h": 77861.83,
-      "volume_1wk": 1154104.73,
-      "spike_ratio": 0.47,
-      "liquidity": 338812.79,
-      "open_interest": 207499.97,
-      "comment_count": 0,
-      "created_at": "2026-11-23T02:21:46.263816Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 524.1,
+      "volume_24h": 49486.78,
+      "volume_1wk": 83868.3,
+      "spike_ratio": 4.13,
+      "liquidity": 536958.6,
+      "open_interest": 250376.3,
+      "comment_count": 9,
+      "created_at": "2026-05-27T16:44:14.617302Z",
+      "end_date": "2027-04-19T03:59:00Z",
+      "age_hours": 4848.0,
       "tags": [
-        "AI",
-        "H100",
-        "Ornn",
-        "Tech",
-        "NVIDIA",
-        "Compute"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H100 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H100 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H100 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
-    },
-    {
-      "guid": "live:1554803",
-      "event_id": "1554803",
-      "slug": "republican-senate-seats-after-the-2028-election",
-      "title": "Republican Senate seats after the 2028 election?",
-      "headline": "[급락 -6%p | 10%→4%] Republican Senate seats after the 2028 election? [51+] ($27K/24h)",
-      "url": "https://polymarket.com/event/republican-senate-seats-after-the-2028-election",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 110.7,
-      "tracks": [
-        "new-hot",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7795600",
-      "primary_label": "51+",
-      "outcome_label": "Yes",
-      "price": 0.037,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.058,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "43",
-          "price": 0.14,
-          "delta_24h": 0.035,
-          "is_primary": false
-        },
-        {
-          "label": "42",
-          "price": 0.125,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "≤39",
-          "price": 0.115,
-          "delta_24h": 0.025,
-          "is_primary": false
-        },
-        {
-          "label": "51+",
-          "price": 0.037,
-          "delta_24h": -0.058,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 27225.53,
-      "volume_1wk": 28399.44,
-      "spike_ratio": 6.71,
-      "liquidity": 262482.5,
-      "open_interest": 8530.05,
-      "comment_count": 0,
-      "created_at": "2026-12-13T13:27:35.692566Z",
-      "end_date": "2028-11-07T17:00:00Z",
-      "age_hours": 33.0,
-      "tags": [
-        "Congress",
         "Politics",
         "Elections",
-        "US Election",
-        "2028 Election",
-        "United States"
+        "France",
+        "Macron",
+        "Global Elections",
+        "French Elections"
       ],
-      "description_excerpt": "This market will resolve according to the Republican Party’s seat count in the United States Senate as a result of the 2028 United States general election scheduled for November 7, 2028. The seat count includes all regular and special Senate elections that determine representation in the upcoming 121st Congress and are scheduled to take place in November 2028 as of October 31, 2028. Runoffs for qualifying elections w…"
-    },
-    {
-      "guid": "live:1486169",
-      "event_id": "1486169",
-      "slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-      "title": "P vs NP proven equal or unequal by end of 2027?",
-      "headline": "[급락 -13%p | 63%→50%] P vs NP proven equal or unequal by end of 2027? [Not solved by Dec 31, 2027] ($63K/24h)",
-      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 92.4,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7486594",
-      "primary_label": "Not solved by Dec 31, 2027",
-      "outcome_label": "Yes",
-      "price": 0.495,
-      "delta_1h": 0.025,
-      "delta_6h": null,
-      "delta_24h": -0.13,
-      "delta_7d": -0.16,
-      "top_outcomes": [
-        {
-          "label": "Not solved by Dec 31, 2027",
-          "price": 0.495,
-          "delta_24h": -0.13,
-          "is_primary": true
-        },
-        {
-          "label": "P ≠ NP",
-          "price": 0.385,
-          "delta_24h": 0.07,
-          "is_primary": false
-        },
-        {
-          "label": "P = NP",
-          "price": 0.0615,
-          "delta_24h": 0.0055,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 62728.25,
-      "volume_1wk": 164666.19,
-      "spike_ratio": 2.67,
-      "liquidity": 162008.29,
-      "open_interest": 259346.85,
-      "comment_count": 1,
-      "created_at": "2026-11-30T20:45:45.597696Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 337.7,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Millennium Prize",
-        "AI Math"
-      ],
-      "description_excerpt": "This market will resolve according to how the P versus NP problem is resolved between market creation and December 31, 2027, 11:59 PM ET. \"P ≠ NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P does not equal NP. \"P = NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P equals NP. \"Not solved by Dec 31, 2027\" will resolve to \"Yes\" if no resolution in either …"
+      "description_excerpt": "The next French presidential election is currently expected to be held around April 2027. This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. The President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achie…"
     },
     {
       "guid": "live:1487211",
       "event_id": "1487211",
       "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
       "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
-      "headline": "[급등 +12%p | 10%→22%] \"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets) [430m-445m] ($178K/24h)",
+      "headline": "[급등 +17%p | 9%→26%] \"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets) [<400m] ($147K/24h)",
       "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 89.6,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 97.4,
       "tracks": [
         "movers"
       ],
@@ -864,43 +646,43 @@
       "is_flip": false,
       "is_focus": false,
       "is_multi_market": true,
-      "primary_market_id": "7491739",
-      "primary_label": "430m-445m",
+      "primary_market_id": "7491736",
+      "primary_label": "<400m",
       "outcome_label": "Yes",
-      "price": 0.225,
-      "delta_1h": null,
+      "price": 0.259,
+      "delta_1h": 0.1095,
       "delta_6h": null,
-      "delta_24h": 0.125,
-      "delta_7d": 0.055,
+      "delta_24h": 0.1655,
+      "delta_7d": 0.099,
       "top_outcomes": [
         {
-          "label": "430m-445m",
-          "price": 0.225,
-          "delta_24h": 0.125,
+          "label": "415m-430m",
+          "price": 0.27,
+          "delta_24h": 0.08,
+          "is_primary": false
+        },
+        {
+          "label": "<400m",
+          "price": 0.259,
+          "delta_24h": 0.1655,
           "is_primary": true
         },
         {
-          "label": "445m-460m",
-          "price": 0.205,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "415m-430m",
-          "price": 0.19,
-          "delta_24h": 0.085,
+          "label": "430m-445m",
+          "price": 0.18,
+          "delta_24h": -0.045,
           "is_primary": false
         }
       ],
-      "volume_24h": 177826.55,
-      "volume_1wk": 414981.11,
-      "spike_ratio": 3.0,
-      "liquidity": 95598.4,
-      "open_interest": 137924.44,
+      "volume_24h": 147043.17,
+      "volume_1wk": 516439.53,
+      "spike_ratio": 1.99,
+      "liquidity": 92022.97,
+      "open_interest": 166363.07,
       "comment_count": 0,
       "created_at": "2026-12-01T00:36:32.471199Z",
       "end_date": "2026-12-20T12:00:00Z",
-      "age_hours": 333.8,
+      "age_hours": 352.1,
       "tags": [
         "Movies",
         "Culture",
@@ -910,81 +692,84 @@
       "description_excerpt": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20). This market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Of…"
     },
     {
-      "guid": "live:1185010",
-      "event_id": "1185010",
-      "slug": "central-bank-of-chile-decision-in-december-2026",
-      "title": "Central Bank of Chile decision in December",
-      "headline": "[급등 +16%p | 9%→25%] Central Bank of Chile decision in December [25 bps increase] ($33K/24h)",
-      "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-december-2026",
+      "guid": "live:79831",
+      "event_id": "79831",
+      "slug": "highest-grossing-movie-in-2026",
+      "title": "Highest grossing movie in 2026?",
+      "headline": "[급등 +14%p | 72%→86%] Highest grossing movie in 2026? [Spider-Man: Brand New Day] ($751K/24h)",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 89.4,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 91.7,
       "tracks": [
-        "macro-tech"
+        "movers"
       ],
       "is_urgent": false,
       "urgent_reasons": [],
       "is_flip": false,
-      "is_focus": true,
+      "is_focus": false,
       "is_multi_market": true,
-      "primary_market_id": "5673504",
-      "primary_label": "25 bps increase",
+      "primary_market_id": "678414",
+      "primary_label": "Spider-Man: Brand New Day",
       "outcome_label": "Yes",
-      "price": 0.25,
-      "delta_1h": null,
+      "price": 0.86,
+      "delta_1h": -0.025,
       "delta_6h": null,
-      "delta_24h": 0.16,
-      "delta_7d": -0.15,
+      "delta_24h": 0.14,
+      "delta_7d": 0.105,
       "top_outcomes": [
         {
-          "label": "No change",
-          "price": 0.745,
-          "delta_24h": -0.145,
-          "is_primary": false
-        },
-        {
-          "label": "25 bps increase",
-          "price": 0.25,
-          "delta_24h": 0.16,
+          "label": "Spider-Man: Brand New Day",
+          "price": 0.86,
+          "delta_24h": 0.14,
           "is_primary": true
         },
         {
-          "label": "50+ bps decrease",
+          "label": "Avengers: Doomsday",
+          "price": 0.138,
+          "delta_24h": -0.1305,
+          "is_primary": false
+        },
+        {
+          "label": "Wicked: For Good",
           "price": 0.0005,
-          "delta_24h": null,
+          "delta_24h": 0.0,
           "is_primary": false
         }
       ],
-      "volume_24h": 33239.41,
-      "volume_1wk": 146333.51,
-      "spike_ratio": 1.59,
-      "liquidity": 33720.24,
-      "open_interest": 57445.66,
-      "comment_count": 0,
-      "created_at": "2026-10-13T21:00:18.854712Z",
-      "end_date": "2026-12-15T00:00:00Z",
-      "age_hours": 1489.4,
+      "volume_24h": 750671.8,
+      "volume_1wk": 2946233.84,
+      "spike_ratio": 1.78,
+      "liquidity": 8287963.3,
+      "open_interest": 2364253.83,
+      "comment_count": 1,
+      "created_at": "2025-11-12T16:37:57.724182Z",
+      "end_date": "2027-01-08T04:59:00Z",
+      "age_hours": 9552.1,
       "tags": [
-        "Economy",
-        "Recurring",
-        "Global Rates"
+        "Rewards 20, 4.5, 50",
+        "The Odyssey",
+        "Culture",
+        "Movies",
+        "Spider-Man",
+        "Avengers: Doomsday"
       ],
-      "description_excerpt": "This market will resolve according to the change in basis points in the monetary policy rate resulting from the December 2026 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting. The resolution source will be official information from the Central Bank of Chile, including the statement or release from its December 2026 meeting, scheduled for December 15, 20…"
+      "description_excerpt": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. Note: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross. In the event of an exact tie the film that c…"
     },
     {
-      "guid": "live:1071679",
-      "event_id": "1071679",
-      "slug": "next-claude-opus-released-byptptpt-20260923144500000",
-      "title": "Next Claude Opus (5.6+) released by...?",
-      "headline": "[급등 +14%p | 54%→68%] Next Claude Opus (5.6+) released by...? [December 31] ($31K/24h)",
-      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+      "guid": "live:1535124",
+      "event_id": "1535124",
+      "slug": "which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+      "title": "Which AI labs will be acquired or acquihired before 2028?",
+      "headline": "[급락 -14%p | 32%→18%] Which AI labs will be acquired or acquihired before 2028? [Reflection AI] ($28K/24h)",
+      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 88.0,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 88.6,
       "tracks": [
         "macro-tech"
       ],
@@ -993,71 +778,143 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "4895505",
-      "primary_label": "December 31",
+      "primary_market_id": "7706418",
+      "primary_label": "Reflection AI",
       "outcome_label": "Yes",
-      "price": 0.685,
-      "delta_1h": 0.021,
+      "price": 0.175,
+      "delta_1h": null,
       "delta_6h": null,
-      "delta_24h": 0.142,
-      "delta_7d": -0.0285,
+      "delta_24h": -0.14,
+      "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "January 31",
-          "price": 0.922,
-          "delta_24h": 0.0435,
+          "label": "Inception Labs",
+          "price": 0.715,
+          "delta_24h": 0.045,
           "is_primary": false
         },
         {
-          "label": "January 15",
-          "price": 0.85,
-          "delta_24h": 0.035,
+          "label": "Mistral AI",
+          "price": 0.45,
+          "delta_24h": 0.03,
           "is_primary": false
         },
         {
-          "label": "January 8",
-          "price": 0.755,
-          "delta_24h": 0.005,
+          "label": "Perplexity",
+          "price": 0.35,
+          "delta_24h": -0.1,
           "is_primary": false
         },
         {
-          "label": "December 31",
-          "price": 0.685,
-          "delta_24h": 0.142,
+          "label": "Reflection AI",
+          "price": 0.175,
+          "delta_24h": -0.14,
           "is_primary": true
         }
       ],
-      "volume_24h": 31012.07,
-      "volume_1wk": 99271.46,
-      "spike_ratio": 2.19,
-      "liquidity": 70345.97,
-      "open_interest": 80244.38,
-      "comment_count": 0,
-      "created_at": "2026-09-23T23:54:42.751525Z",
-      "end_date": "2027-02-01T04:59:00Z",
-      "age_hours": 1966.5,
+      "volume_24h": 28336.84,
+      "volume_1wk": 84337.84,
+      "spike_ratio": 2.35,
+      "liquidity": 28347.79,
+      "open_interest": 20569.64,
+      "comment_count": 1,
+      "created_at": "2026-12-09T17:30:50.384109Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 143.2,
       "tags": [
         "AI",
         "Tech",
-        "Claude",
-        "Anthropic",
-        "Recurring",
-        "AI Releases"
+        "yield",
+        "Finance",
+        "Big Tech",
+        "Business"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's next Claude Opus model is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to \"No\". A qualifying model must have a name or model identifier that includes \"Opus\" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. Fo…"
+      "description_excerpt": "This market will resolve to \"Yes\" if a qualifying acquisition or acquihire of the specified AI lab is officially announced between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying acquisition is a definitive agreement where an acquiring entity acquires all or a majority of the specified AI lab's equity or voting control or all or substantially all of its as…"
     },
     {
-      "guid": "live:1508439",
-      "event_id": "1508439",
-      "slug": "which-countries-will-recognize-israel-by-december-31-2027",
-      "title": "Which countries will recognize Israel by December 31, 2027?",
-      "headline": "[급등 +6%p | 16%→22%] Which countries will recognize Israel by December 31, 2027? [Saudi Arabia] ($30K/24h)",
-      "url": "https://polymarket.com/event/which-countries-will-recognize-israel-by-december-31-2027",
+      "guid": "live:1563028",
+      "event_id": "1563028",
+      "slug": "who-will-be-arrested-before-2028",
+      "title": "Who will be arrested before 2028?",
+      "headline": "[신규 6%] Who will be arrested before 2028? [Joe Biden] ($27K/24h)",
+      "url": "https://polymarket.com/event/who-will-be-arrested-before-2028",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 74.2,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 85.0,
+      "tracks": [
+        "new-hot",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7827330",
+      "primary_label": "Joe Biden",
+      "outcome_label": "Yes",
+      "price": 0.055,
+      "delta_1h": null,
+      "delta_6h": null,
+      "delta_24h": null,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Jensen Huang",
+          "price": 0.215,
+          "delta_24h": null,
+          "is_primary": false
+        },
+        {
+          "label": "José Luis Rodríguez Zapatero",
+          "price": 0.13,
+          "delta_24h": null,
+          "is_primary": false
+        },
+        {
+          "label": "Brandon Johnson",
+          "price": 0.13,
+          "delta_24h": null,
+          "is_primary": false
+        },
+        {
+          "label": "Joe Biden",
+          "price": 0.055,
+          "delta_24h": null,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 27233.77,
+      "volume_1wk": 27233.77,
+      "spike_ratio": 7.0,
+      "liquidity": 72272.62,
+      "open_interest": 5191.57,
+      "comment_count": 0,
+      "created_at": "2026-12-14T23:59:34.371758Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 16.7,
+      "tags": [
+        "Trump",
+        "Politics",
+        "James Comey",
+        "Jensen Huang"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the listed individual is arrested between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying arrest/detention includes: * Being taken into physical custody by law enforcement authorities (including federal, state, local, military, or international law enforcement) * Voluntarily surrendering to law enforcement authorities i…"
+    },
+    {
+      "guid": "live:1542490",
+      "event_id": "1542490",
+      "slug": "how-many-fed-rate-cuts-in-2027",
+      "title": "How many Fed rate cuts in 2027?",
+      "headline": "[급등 +6%p | 56%→62%] How many Fed rate cuts in 2027? [0] ($33K/24h)",
+      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 76.1,
       "tracks": [
         "macro-tech"
       ],
@@ -1066,64 +923,133 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7589377",
-      "primary_label": "Saudi Arabia",
+      "primary_market_id": "7737767",
+      "primary_label": "0",
       "outcome_label": "Yes",
-      "price": 0.215,
-      "delta_1h": 0.02,
+      "price": 0.615,
+      "delta_1h": null,
       "delta_6h": null,
       "delta_24h": 0.06,
-      "delta_7d": 0.055,
+      "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "Saudi Arabia",
-          "price": 0.215,
+          "label": "0",
+          "price": 0.615,
           "delta_24h": 0.06,
           "is_primary": true
         },
         {
-          "label": "Syria",
-          "price": 0.185,
-          "delta_24h": -0.02,
+          "label": "1",
+          "price": 0.135,
+          "delta_24h": null,
           "is_primary": false
         },
         {
-          "label": "Lebanon",
-          "price": 0.16,
-          "delta_24h": 0.005,
+          "label": "2",
+          "price": 0.13,
+          "delta_24h": 0.0045,
           "is_primary": false
         }
       ],
-      "volume_24h": 30329.5,
-      "volume_1wk": 51621.69,
-      "spike_ratio": 4.11,
-      "liquidity": 62993.68,
-      "open_interest": 27309.51,
+      "volume_24h": 32541.0,
+      "volume_1wk": 53555.23,
+      "spike_ratio": 4.25,
+      "liquidity": 766241.09,
+      "open_interest": 16031.45,
       "comment_count": 0,
-      "created_at": "2026-12-04T22:21:17.50368Z",
+      "created_at": "2026-12-11T01:33:48.524285Z",
       "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 240.1,
+      "age_hours": 111.2,
       "tags": [
-        "Syria",
-        "Yemen",
-        "Israel",
-        "Geopolitics",
-        "Middle East"
+        "Fed",
+        "Economy",
+        "Finance",
+        "Business",
+        "Fed Rates",
+        "Kevin Warsh"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the listed country officially recognizes Israel as a state between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of intentions will not suffice to resolve this market to \"Yes.\" Only a government's formal recognition of the State of Israel will count toward a “Yes” resolution for this market. Formal recognition requ…"
+      "description_excerpt": "This market will resolve according to the number of times the Federal Reserve cuts the upper bound of the target range for the federal funds rate, counting every cut announced between January 1, 2027, 12:00 AM ET and December 31, 2027, 11:59 PM ET. All cuts announced during this full period count, including any announced before this market was created. Each separately announced decrease to the upper bound counts as o…"
+    },
+    {
+      "guid": "live:143443",
+      "event_id": "143443",
+      "slug": "venezuela-leader-end-of-2026",
+      "title": "Venezuela leader end of 2026?",
+      "headline": "[급락 -11%p | 92%→81%] Venezuela leader end of 2026? [Nicolás Maduro] ($302K/24h)",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 72.8,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "1105744",
+      "primary_label": "Nicolás Maduro",
+      "outcome_label": "Yes",
+      "price": 0.8115,
+      "delta_1h": -0.0135,
+      "delta_6h": null,
+      "delta_24h": -0.112,
+      "delta_7d": -0.1105,
+      "top_outcomes": [
+        {
+          "label": "Nicolás Maduro",
+          "price": 0.8115,
+          "delta_24h": -0.112,
+          "is_primary": true
+        },
+        {
+          "label": "Delcy Rodríguez",
+          "price": 0.1815,
+          "delta_24h": 0.108,
+          "is_primary": false
+        },
+        {
+          "label": "No Head of State",
+          "price": 0.011,
+          "delta_24h": 0.0065,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 301504.95,
+      "volume_1wk": 1888357.22,
+      "spike_ratio": 1.12,
+      "liquidity": 3640303.18,
+      "open_interest": 1972383.56,
+      "comment_count": 0,
+      "created_at": "2026-01-04T17:12:44.762001Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 8279.5,
+      "tags": [
+        "Trump-Machado",
+        "Rewards 20, 4.5, 50",
+        "Venezuela",
+        "Trump",
+        "Politics",
+        "Geopolitics"
+      ],
+      "description_excerpt": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET. For the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state o…"
     },
     {
       "guid": "live:1493107",
       "event_id": "1493107",
       "slug": "which-ai-companies-default-before-2028",
       "title": "Which AI companies default before 2028?",
-      "headline": "[급락 -6%p | 9%→3%] Which AI companies default before 2028? [Jane Street] ($343K/24h)",
+      "headline": "[급락 -9%p | 17%→8%] Which AI companies default before 2028? [Together AI] ($311K/24h)",
       "url": "https://polymarket.com/event/which-ai-companies-default-before-2028",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 68.5,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 72.1,
       "tracks": [
         "macro-tech"
       ],
@@ -1132,49 +1058,49 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7737446",
-      "primary_label": "Jane Street",
+      "primary_market_id": "7523819",
+      "primary_label": "Together AI",
       "outcome_label": "Yes",
-      "price": 0.031,
-      "delta_1h": -0.003,
+      "price": 0.075,
+      "delta_1h": null,
       "delta_6h": null,
-      "delta_24h": -0.064,
-      "delta_7d": null,
+      "delta_24h": -0.09,
+      "delta_7d": -0.09,
       "top_outcomes": [
         {
           "label": "Nscale",
-          "price": 0.345,
-          "delta_24h": -0.07,
+          "price": 0.405,
+          "delta_24h": 0.06,
           "is_primary": false
         },
         {
-          "label": "Lambda",
+          "label": "CoreWeave",
+          "price": 0.275,
+          "delta_24h": 0.005,
+          "is_primary": false
+        },
+        {
+          "label": "Applied Digital",
           "price": 0.275,
           "delta_24h": 0.01,
           "is_primary": false
         },
         {
-          "label": "CoreWeave",
-          "price": 0.27,
-          "delta_24h": -0.025,
-          "is_primary": false
-        },
-        {
-          "label": "Jane Street",
-          "price": 0.031,
-          "delta_24h": -0.064,
+          "label": "Together AI",
+          "price": 0.075,
+          "delta_24h": -0.09,
           "is_primary": true
         }
       ],
-      "volume_24h": 343448.71,
-      "volume_1wk": 821756.47,
-      "spike_ratio": 2.93,
-      "liquidity": 1056820.67,
-      "open_interest": 200149.33,
+      "volume_24h": 311309.04,
+      "volume_1wk": 1059016.06,
+      "spike_ratio": 2.06,
+      "liquidity": 985141.46,
+      "open_interest": 154891.18,
       "comment_count": 15,
       "created_at": "2026-12-02T03:31:34.658989Z",
       "end_date": "2028-01-31T04:59:00Z",
-      "age_hours": 306.9,
+      "age_hours": 325.2,
       "tags": [
         "AI",
         "Tech",
@@ -1186,17 +1112,17 @@
       "description_excerpt": "Each market tracks whether the named company, a company it controls, or a data center, chip or power vehicle it invests in and runs or whose debt it backs, has a Credit Event as defined in the full rules, such as a bankruptcy, a missed payment of $10 million or more, or a distressed restructuring. Each market will resolve to \"Yes\" if any Group Company of the company named in it has a Credit Event between market creat…"
     },
     {
-      "guid": "live:73951",
-      "event_id": "73951",
-      "slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
-      "title": "Which countries will Trump make new trade deals with before 2027?",
-      "headline": "[현재 4%] Which countries will Trump make new trade deals with before 2027? [Vietnam] ($70K/24h)",
-      "url": "https://polymarket.com/event/which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
+      "guid": "live:1486169",
+      "event_id": "1486169",
+      "slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
+      "title": "P vs NP proven equal or unequal by end of 2027?",
+      "headline": "[급등 +8%p | 49%→57%] P vs NP proven equal or unequal by end of 2027? [Not solved by Dec 31, 2027] ($64K/24h)",
+      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 66.2,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 69.3,
       "tracks": [
         "macro-tech"
       ],
@@ -1205,65 +1131,1007 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "666824",
-      "primary_label": "Vietnam",
+      "primary_market_id": "7486594",
+      "primary_label": "Not solved by Dec 31, 2027",
       "outcome_label": "Yes",
-      "price": 0.0445,
-      "delta_1h": -0.0165,
+      "price": 0.575,
+      "delta_1h": null,
       "delta_6h": null,
-      "delta_24h": -0.0245,
-      "delta_7d": -0.0095,
+      "delta_24h": 0.08,
+      "delta_7d": -0.06,
       "top_outcomes": [
         {
-          "label": "Israel",
-          "price": 0.073,
-          "delta_24h": 0.0075,
-          "is_primary": false
-        },
-        {
-          "label": "Vietnam",
-          "price": 0.0445,
-          "delta_24h": -0.0245,
+          "label": "Not solved by Dec 31, 2027",
+          "price": 0.575,
+          "delta_24h": 0.08,
           "is_primary": true
         },
         {
-          "label": "Russia",
-          "price": 0.039,
+          "label": "P ≠ NP",
+          "price": 0.365,
+          "delta_24h": -0.02,
+          "is_primary": false
+        },
+        {
+          "label": "P = NP",
+          "price": 0.0725,
+          "delta_24h": 0.011,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 64259.58,
+      "volume_1wk": 164499.9,
+      "spike_ratio": 2.73,
+      "liquidity": 181580.31,
+      "open_interest": 273375.76,
+      "comment_count": 1,
+      "created_at": "2026-11-30T20:45:45.597696Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 356.0,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "Millennium Prize",
+        "AI Math"
+      ],
+      "description_excerpt": "This market will resolve according to how the P versus NP problem is resolved between market creation and December 31, 2027, 11:59 PM ET. \"P ≠ NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P does not equal NP. \"P = NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P equals NP. \"Not solved by Dec 31, 2027\" will resolve to \"Yes\" if no resolution in either …"
+    },
+    {
+      "guid": "live:500753",
+      "event_id": "500753",
+      "slug": "will-anthropics-valuation-hit-by-december-31",
+      "title": "Will Anthropic’s valuation hit __ by December 31?",
+      "headline": "[자금급증 3.6x | 26%] Will Anthropic’s valuation hit __ by December 31? [↑$2.0T] ($213K/24h)",
+      "url": "https://polymarket.com/event/will-anthropics-valuation-hit-by-december-31",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 62.0,
+      "tracks": [
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "2299954",
+      "primary_label": "↑$2.0T",
+      "outcome_label": "Yes",
+      "price": 0.26,
+      "delta_1h": 0.01,
+      "delta_6h": null,
+      "delta_24h": 0.04,
+      "delta_7d": -0.005,
+      "top_outcomes": [
+        {
+          "label": "↑$2.0T",
+          "price": 0.26,
+          "delta_24h": 0.04,
+          "is_primary": true
+        },
+        {
+          "label": "↑$2.25T",
+          "price": 0.0545,
+          "delta_24h": -0.0015,
+          "is_primary": false
+        },
+        {
+          "label": "↑$2.5T",
+          "price": 0.025,
+          "delta_24h": 0.002,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 212616.12,
+      "volume_1wk": 417982.21,
+      "spike_ratio": 3.56,
+      "liquidity": 255230.6,
+      "open_interest": 1700645.9,
+      "comment_count": 0,
+      "created_at": "2026-05-19T04:16:45.70321Z",
+      "end_date": "2027-01-05T04:59:00Z",
+      "age_hours": 5052.5,
+      "tags": [
+        "Finance",
+        "Privates",
+        "llm",
+        "Anthropic",
+        "Dario Amodei",
+        "Claude"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's private market valuation, as measured by the NPM Price reported by Nasdaq Private Market, LLC (NPM) for any date between market creation and December 31, 2026, is equal to or beyond (equal to or above for ↑ HIGH valuations, equal to or below for ↓ LOW valuations) the listed amount. Otherwise, this market will resolve to \"No\". NPM Prices are published for trading days o…"
+    },
+    {
+      "guid": "live:1071679",
+      "event_id": "1071679",
+      "slug": "next-claude-opus-released-byptptpt-20260923144500000",
+      "title": "Next Claude Opus (5.6+) released by...?",
+      "headline": "[급락 -9%p | 69%→60%] Next Claude Opus (5.6+) released by...? [December 31] ($32K/24h)",
+      "url": "https://polymarket.com/event/next-claude-opus-released-byptptpt-20260923144500000",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 60.1,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4895505",
+      "primary_label": "December 31",
+      "outcome_label": "Yes",
+      "price": 0.597,
+      "delta_1h": 0.0015,
+      "delta_6h": null,
+      "delta_24h": -0.088,
+      "delta_7d": -0.0265,
+      "top_outcomes": [
+        {
+          "label": "January 31",
+          "price": 0.897,
+          "delta_24h": -0.025,
+          "is_primary": false
+        },
+        {
+          "label": "January 15",
+          "price": 0.875,
+          "delta_24h": 0.025,
+          "is_primary": false
+        },
+        {
+          "label": "January 8",
+          "price": 0.78,
+          "delta_24h": 0.025,
+          "is_primary": false
+        },
+        {
+          "label": "December 31",
+          "price": 0.597,
+          "delta_24h": -0.088,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 31909.54,
+      "volume_1wk": 119236.78,
+      "spike_ratio": 1.87,
+      "liquidity": 69049.83,
+      "open_interest": 79919.14,
+      "comment_count": 0,
+      "created_at": "2026-09-23T23:54:42.751525Z",
+      "end_date": "2027-02-01T04:59:00Z",
+      "age_hours": 1984.8,
+      "tags": [
+        "AI",
+        "Tech",
+        "Claude",
+        "Anthropic",
+        "Recurring",
+        "AI Releases"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic's next Claude Opus model is made available to the general public between market creation and the specified date (ET). Otherwise, this market will resolve to \"No\". A qualifying model must have a name or model identifier that includes \"Opus\" and be designated as version 5.6 or higher, regardless of capitalization or surrounding prefixes, suffixes, dates, or descriptors. Fo…"
+    },
+    {
+      "guid": "live:34348",
+      "event_id": "34348",
+      "slug": "will-trump-be-impeached-by-december-31-2026",
+      "title": "Will Trump be impeached by...?",
+      "headline": "[급락 -5%p | 34%→29%] Will Trump be impeached by...? [June 30, 2027] ($31K/24h)",
+      "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 52.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4595916",
+      "primary_label": "June 30, 2027",
+      "outcome_label": "Yes",
+      "price": 0.29,
+      "delta_1h": null,
+      "delta_6h": null,
+      "delta_24h": -0.05,
+      "delta_7d": -0.085,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.495,
+          "delta_24h": -0.03,
+          "is_primary": false
+        },
+        {
+          "label": "June 30, 2027",
+          "price": 0.29,
+          "delta_24h": -0.05,
+          "is_primary": true
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.0045,
+          "delta_24h": -0.001,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 30654.97,
+      "volume_1wk": 80661.44,
+      "spike_ratio": 2.66,
+      "liquidity": 304239.81,
+      "open_interest": 309433.03,
+      "comment_count": 0,
+      "created_at": "2025-07-25T18:28:49.752147Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 12190.3,
+      "tags": [
+        "Trump",
+        "Trump Presidency",
+        "Politics",
+        "Earn 5%",
+        "Post Election"
+      ],
+      "description_excerpt": "This market will resolve to “Yes“ if the US House of Representatives by simple majority vote to approve or pass one or more articles of impeachment of President Donald Trump, between July 24, 2025, and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". Neither trial nor conviction by the US Senate, nor removal from office, is necessary to resolve this market to “Yes“. The primary resolution…"
+    },
+    {
+      "guid": "live:326604",
+      "event_id": "326604",
+      "slug": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+      "title": "Howard Lutnick out as Secretary of Commerce by...?",
+      "headline": "[급등 +7%p | 50%→57%] Howard Lutnick out as Secretary of Commerce by...? [March 31, 2027] ($48K/24h)",
+      "url": "https://polymarket.com/event/howard-lutnick-out-as-secretary-of-commerce-by-december-31",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 49.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7179306",
+      "primary_label": "March 31, 2027",
+      "outcome_label": "Yes",
+      "price": 0.57,
+      "delta_1h": null,
+      "delta_6h": null,
+      "delta_24h": 0.07,
+      "delta_7d": 0.07,
+      "top_outcomes": [
+        {
+          "label": "March 31, 2027",
+          "price": 0.57,
+          "delta_24h": 0.07,
+          "is_primary": true
+        },
+        {
+          "label": "February 28, 2027",
+          "price": 0.43,
+          "delta_24h": 0.005,
+          "is_primary": false
+        },
+        {
+          "label": "January 31, 2027",
+          "price": 0.315,
+          "delta_24h": 0.015,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 47608.79,
+      "volume_1wk": 214376.83,
+      "spike_ratio": 1.55,
+      "liquidity": 137207.47,
+      "open_interest": 233742.38,
+      "comment_count": 0,
+      "created_at": "2026-03-30T21:23:17.315724Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 6235.3,
+      "tags": [
+        "Trump",
+        "Trump Cabinet",
+        "Politics",
+        "Cabinet Shakeup"
+      ],
+      "description_excerpt": "This market will resolve to “Yes” if Howard Lutnick ceases to be the US Secretary of Commerce for any period of time between market creation and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of Lutnick's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect. T…"
+    },
+    {
+      "guid": "live:1185010",
+      "event_id": "1185010",
+      "slug": "central-bank-of-chile-decision-in-december-2026",
+      "title": "Central Bank of Chile decision in December",
+      "headline": "[급락 -8%p | 26%→18%] Central Bank of Chile decision in December [25 bps increase] ($36K/24h)",
+      "url": "https://polymarket.com/event/central-bank-of-chile-decision-in-december-2026",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 49.3,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "5673504",
+      "primary_label": "25 bps increase",
+      "outcome_label": "Yes",
+      "price": 0.175,
+      "delta_1h": 0.015,
+      "delta_6h": null,
+      "delta_24h": -0.075,
+      "delta_7d": -0.21,
+      "top_outcomes": [
+        {
+          "label": "No change",
+          "price": 0.82,
+          "delta_24h": 0.075,
+          "is_primary": false
+        },
+        {
+          "label": "25 bps increase",
+          "price": 0.175,
+          "delta_24h": -0.075,
+          "is_primary": true
+        },
+        {
+          "label": "50+ bps decrease",
+          "price": 0.0005,
+          "delta_24h": 0.0,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 35649.78,
+      "volume_1wk": 174736.53,
+      "spike_ratio": 1.43,
+      "liquidity": 33997.64,
+      "open_interest": 75410.13,
+      "comment_count": 0,
+      "created_at": "2026-10-13T21:00:18.854712Z",
+      "end_date": "2026-12-15T00:00:00Z",
+      "age_hours": 1507.7,
+      "tags": [
+        "Economy",
+        "Recurring",
+        "Global Rates"
+      ],
+      "description_excerpt": "This market will resolve according to the change in basis points in the monetary policy rate resulting from the December 2026 meeting of the Central Bank of Chile (Banco Central de Chile), relative to the level it was prior to this meeting. The resolution source will be official information from the Central Bank of Chile, including the statement or release from its December 2026 meeting, scheduled for December 15, 20…"
+    },
+    {
+      "guid": "live:34889",
+      "event_id": "34889",
+      "slug": "will-hamaz-disarm-by-december-31",
+      "title": "Will Hamas agree to disarm by...?",
+      "headline": "[급등 +5%p | 10%→15%] Will Hamas agree to disarm by...? ($26K/24h)",
+      "url": "https://polymarket.com/event/will-hamaz-disarm-by-december-31",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 48.4,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": false,
+      "primary_market_id": "2747434",
+      "primary_label": "December 31, 2026",
+      "outcome_label": "Yes",
+      "price": 0.151,
+      "delta_1h": 0.0655,
+      "delta_6h": null,
+      "delta_24h": 0.051,
+      "delta_7d": 0.118,
+      "top_outcomes": [
+        {
+          "label": "Yes",
+          "price": 0.151,
+          "delta_24h": 0.051,
+          "is_primary": true
+        },
+        {
+          "label": "No",
+          "price": 0.849,
           "delta_24h": null,
           "is_primary": false
         }
       ],
-      "volume_24h": 69906.67,
-      "volume_1wk": 104273.95,
-      "spike_ratio": 4.69,
-      "liquidity": 259990.02,
-      "open_interest": 112674.49,
-      "comment_count": 0,
-      "created_at": "2025-11-05T18:55:26.932155Z",
+      "volume_24h": 26077.12,
+      "volume_1wk": 78506.78,
+      "spike_ratio": 2.33,
+      "liquidity": 30972.08,
+      "open_interest": 178285.22,
+      "comment_count": 408,
+      "created_at": "2025-07-30T18:07:34.857736Z",
       "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 9699.5,
+      "age_hours": 12070.6,
       "tags": [
-        "Tariffs",
-        "Trade War",
-        "Politics",
+        "Gaza",
         "Geopolitics",
-        "Trump",
-        "World"
+        "Politics",
+        "Global",
+        "Foreign Policy",
+        "Israel"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if a free trade agreement with the specified country or entity becomes law in the United States by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". This includes both agreements that become law through Senate ratification and Presidential approval, or through the enactment of a Congressional-Executive Agreement signed into law by the President. The resolut…"
+      "description_excerpt": "This market will resolve to \"Yes\" if Hamas officially announces it will disarm in the Gaza Strip by December 31, 2025, 11:59 PM ET. Otherwise, this market will resolve to \"No\". Only credible announcements, for example by the widely acknowledged leadership of Hamas, will qualify. For the purposes of this market, \"disarm\" refers to a public commitment to relinquish or dismantle its military, whether partially or comple…"
     },
     {
-      "guid": "live:1320942",
-      "event_id": "1320942",
-      "slug": "marco-rubio-out-as-secretary-of-state-byptptpt",
-      "title": "Marco Rubio out as Secretary of State by...?",
-      "headline": "[급등 +11%p | 56%→67%] Marco Rubio out as Secretary of State by...? [June 30, 2027] ($53K/24h)",
-      "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt",
+      "guid": "live:1373408",
+      "event_id": "1373408",
+      "slug": "another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
+      "title": "Another NVIDIA board member announced resignation or removal by...?",
+      "headline": "[급락 -5%p | 69%→64%] Another NVIDIA board member announced resignation or removal by...? [June 30, 2027] ($26K/24h)",
+      "url": "https://polymarket.com/event/another-nvidia-board-member-announced-resignation-or-removal-byptptpt",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 65.1,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 41.7,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7403820",
+      "primary_label": "June 30, 2027",
+      "outcome_label": "Yes",
+      "price": 0.645,
+      "delta_1h": null,
+      "delta_6h": null,
+      "delta_24h": -0.055,
+      "delta_7d": -0.02,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.745,
+          "delta_24h": 0.0,
+          "is_primary": false
+        },
+        {
+          "label": "June 30, 2027",
+          "price": 0.645,
+          "delta_24h": -0.055,
+          "is_primary": true
+        },
+        {
+          "label": "March 31, 2027",
+          "price": 0.535,
+          "delta_24h": -0.02,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 25724.97,
+      "volume_1wk": 111107.31,
+      "spike_ratio": 1.62,
+      "liquidity": 83163.55,
+      "open_interest": 113116.42,
+      "comment_count": 4,
+      "created_at": "2026-11-12T19:14:14.938059Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 789.5,
+      "tags": [
+        "Tech",
+        "NVIDIA",
+        "resign",
+        "Finance",
+        "Big Tech",
+        "Business"
+      ],
+      "description_excerpt": "This market will resolve to “Yes” if the departure of any member of NVIDIA’s Board of Directors, other than Jensen Huang, through resignation or removal from the Board of Directors is officially announced between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". For the purposes of this market, the specified person refers to any individual, other than Jensen Huang, who …"
+    },
+    {
+      "guid": "live:106884",
+      "event_id": "106884",
+      "slug": "fed-rate-cut-by-629",
+      "title": "Fed rate cut by...?",
+      "headline": "[급락 -6%p | 30%→24%] Fed rate cut by...? [June 2027 Meeting] ($37K/24h)",
+      "url": "https://polymarket.com/event/fed-rate-cut-by-629",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 39.3,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4617383",
+      "primary_label": "June 2027 Meeting",
+      "outcome_label": "Yes",
+      "price": 0.245,
+      "delta_1h": -0.01,
+      "delta_6h": null,
+      "delta_24h": -0.06,
+      "delta_7d": -0.06,
+      "top_outcomes": [
+        {
+          "label": "July 2027 Meeting",
+          "price": 0.375,
+          "delta_24h": -0.035,
+          "is_primary": false
+        },
+        {
+          "label": "June 2027 Meeting",
+          "price": 0.245,
+          "delta_24h": -0.06,
+          "is_primary": true
+        },
+        {
+          "label": "April 2027 Meeting",
+          "price": 0.145,
+          "delta_24h": null,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 37122.31,
+      "volume_1wk": 224855.58,
+      "spike_ratio": 1.16,
+      "liquidity": 76655.46,
+      "open_interest": 21655.83,
+      "comment_count": 32,
+      "created_at": "2025-12-16T17:20:13.708236Z",
+      "end_date": "2028-01-29T04:59:00Z",
+      "age_hours": 8735.4,
+      "tags": [
+        "Fed",
+        "Fed Rates",
+        "Finance",
+        "Economy",
+        "Economic Policy",
+        "Kevin Warsh"
+      ],
+      "description_excerpt": "This market will resolve to “Yes” if the upper bound of the target federal funds rate is decreased at any point between December 16, 2025 and the completion of the Federal Open Market Committee (FOMC) meeting for January 2026, currently scheduled for January 27-28. Otherwise, this market will resolve to “No”. If no January meeting takes place by February 7, 2026, 11:59 PM ET, and no qualifying rate cut has been annou…"
+    }
+  ],
+  "published_items": [
+    {
+      "guid": "pm:995363:movers:20261215",
+      "event_id": "995363",
+      "slug": "which-math-problems-will-ai-solve-in-2026",
+      "title": "Which math problems will AI labs announce solving in 2026?",
+      "headline": "[급등 +95%p | 5%→100% · 판세반전] Which math problems will AI labs announce solving in 2026? [Beal's Conjecture] ($122K/24h)",
+      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
+      "is_update": false,
+      "prev_published_price": 0.9995,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 539.6,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4418561",
+      "primary_label": "Beal's Conjecture",
+      "outcome_label": "Yes",
+      "price": 0.9965,
+      "delta_1h": -0.003,
+      "delta_6h": null,
+      "delta_24h": 0.9545,
+      "delta_7d": 0.949,
+      "top_outcomes": [
+        {
+          "label": "Beal's Conjecture",
+          "price": 0.9965,
+          "delta_24h": 0.9545,
+          "is_primary": true
+        },
+        {
+          "label": "Ramsey Number R(5,5)",
+          "price": 0.099,
+          "delta_24h": 0.059,
+          "is_primary": false
+        },
+        {
+          "label": "Yang-Mills",
+          "price": 0.093,
+          "delta_24h": 0.0305,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 122033.88,
+      "volume_1wk": 330123.44,
+      "spike_ratio": 2.59,
+      "liquidity": 113391.89,
+      "open_interest": 749846.71,
+      "comment_count": 0,
+      "created_at": "2026-09-09T19:44:33.481891Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 2325.0,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "Millennium Prize",
+        "AI Achievements"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress tow…"
+    },
+    {
+      "guid": "pm:1375815:movers:20261215",
+      "event_id": "1375815",
+      "slug": "russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "title": "Russia x Ukraine major prisoner exchange by...?",
+      "headline": "[급등 +65%p | 35%→100% · 판세반전] Russia x Ukraine major prisoner exchange by...? [December 15] ($195K/24h)",
+      "url": "https://polymarket.com/event/russia-x-ukraine-major-prisoner-exchange-byptptpt",
+      "is_update": false,
+      "prev_published_price": 0.525,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 418.1,
+      "tracks": [
+        "movers",
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7373957",
+      "primary_label": "December 15",
+      "outcome_label": "Yes",
+      "price": 0.9955,
+      "delta_1h": -0.0025,
+      "delta_6h": null,
+      "delta_24h": 0.6505,
+      "delta_7d": 0.7655,
+      "top_outcomes": [
+        {
+          "label": "December 31",
+          "price": 0.9995,
+          "delta_24h": 0.025,
+          "is_primary": false
+        },
+        {
+          "label": "December 20",
+          "price": 0.9995,
+          "delta_24h": 0.0355,
+          "is_primary": false
+        },
+        {
+          "label": "December 15",
+          "price": 0.9955,
+          "delta_24h": 0.6505,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 195108.26,
+      "volume_1wk": 321478.02,
+      "spike_ratio": 4.25,
+      "liquidity": 157365.99,
+      "open_interest": 137705.84,
+      "comment_count": 0,
+      "created_at": "2026-11-13T00:41:23.280064Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 784.0,
+      "tags": [
+        "World",
+        "putin",
+        "Ukraine",
+        "Politics",
+        "zelensky",
+        "Geopolitics"
+      ],
+      "description_excerpt": "On November 11, 2026, following US-mediated talks in Abu Dhabi, Russia and Ukraine agreed in principle to a large-scale exchange of prisoners of war, with the number of prisoners involved still being finalized. This market will resolve to \"Yes\" if a confirmed major prisoner exchange between Russia and Ukraine takes place between market creation and the listed date, 11:59 PM ET. Otherwise, this market will resolve to …"
+    },
+    {
+      "guid": "pm:994477:movers:20261215",
+      "event_id": "994477",
+      "slug": "anthropic-announces-a-millennium-prize-solution-byptptpt",
+      "title": "Anthropic announces a Millennium Prize solution by...?",
+      "headline": "[급등 +45%p | 22%→67% · 판세반전] Anthropic announces a Millennium Prize solution by...? [December 31, 2026] ($119K/24h)",
+      "url": "https://polymarket.com/event/anthropic-announces-a-millennium-prize-solution-byptptpt",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 310.9,
+      "tracks": [
+        "movers",
+        "surge",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "4412298",
+      "primary_label": "December 31, 2026",
+      "outcome_label": "Yes",
+      "price": 0.6735,
+      "delta_1h": -0.002,
+      "delta_6h": null,
+      "delta_24h": 0.446,
+      "delta_7d": 0.47,
+      "top_outcomes": [
+        {
+          "label": "December 31, 2027",
+          "price": 0.8265,
+          "delta_24h": 0.1275,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.6735,
+          "delta_24h": 0.446,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 119322.42,
+      "volume_1wk": 162945.6,
+      "spike_ratio": 5.13,
+      "liquidity": 29496.0,
+      "open_interest": 115173.49,
+      "comment_count": 0,
+      "created_at": "2026-09-09T16:01:08.150518Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 2328.7,
+      "tags": [
+        "AI",
+        "Math",
+        "Tech",
+        "Science",
+        "Anthropic",
+        "CMI"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if Anthropic, or an official representative of Anthropic, announces that Anthropic has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture, and the Birch …"
+    },
+    {
+      "guid": "pm:1114162:movers:20261215",
+      "event_id": "1114162",
+      "slug": "avengers-doomsday-rotten-tomatoes-score-20261221",
+      "title": "\"Avengers: Doomsday\" Rotten Tomatoes Score?",
+      "headline": "[급락 -50%p | 68%→18% · 판세반전] \"Avengers: Doomsday\" Rotten Tomatoes Score? [75+] ($51K/24h)",
+      "url": "https://polymarket.com/event/avengers-doomsday-rotten-tomatoes-score-20261221",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 293.3,
+      "tracks": [
+        "movers"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": false,
+      "is_multi_market": true,
+      "primary_market_id": "7179198",
+      "primary_label": "75+",
+      "outcome_label": "Yes",
+      "price": 0.18,
+      "delta_1h": -0.055,
+      "delta_6h": null,
+      "delta_24h": -0.5,
+      "delta_7d": -0.505,
+      "top_outcomes": [
+        {
+          "label": "65+",
+          "price": 0.445,
+          "delta_24h": -0.44,
+          "is_primary": false
+        },
+        {
+          "label": "70+",
+          "price": 0.2815,
+          "delta_24h": -0.476,
+          "is_primary": false
+        },
+        {
+          "label": "75+",
+          "price": 0.18,
+          "delta_24h": -0.5,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 50567.96,
+      "volume_1wk": 94190.77,
+      "spike_ratio": 3.76,
+      "liquidity": 93344.55,
+      "open_interest": 79710.21,
+      "comment_count": 0,
+      "created_at": "2026-10-01T14:59:35.843968Z",
+      "end_date": "2026-12-21T23:59:00Z",
+      "age_hours": 1801.7,
+      "tags": [
+        "Movies",
+        "Culture",
+        "Rotten Tomatoes",
+        "Avengers: Doomsday"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the displayed Rotten Tomatoes \"All Critics\" Tomatometer score for Avengers: Doomsday is at least equal to the specified number at 10:00 AM ET on the Monday following the movie's wide theatrical release. Otherwise, this market will resolve to \"No\". If, for any reason, the resolution data is unavailable at this market's specified check time, the resolution source will be checked unt…"
+    },
+    {
+      "guid": "pm:333162:movers:20261215",
+      "event_id": "333162",
+      "slug": "which-characters-will-appear-in-avengers-doomsday",
+      "title": "Which characters will appear in Avengers: Doomsday?",
+      "headline": "[급등 +42%p | 48%→90%] Which characters will appear in Avengers: Doomsday? [Robert Downey Jr. as Iron Man] ($115K/24h)",
+      "url": "https://polymarket.com/event/which-characters-will-appear-in-avengers-doomsday",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 235.8,
+      "tracks": [
+        "movers"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": false,
+      "is_multi_market": true,
+      "primary_market_id": "7730636",
+      "primary_label": "Robert Downey Jr. as Iron Man",
+      "outcome_label": "Yes",
+      "price": 0.9,
+      "delta_1h": 0.065,
+      "delta_6h": null,
+      "delta_24h": 0.42,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Ryan Reynolds as Deadpool",
+          "price": 0.9905,
+          "delta_24h": 0.028,
+          "is_primary": false
+        },
+        {
+          "label": "Hugh Jackman as Wolverine",
+          "price": 0.99,
+          "delta_24h": 0.0225,
+          "is_primary": false
+        },
+        {
+          "label": "Tobey Maguire as Spider-Man",
+          "price": 0.9855,
+          "delta_24h": 0.0445,
+          "is_primary": false
+        },
+        {
+          "label": "Robert Downey Jr. as Iron Man",
+          "price": 0.9,
+          "delta_24h": 0.42,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 115103.35,
+      "volume_1wk": 274422.8,
+      "spike_ratio": 2.94,
+      "liquidity": 64601.41,
+      "open_interest": 161268.03,
+      "comment_count": 49,
+      "created_at": "2026-04-01T17:55:18.897171Z",
+      "end_date": "2027-07-01T03:59:00Z",
+      "age_hours": 6190.8,
+      "tags": [
+        "Movies",
+        "Culture",
+        "Avengers: Doomsday"
+      ],
+      "description_excerpt": "Avengers: Doomsday is a Marvel film scheduled to release on December, 18, 2026. This market will resolve to \"Yes\" if the listed actor playing the listed character appears in Avengers: Doomsday. Otherwise, this market will resolve to \"No\". This market will resolve upon announcement of casting, regardless of if the film is delayed, cancelled, or otherwise fails to be released. If no casting is announced, this market wi…"
+    },
+    {
+      "guid": "pm:1461523:movers:20261215",
+      "event_id": "1461523",
+      "slug": "h200-average-rental-price-in-december-2026",
+      "title": "H200 average rental price in December 2026?",
+      "headline": "[급락 -28%p | 84%→56% · 판세반전] H200 average rental price in December 2026? [Above $5.75] ($95K/24h)",
+      "url": "https://polymarket.com/event/h200-average-rental-price-in-december-2026",
+      "is_update": false,
+      "prev_published_price": 0.335,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 171.8,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7362308",
+      "primary_label": "Above $5.75",
+      "outcome_label": "Yes",
+      "price": 0.565,
+      "delta_1h": -0.015,
+      "delta_6h": null,
+      "delta_24h": -0.275,
+      "delta_7d": -0.27,
+      "top_outcomes": [
+        {
+          "label": "Above $5.00",
+          "price": 0.989,
+          "delta_24h": -0.0005,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.25",
+          "price": 0.976,
+          "delta_24h": -0.0085,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.50",
+          "price": 0.834,
+          "delta_24h": -0.1305,
+          "is_primary": false
+        },
+        {
+          "label": "Above $5.75",
+          "price": 0.565,
+          "delta_24h": -0.275,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 94676.68,
+      "volume_1wk": 884874.31,
+      "spike_ratio": 0.75,
+      "liquidity": 283474.87,
+      "open_interest": 143582.22,
+      "comment_count": 0,
+      "created_at": "2026-11-26T02:27:03.963165Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 470.3,
+      "tags": [
+        "AI",
+        "H200",
+        "Ornn",
+        "Tech",
+        "NVIDIA",
+        "Compute"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if the average Ornn H200 index value in December 2026 is above the specified price. Otherwise, this market will resolve to \"No\". The average Ornn H200 index value in December 2026 is the arithmetic mean of the finalized daily settled values of the Ornn OCPI-H200 index dated within December 2026, as published by Ornn, rounded to the nearest cent. A daily settled value is considered fi…"
+    },
+    {
+      "guid": "pm:85299:movers:20261215",
+      "event_id": "85299",
+      "slug": "ai-bubble-burst-by",
+      "title": "AI bubble burst by...?",
+      "headline": "[급등 +19%p | 68%→87%] AI bubble burst by...? [December 31, 2026] ($133K/24h)",
+      "url": "https://polymarket.com/event/ai-bubble-burst-by",
+      "is_update": false,
+      "prev_published_price": 0.6835,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 113.9,
       "tracks": [
         "movers",
         "macro-tech"
@@ -1273,65 +2141,58 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7746051",
-      "primary_label": "June 30, 2027",
+      "primary_market_id": "691340",
+      "primary_label": "December 31, 2026",
       "outcome_label": "Yes",
-      "price": 0.67,
-      "delta_1h": 0.02,
+      "price": 0.8695,
+      "delta_1h": 0.009,
       "delta_6h": null,
-      "delta_24h": 0.11,
-      "delta_7d": null,
+      "delta_24h": 0.186,
+      "delta_7d": 0.534,
       "top_outcomes": [
         {
           "label": "June 30, 2027",
-          "price": 0.67,
-          "delta_24h": 0.11,
+          "price": 0.9305,
+          "delta_24h": 0.0855,
+          "is_primary": false
+        },
+        {
+          "label": "December 31, 2026",
+          "price": 0.8695,
+          "delta_24h": 0.186,
           "is_primary": true
-        },
-        {
-          "label": "March 31, 2027",
-          "price": 0.325,
-          "delta_24h": 0.04,
-          "is_primary": false
-        },
-        {
-          "label": "February 28, 2027",
-          "price": 0.2,
-          "delta_24h": 0.01,
-          "is_primary": false
         }
       ],
-      "volume_24h": 52856.16,
-      "volume_1wk": 292881.03,
-      "spike_ratio": 1.26,
-      "liquidity": 301034.4,
-      "open_interest": 350797.33,
-      "comment_count": 7,
-      "created_at": "2026-11-05T18:19:49.595637Z",
-      "end_date": "2027-04-01T03:59:00Z",
-      "age_hours": 940.1,
+      "volume_24h": 133122.16,
+      "volume_1wk": 541864.66,
+      "spike_ratio": 1.72,
+      "liquidity": 118984.68,
+      "open_interest": 590611.75,
+      "comment_count": 365,
+      "created_at": "2025-11-19T14:24:47.154407Z",
+      "end_date": "2027-07-01T03:59:00Z",
+      "age_hours": 9386.3,
       "tags": [
-        "Trump",
-        "rubio",
-        "Politics",
-        "Geopolitics",
-        "Trump Cabinet",
-        "Cabinet Shakeup"
+        "Business",
+        "Tech",
+        "Finance",
+        "Big Tech",
+        "AI Bubble"
       ],
-      "description_excerpt": "This market will resolve to “Yes” if Marco Rubio ceases to be U.S. Secretary of State for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of Marco Rubio's resignation/removal by this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect. The reso…"
+      "description_excerpt": "This market will resolve to \"Yes\" if the AI industry experiences an industry downturn by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". For the purposes of this market, the AI industry will be considered to have experienced an industry downturn once at least three of the following events have occurred within 90 days of this market's specified timeframe: - NVIDIA Corporation (NVDA) closi…"
     },
     {
-      "guid": "live:1498084",
-      "event_id": "1498084",
-      "slug": "who-will-attend-the-g20-summit",
-      "title": "Who will attend the G20 Summit?",
-      "headline": "[급락 -7%p | 8%→1%] Who will attend the G20 Summit? [Volodymyr Zelenskyy] ($50K/24h)",
-      "url": "https://polymarket.com/event/who-will-attend-the-g20-summit",
+      "guid": "pm:1405176:macro-tech:20261215",
+      "event_id": "1405176",
+      "slug": "republican-nomination-odds-leader-on-march-31",
+      "title": "Republican nomination odds leader on March 31?",
+      "headline": "[급락 -12%p | 77%→65%] Republican nomination odds leader on March 31? [JD Vance] ($33K/24h)",
+      "url": "https://polymarket.com/event/republican-nomination-odds-leader-on-march-31",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 63.9,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 109.1,
       "tracks": [
         "macro-tech"
       ],
@@ -1340,460 +2201,264 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "7549289",
-      "primary_label": "Volodymyr Zelenskyy",
+      "primary_market_id": "7104937",
+      "primary_label": "JD Vance",
       "outcome_label": "Yes",
-      "price": 0.008,
+      "price": 0.65,
+      "delta_1h": -0.01,
+      "delta_6h": null,
+      "delta_24h": -0.115,
+      "delta_7d": -0.15,
+      "top_outcomes": [
+        {
+          "label": "JD Vance",
+          "price": 0.65,
+          "delta_24h": -0.115,
+          "is_primary": true
+        },
+        {
+          "label": "Marco Rubio",
+          "price": 0.2815,
+          "delta_24h": 0.097,
+          "is_primary": false
+        },
+        {
+          "label": "Ron DeSantis",
+          "price": 0.0275,
+          "delta_24h": -0.014,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 33328.25,
+      "volume_1wk": 47372.83,
+      "spike_ratio": 4.92,
+      "liquidity": 354093.51,
+      "open_interest": 20561.67,
+      "comment_count": 0,
+      "created_at": "2026-11-16T22:29:22.884606Z",
+      "end_date": "2027-03-31T16:00:00Z",
+      "age_hours": 690.2,
+      "tags": [
+        "Politics",
+        "Elections",
+        "Primaries",
+        "Derivatives",
+        "US Election",
+        "2028 Election"
+      ],
+      "description_excerpt": "This market will resolve according to the option with the highest hourly odds value in the \"2028 Republican Nomination\" listing on PredictionMarketOdds.com for the \"Time Window (ET)\" ending at 12:00 PM ET on March 31, 2027. If that option is not a listed outcome of this market, this market will resolve to \"Other\". An hourly odds value is the value in the \"Odds of Happening\" column that PredictionMarketOdds.com publis…"
+    },
+    {
+      "guid": "pm:531333:macro-tech:20261215",
+      "event_id": "531333",
+      "slug": "next-french-presidential-election-who-will-advance-to-the-2nd-round",
+      "title": "Next French Presidential Election: who will advance to the 2nd round?",
+      "headline": "[급락 -6%p | 54%→48% · 판세반전] Next French Presidential Election: who will advance to the 2nd round? [David Lisnard] ($49K/24h)",
+      "url": "https://polymarket.com/event/next-french-presidential-election-who-will-advance-to-the-2nd-round",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 99.3,
+      "tracks": [
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": true,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "2371049",
+      "primary_label": "David Lisnard",
+      "outcome_label": "Yes",
+      "price": 0.4785,
       "delta_1h": -0.001,
       "delta_6h": null,
-      "delta_24h": -0.074,
-      "delta_7d": -0.227,
+      "delta_24h": -0.057,
+      "delta_7d": -0.0485,
       "top_outcomes": [
         {
-          "label": "Mohammed bin Salman",
-          "price": 0.008,
-          "delta_24h": -0.017,
+          "label": "Marine Le Pen",
+          "price": 0.885,
+          "delta_24h": 0.0,
           "is_primary": false
         },
         {
-          "label": "Volodymyr Zelenskyy",
-          "price": 0.008,
-          "delta_24h": -0.074,
+          "label": "David Lisnard",
+          "price": 0.4785,
+          "delta_24h": -0.057,
           "is_primary": true
         },
         {
-          "label": "Cyril Ramaphosa",
-          "price": 0.0045,
-          "delta_24h": -0.0355,
+          "label": "Jean-Luc Mélenchon",
+          "price": 0.445,
+          "delta_24h": 0.03,
           "is_primary": false
         }
       ],
-      "volume_24h": 50141.15,
-      "volume_1wk": 135470.4,
-      "spike_ratio": 2.59,
-      "liquidity": 101997.95,
-      "open_interest": 60317.84,
-      "comment_count": 0,
-      "created_at": "2026-12-03T00:44:55.729233Z",
-      "end_date": "2026-12-16T04:59:00Z",
-      "age_hours": 285.7,
-      "tags": [
-        "Trump",
-        "World",
-        "Politics",
-        "Geopolitics",
-        "G20 Summit"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the specified person attends the G20 Summit in Miami, Florida, United States, scheduled for December 14–15, 2026. Otherwise, this market will resolve to \"No\". If the Summit is rescheduled to a date on or before December 31, 2026, attendance at the rescheduled Summit will qualify. If the Summit is canceled or does not take place by December 31, 2026, 11:59 PM ET, this market will r…"
-    },
-    {
-      "guid": "live:1427657",
-      "event_id": "1427657",
-      "slug": "will-the-iranian-regime-fall-by-march-31-2027",
-      "title": "Will the Iranian regime fall by March 31, 2027?",
-      "headline": "[현재 4%] Will the Iranian regime fall by March 31, 2027? ($47K/24h)",
-      "url": "https://polymarket.com/event/will-the-iranian-regime-fall-by-march-31-2027",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 59.7,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": false,
-      "primary_market_id": "7182826",
-      "primary_label": "Will the Iranian regime fall by March 31, 2027?",
-      "outcome_label": "Yes",
-      "price": 0.045,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.01,
-      "delta_7d": -0.03,
-      "top_outcomes": [
-        {
-          "label": "Yes",
-          "price": 0.045,
-          "delta_24h": -0.01,
-          "is_primary": true
-        },
-        {
-          "label": "No",
-          "price": 0.955,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 46813.6,
-      "volume_1wk": 69007.97,
-      "spike_ratio": 4.75,
-      "liquidity": 199337.26,
-      "open_interest": 106409.81,
-      "comment_count": 0,
-      "created_at": "2026-11-19T22:45:55.544484Z",
-      "end_date": "2027-04-01T03:59:00Z",
-      "age_hours": 599.7,
-      "tags": [
-        "Iran",
-        "Trump",
-        "World",
-        "Israel",
-        "Khamenei",
-        "Politics"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the Islamic Republic of Iran’s current ruling regime is overthrown, collapsed, or otherwise ceases to govern by March 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”. This requires a broad consensus of reporting indicating that core structures of the Islamic Republic (e.g. the office of the Supreme Leader, the Guardian Council, IRGC control under clerical author…"
-    },
-    {
-      "guid": "live:255195",
-      "event_id": "255195",
-      "slug": "iran-leadership-change-by",
-      "title": "Iran leadership change by...?",
-      "headline": "[급등 +7%p | 29%→36%] Iran leadership change by...? [December 31, 2027] ($69K/24h)",
-      "url": "https://polymarket.com/event/iran-leadership-change-by",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 55.8,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7390030",
-      "primary_label": "December 31, 2027",
-      "outcome_label": "Yes",
-      "price": 0.355,
-      "delta_1h": 0.04,
-      "delta_6h": null,
-      "delta_24h": 0.07,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.355,
-          "delta_24h": 0.07,
-          "is_primary": true
-        },
-        {
-          "label": "June 30, 2027",
-          "price": 0.225,
-          "delta_24h": 0.015,
-          "is_primary": false
-        },
-        {
-          "label": "March 31, 2027",
-          "price": 0.075,
-          "delta_24h": -0.01,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 68519.86,
-      "volume_1wk": 240321.43,
-      "spike_ratio": 2.0,
-      "liquidity": 377606.9,
-      "open_interest": 1307585.79,
-      "comment_count": 1105,
-      "created_at": "2026-03-09T02:53:06.594757Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 6739.5,
+      "volume_24h": 49486.78,
+      "volume_1wk": 83868.3,
+      "spike_ratio": 4.13,
+      "liquidity": 536958.6,
+      "open_interest": 250376.3,
+      "comment_count": 9,
+      "created_at": "2026-05-27T16:44:14.617302Z",
+      "end_date": "2027-04-19T03:59:00Z",
+      "age_hours": 4848.0,
       "tags": [
         "Politics",
-        "Iran",
-        "Iran Regime",
-        "Geopolitics",
-        "Mojtaba",
-        "ayatollah"
+        "Elections",
+        "France",
+        "Macron",
+        "Global Elections",
+        "French Elections"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the Supreme Leader of Iran, Mojtaba Khamenei, ceases to be the de facto leader of Iran at any point between market creation and the listed date (ET). Otherwise, this market will resolve to \"No\". Mojtaba Khamenei will be considered to no longer be the de facto leader of Iran if he is removed from power, is detained, or otherwise loses his position or is prevented from acting as the…"
+      "description_excerpt": "The next French presidential election is currently expected to be held around April 2027. This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. The President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achie…"
     },
     {
-      "guid": "live:507875",
-      "event_id": "507875",
-      "slug": "what-will-openais-ipo-valuation-be",
-      "title": "What will OpenAI's IPO valuation be?",
-      "headline": "[급락 -7%p | 25%→18%] What will OpenAI's IPO valuation be? [$1.0T–$1.25T] ($65K/24h)",
-      "url": "https://polymarket.com/event/what-will-openais-ipo-valuation-be",
+      "guid": "pm:1487211:movers:20261215",
+      "event_id": "1487211",
+      "slug": "avengers-doomsday-opening-weekend-box-office-higher-brackets",
+      "title": "\"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets)",
+      "headline": "[급등 +17%p | 9%→26%] \"Avengers: Doomsday\" Opening Weekend Box Office (Higher Brackets) [<400m] ($147K/24h)",
+      "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-higher-brackets",
       "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 48.9,
+      "prev_published_price": 0.16,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 97.4,
       "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "2316999",
-      "primary_label": "$1.0T–$1.25T",
-      "outcome_label": "Yes",
-      "price": 0.1755,
-      "delta_1h": -0.017,
-      "delta_6h": null,
-      "delta_24h": -0.067,
-      "delta_7d": -0.0995,
-      "top_outcomes": [
-        {
-          "label": "<$1T",
-          "price": 0.318,
-          "delta_24h": 0.0255,
-          "is_primary": false
-        },
-        {
-          "label": "$1.25T–$1.5T",
-          "price": 0.2865,
-          "delta_24h": 0.0515,
-          "is_primary": false
-        },
-        {
-          "label": "$1.0T–$1.25T",
-          "price": 0.1755,
-          "delta_24h": -0.067,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 65232.72,
-      "volume_1wk": 294018.88,
-      "spike_ratio": 1.55,
-      "liquidity": 75326.07,
-      "open_interest": 50941.6,
-      "comment_count": 3,
-      "created_at": "2026-05-21T00:22:40.664535Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 4990.1,
-      "tags": [
-        "Finance",
-        "IPO",
-        "chatgpt",
-        "Big Tech",
-        "IPOs",
-        "sam altman"
-      ],
-      "description_excerpt": "This market will resolve according to the implied equity valuation of OpenAI at its initial public offering (IPO) price. The IPO valuation is defined as the final IPO price per share multiplied by the total number of shares outstanding on a fully diluted basis, as disclosed in the final prospectus filed with the U.S. Securities and Exchange Commission. The IPO price will be the final offering price to the public as s…"
-    },
-    {
-      "guid": "live:1525658",
-      "event_id": "1525658",
-      "slug": "israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-      "title": "Israel x Iran ceasefire continues through...?",
-      "headline": "[급락 -6%p | 78%→72%] Israel x Iran ceasefire continues through...? [February 28, 2027] ($37K/24h)",
-      "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20261126",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 48.5,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7675499",
-      "primary_label": "February 28, 2027",
-      "outcome_label": "Yes",
-      "price": 0.725,
-      "delta_1h": -0.02,
-      "delta_6h": null,
-      "delta_24h": -0.06,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "January 31, 2027",
-          "price": 0.805,
-          "delta_24h": -0.025,
-          "is_primary": false
-        },
-        {
-          "label": "February 28, 2027",
-          "price": 0.725,
-          "delta_24h": -0.06,
-          "is_primary": true
-        },
-        {
-          "label": "March 31, 2027",
-          "price": 0.675,
-          "delta_24h": -0.05,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 37076.69,
-      "volume_1wk": 134806.47,
-      "spike_ratio": 1.93,
-      "liquidity": 143491.26,
-      "open_interest": 63584.53,
-      "comment_count": 0,
-      "created_at": "2026-12-07T23:56:10.053626Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 166.5,
-      "tags": [
-        "Iran",
-        "Israel",
-        "Geopolitics",
-        "Israel x Iran",
-        "Iran Ceasefire",
-        "Israel Election"
-      ],
-      "description_excerpt": "This market will resolve to “No” if Israel or Iran takes a qualifying military action against the other country between market creation and the specified date, 11:59 PM Iran Standard Time. Otherwise this market will resolve to “Yes.” A qualifying military action refers to an air strike or a surface-to-surface missile strike, initiated by Israel or Iran, that directly impacts the other country. An air strike includes …"
-    },
-    {
-      "guid": "live:759150",
-      "event_id": "759150",
-      "slug": "oscars-2027-best-picture-winner-20260727173620857",
-      "title": "Oscars 2027: Best Picture Winner",
-      "headline": "[자금급증 3.2x | 34%] Oscars 2027: Best Picture Winner [The Odyssey] ($149K/24h)",
-      "url": "https://polymarket.com/event/oscars-2027-best-picture-winner-20260727173620857",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 44.7,
-      "tracks": [
-        "surge"
+        "movers"
       ],
       "is_urgent": false,
       "urgent_reasons": [],
       "is_flip": false,
       "is_focus": false,
       "is_multi_market": true,
-      "primary_market_id": "3145011",
-      "primary_label": "The Odyssey",
+      "primary_market_id": "7491736",
+      "primary_label": "<400m",
       "outcome_label": "Yes",
-      "price": 0.335,
-      "delta_1h": 0.015,
+      "price": 0.259,
+      "delta_1h": 0.1095,
       "delta_6h": null,
-      "delta_24h": -0.035,
-      "delta_7d": -0.12,
+      "delta_24h": 0.1655,
+      "delta_7d": 0.099,
       "top_outcomes": [
         {
-          "label": "You Can See Everything",
-          "price": 0.4925,
-          "delta_24h": 0.0275,
+          "label": "415m-430m",
+          "price": 0.27,
+          "delta_24h": 0.08,
           "is_primary": false
         },
         {
-          "label": "The Odyssey",
-          "price": 0.335,
-          "delta_24h": -0.035,
+          "label": "<400m",
+          "price": 0.259,
+          "delta_24h": 0.1655,
           "is_primary": true
         },
         {
-          "label": "La Bola Negra",
-          "price": 0.095,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 149056.26,
-      "volume_1wk": 324497.42,
-      "spike_ratio": 3.22,
-      "liquidity": 1450492.26,
-      "open_interest": 202862.8,
-      "comment_count": 11,
-      "created_at": "2026-07-28T03:01:31.050848Z",
-      "end_date": "2027-07-01T03:59:00Z",
-      "age_hours": 3355.4,
-      "tags": [
-        "Awards",
-        "Movies",
-        "Oscars",
-        "Culture",
-        "The Odyssey",
-        "Oscars 2027"
-      ],
-      "description_excerpt": "The Academy Awards are presented annually by the Academy of Motion Picture Arts and Sciences (AMPAS) to honor outstanding artistic and technical achievements in film. For the 99th Academy Awards in 2027, nominations are scheduled to be announced on January 21, followed by the ceremony on March 14, 2027. This market will resolve according to the listed film that wins the 99th Academy Award for Best Picture. If a film …"
-    },
-    {
-      "guid": "live:192962",
-      "event_id": "192962",
-      "slug": "tesla-and-spacex-merger-officially-announced-by-june-30",
-      "title": "Tesla and SpaceX merger officially announced by...?",
-      "headline": "[급락 -6%p | 41%→35%] Tesla and SpaceX merger officially announced by...? [June 30, 2027] ($35K/24h)",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 39.6,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "3585432",
-      "primary_label": "June 30, 2027",
-      "outcome_label": "Yes",
-      "price": 0.35,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.065,
-      "delta_7d": 0.055,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.575,
+          "label": "430m-445m",
+          "price": 0.18,
           "delta_24h": -0.045,
           "is_primary": false
-        },
+        }
+      ],
+      "volume_24h": 147043.17,
+      "volume_1wk": 516439.53,
+      "spike_ratio": 1.99,
+      "liquidity": 92022.97,
+      "open_interest": 166363.07,
+      "comment_count": 0,
+      "created_at": "2026-12-01T00:36:32.471199Z",
+      "end_date": "2026-12-20T12:00:00Z",
+      "age_hours": 352.1,
+      "tags": [
+        "Movies",
+        "Culture",
+        "Box Office",
+        "Avengers: Doomsday"
+      ],
+      "description_excerpt": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20). This market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Of…"
+    },
+    {
+      "guid": "pm:79831:movers:20261215",
+      "event_id": "79831",
+      "slug": "highest-grossing-movie-in-2026",
+      "title": "Highest grossing movie in 2026?",
+      "headline": "[급등 +14%p | 72%→86%] Highest grossing movie in 2026? [Spider-Man: Brand New Day] ($751K/24h)",
+      "url": "https://polymarket.com/event/highest-grossing-movie-in-2026",
+      "is_update": false,
+      "prev_published_price": 0.2685,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 91.7,
+      "tracks": [
+        "movers"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": false,
+      "is_multi_market": true,
+      "primary_market_id": "678414",
+      "primary_label": "Spider-Man: Brand New Day",
+      "outcome_label": "Yes",
+      "price": 0.86,
+      "delta_1h": -0.025,
+      "delta_6h": null,
+      "delta_24h": 0.14,
+      "delta_7d": 0.105,
+      "top_outcomes": [
         {
-          "label": "June 30, 2027",
-          "price": 0.35,
-          "delta_24h": -0.065,
+          "label": "Spider-Man: Brand New Day",
+          "price": 0.86,
+          "delta_24h": 0.14,
           "is_primary": true
         },
         {
-          "label": "February 28, 2027",
-          "price": 0.095,
-          "delta_24h": -0.015,
+          "label": "Avengers: Doomsday",
+          "price": 0.138,
+          "delta_24h": -0.1305,
+          "is_primary": false
+        },
+        {
+          "label": "Wicked: For Good",
+          "price": 0.0005,
+          "delta_24h": 0.0,
           "is_primary": false
         }
       ],
-      "volume_24h": 35482.93,
-      "volume_1wk": 361544.95,
-      "spike_ratio": 0.69,
-      "liquidity": 133758.99,
-      "open_interest": 388216.35,
-      "comment_count": 67,
-      "created_at": "2026-01-30T00:01:06.066168Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 7654.4,
+      "volume_24h": 750671.8,
+      "volume_1wk": 2946233.84,
+      "spike_ratio": 1.78,
+      "liquidity": 8287963.3,
+      "open_interest": 2364253.83,
+      "comment_count": 1,
+      "created_at": "2025-11-12T16:37:57.724182Z",
+      "end_date": "2027-01-08T04:59:00Z",
+      "age_hours": 9552.1,
       "tags": [
-        "Tesla",
-        "Elon Musk",
-        "SpaceX",
-        "Big Tech",
-        "Space",
-        "Tech"
+        "Rewards 20, 4.5, 50",
+        "The Odyssey",
+        "Culture",
+        "Movies",
+        "Spider-Man",
+        "Avengers: Doomsday"
       ],
-      "description_excerpt": "This market will resolve to \"Yes\" if it is officially announced that Tesla, Inc. will be, has been, or is being acquired by or merged with SpaceX, or vice versa, by the listed date, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". An announcement by Tesla or SpaceX within this market's timeframe will qualify for a \"Yes\" resolution, regardless of whether or when the announced acquisition/merger actually…"
+      "description_excerpt": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column on https://www.boxofficemojo.com/year/2026/?grossesOption=calendarGrosses once data for December 31 is made available. Note: This market is about the movie's domestic calendar gross in 2026 - dates outside of 2026 will not count toward this movie's gross. In the event of an exact tie the film that c…"
     },
     {
-      "guid": "live:73897",
-      "event_id": "73897",
-      "slug": "who-will-leave-trump-administration-before-2027",
-      "title": "Who will leave Trump Administration before 2027?",
-      "headline": "[급등 +5%p | 12%→17%] Who will leave Trump Administration before 2027? [David Sacks] ($38K/24h)",
-      "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
+      "guid": "pm:1535124:macro-tech:20261215",
+      "event_id": "1535124",
+      "slug": "which-ai-labs-will-be-acquired-or-acquihired-before-2028",
+      "title": "Which AI labs will be acquired or acquihired before 2028?",
+      "headline": "[급락 -14%p | 32%→18%] Which AI labs will be acquired or acquihired before 2028? [Reflection AI] ($28K/24h)",
+      "url": "https://polymarket.com/event/which-ai-labs-will-be-acquired-or-acquihired-before-2028",
       "is_update": false,
       "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 38.5,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 88.6,
       "tracks": [
         "macro-tech"
       ],
@@ -1802,62 +2467,143 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "948639",
-      "primary_label": "David Sacks",
+      "primary_market_id": "7706418",
+      "primary_label": "Reflection AI",
       "outcome_label": "Yes",
-      "price": 0.168,
-      "delta_1h": -0.0055,
+      "price": 0.175,
+      "delta_1h": null,
       "delta_6h": null,
-      "delta_24h": 0.054,
-      "delta_7d": 0.043,
+      "delta_24h": -0.14,
+      "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "David Sacks",
-          "price": 0.168,
-          "delta_24h": 0.054,
-          "is_primary": true
+          "label": "Inception Labs",
+          "price": 0.715,
+          "delta_24h": 0.045,
+          "is_primary": false
         },
         {
-          "label": "Howard Lutnick",
-          "price": 0.095,
+          "label": "Mistral AI",
+          "price": 0.45,
+          "delta_24h": 0.03,
+          "is_primary": false
+        },
+        {
+          "label": "Perplexity",
+          "price": 0.35,
+          "delta_24h": -0.1,
+          "is_primary": false
+        },
+        {
+          "label": "Reflection AI",
+          "price": 0.175,
+          "delta_24h": -0.14,
+          "is_primary": true
+        }
+      ],
+      "volume_24h": 28336.84,
+      "volume_1wk": 84337.84,
+      "spike_ratio": 2.35,
+      "liquidity": 28347.79,
+      "open_interest": 20569.64,
+      "comment_count": 1,
+      "created_at": "2026-12-09T17:30:50.384109Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 143.2,
+      "tags": [
+        "AI",
+        "Tech",
+        "yield",
+        "Finance",
+        "Big Tech",
+        "Business"
+      ],
+      "description_excerpt": "This market will resolve to \"Yes\" if a qualifying acquisition or acquihire of the specified AI lab is officially announced between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying acquisition is a definitive agreement where an acquiring entity acquires all or a majority of the specified AI lab's equity or voting control or all or substantially all of its as…"
+    },
+    {
+      "guid": "pm:1563028:new-hot:20261215",
+      "event_id": "1563028",
+      "slug": "who-will-be-arrested-before-2028",
+      "title": "Who will be arrested before 2028?",
+      "headline": "[신규 6%] Who will be arrested before 2028? [Joe Biden] ($27K/24h)",
+      "url": "https://polymarket.com/event/who-will-be-arrested-before-2028",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 85.0,
+      "tracks": [
+        "new-hot",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "7827330",
+      "primary_label": "Joe Biden",
+      "outcome_label": "Yes",
+      "price": 0.055,
+      "delta_1h": null,
+      "delta_6h": null,
+      "delta_24h": null,
+      "delta_7d": null,
+      "top_outcomes": [
+        {
+          "label": "Jensen Huang",
+          "price": 0.215,
           "delta_24h": null,
           "is_primary": false
         },
         {
-          "label": "Pete Hegseth",
-          "price": 0.06,
-          "delta_24h": 0.0085,
+          "label": "José Luis Rodríguez Zapatero",
+          "price": 0.13,
+          "delta_24h": null,
           "is_primary": false
+        },
+        {
+          "label": "Brandon Johnson",
+          "price": 0.13,
+          "delta_24h": null,
+          "is_primary": false
+        },
+        {
+          "label": "Joe Biden",
+          "price": 0.055,
+          "delta_24h": null,
+          "is_primary": true
         }
       ],
-      "volume_24h": 37610.0,
-      "volume_1wk": 199986.11,
-      "spike_ratio": 1.32,
-      "liquidity": 425171.68,
-      "open_interest": 607847.26,
+      "volume_24h": 27233.77,
+      "volume_1wk": 27233.77,
+      "spike_ratio": 7.0,
+      "liquidity": 72272.62,
+      "open_interest": 5191.57,
       "comment_count": 0,
-      "created_at": "2025-11-05T17:04:11.981704Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 9701.4,
+      "created_at": "2026-12-14T23:59:34.371758Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 16.7,
       "tags": [
-        "Politics",
         "Trump",
-        "Cabinet Shakeup"
+        "Politics",
+        "James Comey",
+        "Jensen Huang"
       ],
-      "description_excerpt": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the an…"
+      "description_excerpt": "This market will resolve to \"Yes\" if the listed individual is arrested between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying arrest/detention includes: * Being taken into physical custody by law enforcement authorities (including federal, state, local, military, or international law enforcement) * Voluntarily surrendering to law enforcement authorities i…"
     },
     {
-      "guid": "live:655483",
-      "event_id": "655483",
-      "slug": "next-prime-minister-of-serbia-20260629223938642",
-      "title": "Next Prime Minister of Serbia?",
-      "headline": "[급락 -6%p | 23%→17%] Next Prime Minister of Serbia? [Jugoslav Gašić] ($46K/24h)",
-      "url": "https://polymarket.com/event/next-prime-minister-of-serbia-20260629223938642",
+      "guid": "pm:1542490:macro-tech:20261215",
+      "event_id": "1542490",
+      "slug": "how-many-fed-rate-cuts-in-2027",
+      "title": "How many Fed rate cuts in 2027?",
+      "headline": "[급등 +6%p | 56%→62%] How many Fed rate cuts in 2027? [0] ($33K/24h)",
+      "url": "https://polymarket.com/event/how-many-fed-rate-cuts-in-2027",
       "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797287152,
-      "published_at": "2026-12-14T22:25:52.012993+00:00",
-      "score": 37.5,
+      "prev_published_price": 0.61,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 76.1,
       "tracks": [
         "macro-tech"
       ],
@@ -1866,55 +2612,121 @@
       "is_flip": false,
       "is_focus": true,
       "is_multi_market": true,
-      "primary_market_id": "2757911",
-      "primary_label": "Jugoslav Gašić",
+      "primary_market_id": "7737767",
+      "primary_label": "0",
       "outcome_label": "Yes",
-      "price": 0.174,
-      "delta_1h": -0.0005,
+      "price": 0.615,
+      "delta_1h": null,
       "delta_6h": null,
-      "delta_24h": -0.059,
-      "delta_7d": 0.0425,
+      "delta_24h": 0.06,
+      "delta_7d": null,
       "top_outcomes": [
         {
-          "label": "Dejan Šoškić",
-          "price": 0.3745,
-          "delta_24h": -0.0385,
-          "is_primary": false
-        },
-        {
-          "label": "Jugoslav Gašić",
-          "price": 0.174,
-          "delta_24h": -0.059,
+          "label": "0",
+          "price": 0.615,
+          "delta_24h": 0.06,
           "is_primary": true
         },
         {
-          "label": "Vesna Spasojević Brkić",
-          "price": 0.1395,
-          "delta_24h": 0.004,
+          "label": "1",
+          "price": 0.135,
+          "delta_24h": null,
+          "is_primary": false
+        },
+        {
+          "label": "2",
+          "price": 0.13,
+          "delta_24h": 0.0045,
           "is_primary": false
         }
       ],
-      "volume_24h": 46386.97,
-      "volume_1wk": 1005621.61,
-      "spike_ratio": 0.32,
-      "liquidity": 1194577.66,
-      "open_interest": 510890.47,
-      "comment_count": 871,
-      "created_at": "2026-07-01T15:53:13.54203Z",
-      "end_date": "2028-07-01T03:59:00Z",
-      "age_hours": 3990.5,
+      "volume_24h": 32541.0,
+      "volume_1wk": 53555.23,
+      "spike_ratio": 4.25,
+      "liquidity": 766241.09,
+      "open_interest": 16031.45,
+      "comment_count": 0,
+      "created_at": "2026-12-11T01:33:48.524285Z",
+      "end_date": "2028-01-01T04:59:00Z",
+      "age_hours": 111.2,
       "tags": [
-        "Serbia",
-        "Politics",
-        "Elections",
-        "Main Election",
-        "Global Elections",
-        "Serbia Elections"
+        "Fed",
+        "Economy",
+        "Finance",
+        "Business",
+        "Fed Rates",
+        "Kevin Warsh"
       ],
-      "description_excerpt": "This market will resolve to the next individual who officially assumes the office of Prime Minister of Serbia by June 30, 2028, 11:59 PM ET. To count for resolution, the individual must be elected by the National Assembly and be formally sworn-in, resulting in the official formation of a new government. Any interim or caretaker Prime Minister who is not elected by the National Assembly will not count toward the resol…"
-    }
-  ],
-  "published_items": [
+      "description_excerpt": "This market will resolve according to the number of times the Federal Reserve cuts the upper bound of the target range for the federal funds rate, counting every cut announced between January 1, 2027, 12:00 AM ET and December 31, 2027, 11:59 PM ET. All cuts announced during this full period count, including any announced before this market was created. Each separately announced decrease to the upper bound counts as o…"
+    },
+    {
+      "guid": "pm:143443:movers:20261215",
+      "event_id": "143443",
+      "slug": "venezuela-leader-end-of-2026",
+      "title": "Venezuela leader end of 2026?",
+      "headline": "[급락 -11%p | 92%→81%] Venezuela leader end of 2026? [Nicolás Maduro] ($302K/24h)",
+      "url": "https://polymarket.com/event/venezuela-leader-end-of-2026",
+      "is_update": false,
+      "prev_published_price": null,
+      "published_ts": 1797353037,
+      "published_at": "2026-12-15T16:43:57.409877+00:00",
+      "score": 72.8,
+      "tracks": [
+        "movers",
+        "macro-tech"
+      ],
+      "is_urgent": false,
+      "urgent_reasons": [],
+      "is_flip": false,
+      "is_focus": true,
+      "is_multi_market": true,
+      "primary_market_id": "1105744",
+      "primary_label": "Nicolás Maduro",
+      "outcome_label": "Yes",
+      "price": 0.8115,
+      "delta_1h": -0.0135,
+      "delta_6h": null,
+      "delta_24h": -0.112,
+      "delta_7d": -0.1105,
+      "top_outcomes": [
+        {
+          "label": "Nicolás Maduro",
+          "price": 0.8115,
+          "delta_24h": -0.112,
+          "is_primary": true
+        },
+        {
+          "label": "Delcy Rodríguez",
+          "price": 0.1815,
+          "delta_24h": 0.108,
+          "is_primary": false
+        },
+        {
+          "label": "No Head of State",
+          "price": 0.011,
+          "delta_24h": 0.0065,
+          "is_primary": false
+        }
+      ],
+      "volume_24h": 301504.95,
+      "volume_1wk": 1888357.22,
+      "spike_ratio": 1.12,
+      "liquidity": 3640303.18,
+      "open_interest": 1972383.56,
+      "comment_count": 0,
+      "created_at": "2026-01-04T17:12:44.762001Z",
+      "end_date": "2027-01-01T04:59:00Z",
+      "age_hours": 8279.5,
+      "tags": [
+        "Trump-Machado",
+        "Rewards 20, 4.5, 50",
+        "Venezuela",
+        "Trump",
+        "Politics",
+        "Geopolitics"
+      ],
+      "description_excerpt": "This market will resolve to the individual who officially holds the position of the head of state of Venezuela on Dec 31, 2026 at 12 PM ET. For the purposes of this market, \"officially holds\" refers to the individual that was formally appointed, confirmed (if confirmation is required), and sworn in as the head of state of Venezuela or otherwise confirmed by official government information as being the head of state o…"
+    },
     {
       "guid": "pm:500753:movers:20261214",
       "event_id": "500753",
@@ -4303,1004 +5115,6 @@
         "sam altman"
       ],
       "description_excerpt": "This market will resolve according to the implied equity valuation of OpenAI at its initial public offering (IPO) price. The IPO valuation is defined as the final IPO price per share multiplied by the total number of shares outstanding on a fully diluted basis, as disclosed in the final prospectus filed with the U.S. Securities and Exchange Commission. The IPO price will be the final offering price to the public as s…"
-    },
-    {
-      "guid": "pm:143691:macro-tech:20261213",
-      "event_id": "143691",
-      "slug": "will-the-us-invade-cuba-in-2026",
-      "title": "Will the U.S. invade Cuba in 2026?",
-      "headline": "[급락 -6%p | 10%→4%] Will the U.S. invade Cuba in 2026? ($55K/24h)",
-      "url": "https://polymarket.com/event/will-the-us-invade-cuba-in-2026",
-      "is_update": false,
-      "prev_published_price": 0.103,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 57.1,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": false,
-      "primary_market_id": "1107878",
-      "primary_label": "Will the U.S. invade Cuba in 2026?",
-      "outcome_label": "Yes",
-      "price": 0.0445,
-      "delta_1h": -0.003,
-      "delta_6h": null,
-      "delta_24h": -0.0585,
-      "delta_7d": 0.0015,
-      "top_outcomes": [
-        {
-          "label": "Yes",
-          "price": 0.0445,
-          "delta_24h": -0.0585,
-          "is_primary": true
-        },
-        {
-          "label": "No",
-          "price": 0.9555,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 55265.73,
-      "volume_1wk": 148000.74,
-      "spike_ratio": 2.61,
-      "liquidity": 90412.76,
-      "open_interest": 474818.2,
-      "comment_count": 0,
-      "created_at": "2026-01-04T20:22:49.621541Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 8224.9,
-      "tags": [
-        "Cuba",
-        "Politics",
-        "Geopolitics",
-        "Venezuela"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the United States commences a military offensive intended to establish control over any portion of Cuban land territory by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". For the purposes of this market, land de facto controlled by Cuba or the United States as market creation, will be considered the sovereign territory of that country. The resolution s…"
-    },
-    {
-      "guid": "pm:1487417:surge:20261213",
-      "event_id": "1487417",
-      "slug": "will-anthropic-ant-2027-revenue-be-above",
-      "title": "Will Anthropic (ANT) 2027 revenue be above __?",
-      "headline": "[자금급증 3.2x | 68%] Will Anthropic (ANT) 2027 revenue be above __? [$120B] ($149K/24h)",
-      "url": "https://polymarket.com/event/will-anthropic-ant-2027-revenue-be-above",
-      "is_update": false,
-      "prev_published_price": 0.515,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 56.8,
-      "tracks": [
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7492519",
-      "primary_label": "$120B",
-      "outcome_label": "Yes",
-      "price": 0.685,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": 0.04,
-      "delta_7d": 0.09,
-      "top_outcomes": [
-        {
-          "label": "$100B",
-          "price": 0.885,
-          "delta_24h": 0.03,
-          "is_primary": false
-        },
-        {
-          "label": "$120B",
-          "price": 0.685,
-          "delta_24h": 0.04,
-          "is_primary": true
-        },
-        {
-          "label": "$140B",
-          "price": 0.525,
-          "delta_24h": 0.01,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 148525.81,
-      "volume_1wk": 327635.08,
-      "spike_ratio": 3.17,
-      "liquidity": 394573.85,
-      "open_interest": 59168.0,
-      "comment_count": 0,
-      "created_at": "2026-12-01T01:42:40.631069Z",
-      "end_date": "2028-02-25T23:00:00Z",
-      "age_hours": 299.6,
-      "tags": [
-        "AI",
-        "KPIs",
-        "Tech",
-        "Finance",
-        "Anthropic",
-        "Earn 5%"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if Anthropic's revenue (total “Revenue” in its statements of operations; not “Run-Rate Revenue” or any other annualized figure) for fiscal year 2027 (the twelve months ending December 31, 2027), as reported in its official company earnings materials, is above the listed amount. Otherwise, this market will resolve to “No”. The company trades under the ticker listed in the market title…"
-    },
-    {
-      "guid": "pm:1320942:macro-tech:20261213",
-      "event_id": "1320942",
-      "slug": "marco-rubio-out-as-secretary-of-state-byptptpt",
-      "title": "Marco Rubio out as Secretary of State by...?",
-      "headline": "[급락 -10%p | 26%→16%] Marco Rubio out as Secretary of State by...? [February 28, 2027] ($33K/24h)",
-      "url": "https://polymarket.com/event/marco-rubio-out-as-secretary-of-state-byptptpt",
-      "is_update": false,
-      "prev_published_price": 0.365,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 55.2,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7746053",
-      "primary_label": "February 28, 2027",
-      "outcome_label": "Yes",
-      "price": 0.155,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.1,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "June 30, 2027",
-          "price": 0.555,
-          "delta_24h": -0.04,
-          "is_primary": false
-        },
-        {
-          "label": "March 31, 2027",
-          "price": 0.285,
-          "delta_24h": -0.05,
-          "is_primary": false
-        },
-        {
-          "label": "February 28, 2027",
-          "price": 0.155,
-          "delta_24h": -0.1,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 33163.75,
-      "volume_1wk": 236373.41,
-      "spike_ratio": 0.98,
-      "liquidity": 238191.31,
-      "open_interest": 327591.83,
-      "comment_count": 7,
-      "created_at": "2026-11-05T18:19:49.595637Z",
-      "end_date": "2027-04-01T03:59:00Z",
-      "age_hours": 907.0,
-      "tags": [
-        "Trump",
-        "rubio",
-        "Politics",
-        "Geopolitics",
-        "Trump Cabinet",
-        "Cabinet Shakeup"
-      ],
-      "description_excerpt": "This market will resolve to “Yes” if Marco Rubio ceases to be U.S. Secretary of State for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”. An announcement of Marco Rubio's resignation/removal by this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect. The reso…"
-    },
-    {
-      "guid": "pm:1501045:macro-tech:20261213",
-      "event_id": "1501045",
-      "slug": "cloudflare-ceos-encryption-warning-what-was-found",
-      "title": "Cloudflare CEO's encryption warning: what was found?",
-      "headline": "[급락 -10%p | 13%→3%] Cloudflare CEO's encryption warning: what was found? [RSA weakness] ($29K/24h)",
-      "url": "https://polymarket.com/event/cloudflare-ceos-encryption-warning-what-was-found",
-      "is_update": false,
-      "prev_published_price": 0.675,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 53.9,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7560592",
-      "primary_label": "RSA weakness",
-      "outcome_label": "Yes",
-      "price": 0.0295,
-      "delta_1h": -0.0185,
-      "delta_6h": null,
-      "delta_24h": -0.0955,
-      "delta_7d": -0.1055,
-      "top_outcomes": [
-        {
-          "label": "Elliptic-curve weakness",
-          "price": 0.585,
-          "delta_24h": 0.06,
-          "is_primary": false
-        },
-        {
-          "label": "Post-quantum cryptography weakness",
-          "price": 0.0565,
-          "delta_24h": 0.0,
-          "is_primary": false
-        },
-        {
-          "label": "Implementation flaw",
-          "price": 0.045,
-          "delta_24h": -0.02,
-          "is_primary": false
-        },
-        {
-          "label": "RSA weakness",
-          "price": 0.0295,
-          "delta_24h": -0.0955,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 29182.94,
-      "volume_1wk": 184425.9,
-      "spike_ratio": 1.11,
-      "liquidity": 97351.21,
-      "open_interest": 67921.77,
-      "comment_count": 27,
-      "created_at": "2026-12-03T15:25:02.481723Z",
-      "end_date": "2027-04-01T03:59:00Z",
-      "age_hours": 237.9,
-      "tags": [
-        "AI",
-        "Tech",
-        "Crypto",
-        "Science",
-        "Encryption",
-        "Cryptography"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if it is publicly confirmed that the briefing described below concerned the type of finding specified in the title, with the confirmation published between market creation and March 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No\". On December 2, 2026, Cloudflare CEO Matthew Prince posted on X (https://x.com/eastdakota/status/2128329678633287903): \"Yes, we were brie…"
-    },
-    {
-      "guid": "pm:1486162:macro-tech:20261213",
-      "event_id": "1486162",
-      "slug": "p-vs-np-solved-byptptpt",
-      "title": "P vs NP solved by...?",
-      "headline": "[현재 38%] P vs NP solved by...? [December 31, 2027] ($28K/24h)",
-      "url": "https://polymarket.com/event/p-vs-np-solved-byptptpt",
-      "is_update": false,
-      "prev_published_price": 0.345,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 51.0,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7485957",
-      "primary_label": "December 31, 2027",
-      "outcome_label": "Yes",
-      "price": 0.385,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": 0.03,
-      "delta_7d": 0.08,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.385,
-          "delta_24h": 0.03,
-          "is_primary": true
-        },
-        {
-          "label": "March 31, 2027",
-          "price": 0.1395,
-          "delta_24h": 0.028,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2026",
-          "price": 0.017,
-          "delta_24h": -0.004,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 28347.46,
-      "volume_1wk": 60112.4,
-      "spike_ratio": 3.3,
-      "liquidity": 36364.18,
-      "open_interest": 47188.77,
-      "comment_count": 4,
-      "created_at": "2026-11-30T20:43:35.691645Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 304.6,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Millennium Prize",
-        "AI Math"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the P versus NP problem is resolved between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". The problem will be considered resolved if any of the following occurs: 1. A peer-reviewed article presenting a complete proof that P = NP, or a complete proof that P does not equal NP, is published in one of the qualifying journals listed b…"
-    },
-    {
-      "guid": "pm:85299:macro-tech:20261213",
-      "event_id": "85299",
-      "slug": "ai-bubble-burst-by",
-      "title": "AI bubble burst by...?",
-      "headline": "[급등 +6%p | 43%→49%] AI bubble burst by...? [December 31, 2026] ($57K/24h)",
-      "url": "https://polymarket.com/event/ai-bubble-burst-by",
-      "is_update": false,
-      "prev_published_price": 0.429,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 40.5,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "691340",
-      "primary_label": "December 31, 2026",
-      "outcome_label": "Yes",
-      "price": 0.493,
-      "delta_1h": 0.001,
-      "delta_6h": null,
-      "delta_24h": 0.064,
-      "delta_7d": 0.2635,
-      "top_outcomes": [
-        {
-          "label": "June 30, 2027",
-          "price": 0.755,
-          "delta_24h": 0.025,
-          "is_primary": false
-        },
-        {
-          "label": "December 31, 2026",
-          "price": 0.493,
-          "delta_24h": 0.064,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 57474.62,
-      "volume_1wk": 418080.42,
-      "spike_ratio": 0.96,
-      "liquidity": 115374.73,
-      "open_interest": 521724.69,
-      "comment_count": 319,
-      "created_at": "2025-11-19T14:24:47.154407Z",
-      "end_date": "2027-07-01T03:59:00Z",
-      "age_hours": 9334.9,
-      "tags": [
-        "Business",
-        "Tech",
-        "Finance",
-        "Big Tech",
-        "AI Bubble"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the AI industry experiences an industry downturn by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". For the purposes of this market, the AI industry will be considered to have experienced an industry downturn once at least three of the following events have occurred within 90 days of this market's specified timeframe: - NVIDIA Corporation (NVDA) closi…"
-    },
-    {
-      "guid": "pm:1025328:macro-tech:20261213",
-      "event_id": "1025328",
-      "slug": "bank-of-russia-decision-in-december",
-      "title": "Bank of Russia decision in December?",
-      "headline": "[현재 1%] Bank of Russia decision in December? [25 bps decrease] ($25K/24h)",
-      "url": "https://polymarket.com/event/bank-of-russia-decision-in-december",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 39.9,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4570987",
-      "primary_label": "25 bps decrease",
-      "outcome_label": "Yes",
-      "price": 0.0055,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.015,
-      "delta_7d": -0.019,
-      "top_outcomes": [
-        {
-          "label": "No change",
-          "price": 0.9635,
-          "delta_24h": 0.0055,
-          "is_primary": false
-        },
-        {
-          "label": "25 bps increase",
-          "price": 0.0225,
-          "delta_24h": 0.005,
-          "is_primary": false
-        },
-        {
-          "label": "50+ bps increase",
-          "price": 0.0075,
-          "delta_24h": 0.001,
-          "is_primary": false
-        },
-        {
-          "label": "25 bps decrease",
-          "price": 0.0055,
-          "delta_24h": -0.015,
-          "is_primary": true
-        }
-      ],
-      "volume_24h": 25084.59,
-      "volume_1wk": 59737.47,
-      "spike_ratio": 2.94,
-      "liquidity": 162324.24,
-      "open_interest": 50689.7,
-      "comment_count": 0,
-      "created_at": "2026-09-14T22:15:48.913172Z",
-      "end_date": "2026-12-18T23:59:00Z",
-      "age_hours": 2151.0,
-      "tags": [
-        "macro",
-        "Russia",
-        "Economy",
-        "Finance",
-        "Global Rates",
-        "Macro Indicators"
-      ],
-      "description_excerpt": "This market will resolve according to the change in basis points in the key rate resulting from the December 2026 meeting of the Bank of Russia, relative to the level it was prior to this meeting. The resolution source will be official information from the Bank of Russia, including the statement or release from its December 2026 meeting, scheduled for December 18, 2026, as listed on the official Bank of Russia calend…"
-    },
-    {
-      "guid": "pm:1523163:macro-tech:20261213",
-      "event_id": "1523163",
-      "slug": "how-many-gifts-will-santa-deliver-in-2026",
-      "title": "How many gifts will Santa deliver in 2026?",
-      "headline": "[현재 4%] How many gifts will Santa deliver in 2026? [8.3 - 8.4B] ($129K/24h)",
-      "url": "https://polymarket.com/event/how-many-gifts-will-santa-deliver-in-2026",
-      "is_update": false,
-      "prev_published_price": 0.938,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 39.8,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7657981",
-      "primary_label": "8.3 - 8.4B",
-      "outcome_label": "Yes",
-      "price": 0.0445,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": 0.016,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "8.2 - 8.3B",
-          "price": 0.9475,
-          "delta_24h": -0.0095,
-          "is_primary": false
-        },
-        {
-          "label": "8.3 - 8.4B",
-          "price": 0.0445,
-          "delta_24h": 0.016,
-          "is_primary": true
-        },
-        {
-          "label": "8.1 - 8.2B",
-          "price": 0.007,
-          "delta_24h": 0.0005,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 128720.47,
-      "volume_1wk": 321998.66,
-      "spike_ratio": 2.8,
-      "liquidity": 202121.49,
-      "open_interest": 143478.98,
-      "comment_count": 5,
-      "created_at": "2026-12-07T15:15:24.897178Z",
-      "end_date": "2026-12-26T04:59:00Z",
-      "age_hours": 142.0,
-      "tags": [
-        "World",
-        "Culture",
-        "Christmas"
-      ],
-      "description_excerpt": "This market will resolve according to the total number of gifts Santa is reported to have delivered for Christmas 2026 on the NORAD Tracks Santa website. The total will be the final figure shown on the website's gift counter once NORAD's Christmas 2026 tracking has ended. If the reported total falls exactly between two brackets, this market will resolve to the higher range bracket. If no total is available by Decembe…"
-    },
-    {
-      "guid": "pm:1274082:macro-tech:20261213",
-      "event_id": "1274082",
-      "slug": "government-shutdown-by",
-      "title": "Government shutdown by...?",
-      "headline": "[급락 -5%p | 31%→26%] Government shutdown by...? [March 20, 2027] ($125K/24h)",
-      "url": "https://polymarket.com/event/government-shutdown-by",
-      "is_update": false,
-      "prev_published_price": 0.049,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 38.0,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7725732",
-      "primary_label": "March 20, 2027",
-      "outcome_label": "Yes",
-      "price": 0.26,
-      "delta_1h": -0.015,
-      "delta_6h": null,
-      "delta_24h": -0.055,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2027",
-          "price": 0.575,
-          "delta_24h": -0.015,
-          "is_primary": false
-        },
-        {
-          "label": "March 20, 2027",
-          "price": 0.26,
-          "delta_24h": -0.055,
-          "is_primary": true
-        },
-        {
-          "label": "December 31",
-          "price": 0.0025,
-          "delta_24h": -0.01,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 125437.99,
-      "volume_1wk": 1119829.42,
-      "spike_ratio": 0.78,
-      "liquidity": 164909.24,
-      "open_interest": 137191.08,
-      "comment_count": 18,
-      "created_at": "2026-10-28T21:22:45.455624Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 1095.9,
-      "tags": [
-        "house",
-        "Senate",
-        "Congress",
-        "Politics",
-        "Gov Shutdown",
-        "government shutdown"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if the United States federal government enters a shutdown due to a lapse in appropriations by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A U.S. federal government shutdown is considered to have gone into effect when there is a lapse in appropriations that results in federal government agencies suspending non-excepted operations, typically including …"
-    },
-    {
-      "guid": "pm:1486169:macro-tech:20261213",
-      "event_id": "1486169",
-      "slug": "p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-      "title": "P vs NP proven equal or unequal by end of 2027?",
-      "headline": "[현재 62%] P vs NP proven equal or unequal by end of 2027? [Not solved by Dec 31, 2027] ($28K/24h)",
-      "url": "https://polymarket.com/event/p-vs-np-proven-equal-or-unequal-by-end-of-2027",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797167873,
-      "published_at": "2026-12-13T13:17:53.884542+00:00",
-      "score": 37.9,
-      "tracks": [
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": false,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7486594",
-      "primary_label": "Not solved by Dec 31, 2027",
-      "outcome_label": "Yes",
-      "price": 0.625,
-      "delta_1h": null,
-      "delta_6h": null,
-      "delta_24h": -0.03,
-      "delta_7d": -0.03,
-      "top_outcomes": [
-        {
-          "label": "Not solved by Dec 31, 2027",
-          "price": 0.625,
-          "delta_24h": -0.03,
-          "is_primary": true
-        },
-        {
-          "label": "P ≠ NP",
-          "price": 0.285,
-          "delta_24h": null,
-          "is_primary": false
-        },
-        {
-          "label": "P = NP",
-          "price": 0.0575,
-          "delta_24h": -0.026,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 28004.96,
-      "volume_1wk": 88428.02,
-      "spike_ratio": 2.22,
-      "liquidity": 244958.34,
-      "open_interest": 213082.76,
-      "comment_count": 1,
-      "created_at": "2026-11-30T20:45:45.597696Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 304.5,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Millennium Prize",
-        "AI Math"
-      ],
-      "description_excerpt": "This market will resolve according to how the P versus NP problem is resolved between market creation and December 31, 2027, 11:59 PM ET. \"P ≠ NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P does not equal NP. \"P = NP\" will resolve to \"Yes\" if the problem is resolved with a complete proof that P equals NP. \"Not solved by Dec 31, 2027\" will resolve to \"Yes\" if no resolution in either …"
-    },
-    {
-      "guid": "pm:879909:movers:20261213",
-      "event_id": "879909",
-      "slug": "victoria-parliamentary-election-3rd-place",
-      "title": "Victoria Parliamentary Election: 3rd Place",
-      "headline": "[급등 +91%p | 5%→96% · 판세반전] Victoria Parliamentary Election: 3rd Place [Labor] ($131K/24h)",
-      "url": "https://polymarket.com/event/victoria-parliamentary-election-3rd-place",
-      "is_update": false,
-      "prev_published_price": 0.09,
-      "published_ts": 1797120011,
-      "published_at": "2026-12-13T00:00:11.057113+00:00",
-      "score": 540.9,
-      "tracks": [
-        "movers",
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "3740664",
-      "primary_label": "Labor",
-      "outcome_label": "Yes",
-      "price": 0.962,
-      "delta_1h": 0.0075,
-      "delta_6h": null,
-      "delta_24h": 0.9065,
-      "delta_7d": 0.1085,
-      "top_outcomes": [
-        {
-          "label": "Labor",
-          "price": 0.962,
-          "delta_24h": 0.9065,
-          "is_primary": true
-        },
-        {
-          "label": "One Nation",
-          "price": 0.04,
-          "delta_24h": -0.9055,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 131297.31,
-      "volume_1wk": 204512.92,
-      "spike_ratio": 4.49,
-      "liquidity": 64641.62,
-      "open_interest": 94003.27,
-      "comment_count": 8,
-      "created_at": "2026-08-20T09:36:07.285144Z",
-      "end_date": "2026-11-29T04:59:00Z",
-      "age_hours": 2750.4,
-      "tags": [
-        "Politics",
-        "Australia",
-        "Elections",
-        "Global Elections",
-        "International Election Props",
-        "Victoria Election"
-      ],
-      "description_excerpt": "The 2026 Victorian state election is currently scheduled to be held on 28 November 2026 to elect members of the 61st Parliament of Victoria. This market will resolve to \"Yes\" according to which party or coalition wins the third-most seats in the Legislative Assembly (Victoria's lower house) as a result of the next Victorian state election. If the results of this election are not known definitively by March 31, 2027, …"
-    },
-    {
-      "guid": "pm:1537108:movers:20261213",
-      "event_id": "1537108",
-      "slug": "kai-cenat-marvel-marathon-peak-twitch-viewers-02",
-      "title": "Kai Cenat Marvel marathon peak Twitch viewers?",
-      "headline": "[급등 +88%p | 1%→89% · 판세반전] Kai Cenat Marvel marathon peak Twitch viewers? [150,000–169,999] ($73K/24h)",
-      "url": "https://polymarket.com/event/kai-cenat-marvel-marathon-peak-twitch-viewers-02",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797120011,
-      "published_at": "2026-12-13T00:00:11.057113+00:00",
-      "score": 505.4,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "7714417",
-      "primary_label": "150,000–169,999",
-      "outcome_label": "Yes",
-      "price": 0.8865,
-      "delta_1h": 0.0065,
-      "delta_6h": null,
-      "delta_24h": 0.8815,
-      "delta_7d": null,
-      "top_outcomes": [
-        {
-          "label": "150,000–169,999",
-          "price": 0.8865,
-          "delta_24h": 0.8815,
-          "is_primary": true
-        },
-        {
-          "label": "110,000–129,999",
-          "price": 0.081,
-          "delta_24h": -0.799,
-          "is_primary": false
-        },
-        {
-          "label": "230,000+",
-          "price": 0.004,
-          "delta_24h": null,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 72587.9,
-      "volume_1wk": 113040.89,
-      "spike_ratio": 4.49,
-      "liquidity": 30794.26,
-      "open_interest": 26622.31,
-      "comment_count": 67,
-      "created_at": "2026-12-10T00:49:12.577978Z",
-      "end_date": "2026-12-25T04:59:00Z",
-      "age_hours": 71.2,
-      "tags": [
-        "Kai",
-        "Marvel",
-        "Movies",
-        "Culture",
-        "streamer",
-        "Live Streams"
-      ],
-      "description_excerpt": "Kai Cenat is scheduled to begin a Marvel movie marathon, \"Road to Doomsday,\" on December 9, 2026, at 6:00 PM ET, with the stated goal of watching 15 Marvel films on stream, ending with The Fantastic Four: First Steps. This market will resolve according to the highest \"Max Viewers\" figure on TwitchTracker (https://twitchtracker.com/kaicenat/streams) among all of Kai Cenat's Twitch streams that include any part of the …"
-    },
-    {
-      "guid": "pm:995363:movers:20261213",
-      "event_id": "995363",
-      "slug": "which-math-problems-will-ai-solve-in-2026",
-      "title": "Which math problems will AI labs announce solving in 2026?",
-      "headline": "[급등 +79%p | 21%→100% · 판세반전 · 긴급] Which math problems will AI labs announce solving in 2026? [Riemann Hypothesis] ($253K/24h)",
-      "url": "https://polymarket.com/event/which-math-problems-will-ai-solve-in-2026",
-      "is_update": false,
-      "prev_published_price": 0.0965,
-      "published_ts": 1797120011,
-      "published_at": "2026-12-13T00:00:11.057113+00:00",
-      "score": 483.7,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": true,
-      "urgent_reasons": [
-        "확률 급변 충격",
-        "대형 마켓 50% 판세 반전"
-      ],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4418549",
-      "primary_label": "Riemann Hypothesis",
-      "outcome_label": "Yes",
-      "price": 0.9995,
-      "delta_1h": 0.0185,
-      "delta_6h": null,
-      "delta_24h": 0.7895,
-      "delta_7d": 0.6345,
-      "top_outcomes": [
-        {
-          "label": "Riemann Hypothesis",
-          "price": 0.9995,
-          "delta_24h": 0.7895,
-          "is_primary": true
-        },
-        {
-          "label": "Ramsey Number R(5,5)",
-          "price": 0.078,
-          "delta_24h": 0.032,
-          "is_primary": false
-        },
-        {
-          "label": "Hodge Conjecture",
-          "price": 0.0745,
-          "delta_24h": 0.0545,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 252522.43,
-      "volume_1wk": 620452.38,
-      "spike_ratio": 2.85,
-      "liquidity": 172775.12,
-      "open_interest": 1025201.21,
-      "comment_count": 0,
-      "created_at": "2026-09-09T19:44:33.481891Z",
-      "end_date": "2027-01-01T04:59:00Z",
-      "age_hours": 2260.3,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "Millennium Prize",
-        "AI Achievements"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab announces a solution to the problem specified in the title by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\". A qualifying announcement must be made by an eligible AI lab or an official representative of the lab, and must express that the problem specified in the title has been solved; announcements of partial results or progress tow…"
-    },
-    {
-      "guid": "pm:995361:movers:20261213",
-      "event_id": "995361",
-      "slug": "which-millennium-prize-problem-will-ai-solve-next",
-      "title": "Next Millennium Prize Problem an AI lab announces solved?",
-      "headline": "[급등 +76%p | 23%→99% · 판세반전] Next Millennium Prize Problem an AI lab announces solved? [Riemann Hypothesis] ($132K/24h)",
-      "url": "https://polymarket.com/event/which-millennium-prize-problem-will-ai-solve-next",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797120011,
-      "published_at": "2026-12-13T00:00:11.057113+00:00",
-      "score": 471.3,
-      "tracks": [
-        "movers",
-        "surge",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4418520",
-      "primary_label": "Riemann Hypothesis",
-      "outcome_label": "Yes",
-      "price": 0.9905,
-      "delta_1h": 0.017,
-      "delta_6h": null,
-      "delta_24h": 0.758,
-      "delta_7d": 0.6475,
-      "top_outcomes": [
-        {
-          "label": "Riemann Hypothesis",
-          "price": 0.9905,
-          "delta_24h": 0.758,
-          "is_primary": true
-        },
-        {
-          "label": "P versus NP",
-          "price": 0.005,
-          "delta_24h": -0.1105,
-          "is_primary": false
-        },
-        {
-          "label": "Birch and Swinnerton-Dyer",
-          "price": 0.0025,
-          "delta_24h": -0.1365,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 132432.45,
-      "volume_1wk": 185121.98,
-      "spike_ratio": 5.01,
-      "liquidity": 209654.4,
-      "open_interest": 276173.69,
-      "comment_count": 21,
-      "created_at": "2026-09-09T19:43:31.011248Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 2260.3,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "CMI",
-        "Millennium Prize"
-      ],
-      "description_excerpt": "This market will resolve according to the first qualifying Millennium Prize Problem for which an eligible AI lab announces a solution by December 31, 2027, 11:59 PM ET. If no eligible AI lab announces a solution to a qualifying problem by December 31, 2027, 11:59 PM ET, this market will resolve to \"No solution by Dec 31, 2027\". If solutions to two or more qualifying problems are announced on the same calendar day (ET…"
-    },
-    {
-      "guid": "pm:990236:movers:20261213",
-      "event_id": "990236",
-      "slug": "ai-lab-announces-another-millennium-prize-solution-by",
-      "title": "AI lab announces another Millennium Prize solution by...?",
-      "headline": "[급등 +76%p | 24%→100% · 판세반전] AI lab announces another Millennium Prize solution by...? [December 31, 2026] ($51K/24h)",
-      "url": "https://polymarket.com/event/ai-lab-announces-another-millennium-prize-solution-by",
-      "is_update": false,
-      "prev_published_price": null,
-      "published_ts": 1797120011,
-      "published_at": "2026-12-13T00:00:11.057113+00:00",
-      "score": 442.6,
-      "tracks": [
-        "movers",
-        "macro-tech"
-      ],
-      "is_urgent": false,
-      "urgent_reasons": [],
-      "is_flip": true,
-      "is_focus": true,
-      "is_multi_market": true,
-      "primary_market_id": "4383153",
-      "primary_label": "December 31, 2026",
-      "outcome_label": "Yes",
-      "price": 0.9995,
-      "delta_1h": 0.0085,
-      "delta_6h": null,
-      "delta_24h": 0.76,
-      "delta_7d": 0.5465,
-      "top_outcomes": [
-        {
-          "label": "December 31, 2026",
-          "price": 0.9995,
-          "delta_24h": 0.76,
-          "is_primary": true
-        },
-        {
-          "label": "December 31, 2027",
-          "price": 0.9995,
-          "delta_24h": 0.137,
-          "is_primary": false
-        }
-      ],
-      "volume_24h": 50582.01,
-      "volume_1wk": 68473.94,
-      "spike_ratio": 5.17,
-      "liquidity": 106897.86,
-      "open_interest": 171614.07,
-      "comment_count": 0,
-      "created_at": "2026-09-08T19:28:20.035292Z",
-      "end_date": "2028-01-01T04:59:00Z",
-      "age_hours": 2284.5,
-      "tags": [
-        "AI",
-        "Math",
-        "Tech",
-        "Science",
-        "CMI",
-        "Millennium Prize"
-      ],
-      "description_excerpt": "This market will resolve to \"Yes\" if an eligible AI lab, or an official representative of an eligible AI lab, announces that the lab has solved any of the qualifying Millennium Prize Problems by 11:59 PM ET of the date specified in the title. Otherwise, this market will resolve to \"No\". The qualifying problems are the Riemann Hypothesis, P versus NP, the Yang-Mills existence and mass gap problem, the Hodge Conjecture…"
     }
   ]
 }
