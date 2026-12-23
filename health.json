@@ -1,7 +1,7 @@
 {
   "status": "ok",
-  "updated_at_utc": "2026-12-23T05:52:48.310293+00:00",
-  "updated_at_kst": "2026-12-23T14:52:48.310293+09:00",
+  "updated_at_utc": "2026-12-23T13:37:47.272383+00:00",
+  "updated_at_kst": "2026-12-23T22:37:47.272383+09:00",
   "fetch": {
     "volume_query": {
       "endpoint": "/events/keyset",
@@ -18,27 +18,26 @@
       "warnings": []
     },
     "raw_total": 800,
-    "unique_events": 797
+    "unique_events": 787
   },
   "eval": {
-    "input_events": 797,
-    "excluded_noise": 531,
-    "excluded_low_liquidity_or_volume": 133,
+    "input_events": 787,
+    "excluded_noise": 560,
+    "excluded_low_liquidity_or_volume": 89,
     "excluded_no_open_markets": 0,
-    "excluded_high_spread": 1,
-    "excluded_settled_stagnant": 35,
-    "tracked_snapshots": 266,
-    "candidate_signals": 28,
-    "urgent_candidates": 0,
-    "excluded_series_duplicate": 3
+    "excluded_high_spread": 5,
+    "excluded_settled_stagnant": 33,
+    "tracked_snapshots": 227,
+    "candidate_signals": 26,
+    "urgent_candidates": 1
   },
-  "newly_emitted": 8,
+  "newly_emitted": 14,
   "feed_counts": {
     "all.xml": 50,
     "movers.xml": 50,
-    "surge.xml": 15,
+    "surge.xml": 14,
     "new-hot.xml": 7,
     "macro-tech.xml": 50
   },
-  "urgent_count": 1
+  "urgent_count": 2
 }
